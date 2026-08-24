@@ -2,7 +2,9 @@ node_modules
 .expo
 dist
 .DS_Store
+" SKILLS"
 
+server/data/store.json
 server/data/moonote.sqlite
 server/data/moonote.sqlite-shm
 server/data/moonote.sqlite-wal
