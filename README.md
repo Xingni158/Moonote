@@ -151,4 +151,3 @@ npm run ios
 - `server/data/moonote.sqlite`
 - `server/data/uploads/`
 
-这些都已经加入 `.gitignore`，不建议直接提交到 GitHub。
