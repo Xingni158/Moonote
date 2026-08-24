@@ -1,0 +1,1021 @@
+{
+  "latestRawContext": {
+    "date": "2026-08-11",
+    "timezone": "Asia/Shanghai",
+    "active_input": {
+      "feelings": [],
+      "activities": [],
+      "food": [],
+      "key_fragments": [],
+      "free_text": "",
+      "image_inputs": [],
+      "audio_inputs": []
+    },
+    "passive_data": {
+      "sleep": {
+        "enabled": true,
+        "duration_minutes": 380,
+        "quality_score": 68,
+        "sleep_start": "01:20",
+        "sleep_end": "07:40",
+        "stability_score": 72,
+        "source": "wearable_or_health_app"
+      },
+      "activity": {
+        "enabled": true,
+        "steps": 6420,
+        "active_minutes": 38,
+        "exercise_records": [],
+        "source": "wearable_or_health_app"
+      },
+      "stress": {
+        "enabled": true,
+        "stress_score": 72,
+        "average_heart_rate": 88,
+        "high_stress_periods": [
+          {
+            "start": "14:00",
+            "end": "16:00"
+          }
+        ],
+        "source": "wearable_or_health_app"
+      },
+      "calendar": {
+        "enabled": true,
+        "events": [],
+        "summary": {
+          "event_count": 0,
+          "estimated_meeting_or_task_time": "about_2h"
+        }
+      }
+    },
+    "system_context": {
+      "generated_clues_from_ui": [
+        "低能量",
+        "睡眠一般",
+        "节奏尚可",
+        "在慢慢处理事情"
+      ],
+      "draft_status": "new_generation",
+      "language": "zh-CN"
+    },
+    "user_preferences": {
+      "diary_style": {
+        "tone": "更像我",
+        "avoid": [
+          "这样就好"
+        ]
+      }
+    }
+  },
+  "latestPreprocessed": {
+    "normalizedFeelings": [
+      "平静"
+    ],
+    "normalizedActivities": [
+      "学习",
+      "休息"
+    ],
+    "normalizedFood": [
+      "咖啡",
+      "正餐",
+      "没怎么吃"
+    ],
+    "normalizedFragments": [],
+    "keywords": [
+      "上hiphop课跳舞被女孩子夸奖很开心"
+    ],
+    "cleanedFreeText": "上hiphop课跳舞被女孩子夸奖很开心",
+    "mergedSignals": [
+      "低能量",
+      "睡眠一般",
+      "节奏尚可",
+      "在慢慢处理事情",
+      "有睡眠线索",
+      "有活动线索",
+      "有压力线索",
+      "有日程线索"
+    ],
+    "emotionalArc": "今天主要呈现为 平静。",
+    "intentSummary": "用户想记录今天，重点涉及 学习、休息。偏好语气是更像我。"
+  },
+  "latestProfile": {
+    "date": "2026-05-18",
+    "explicit_feelings": [
+      "平静"
+    ],
+    "core_user_note": "上hiphop课跳舞被女孩子夸奖很开心",
+    "events": [
+      "上hiphop课跳舞被女孩子夸奖"
+    ],
+    "food": [
+      "咖啡",
+      "正餐",
+      "没怎么吃"
+    ],
+    "body_state": [
+      "睡眠一般",
+      "活动量较高",
+      "有一定压力感"
+    ],
+    "interpreted_mental_state": [
+      "积极",
+      "开心"
+    ],
+    "daily_rhythm": [
+      "节奏尚可",
+      "在慢慢处理事情"
+    ],
+    "day_summary": "今天用户学习、休息，上hiphop课跳舞被女孩子夸奖很开心，整体感觉平静，有一定压力感。"
+  },
+  "latestDraft": {
+    "title": "今天有点不一样",
+    "subtitle": "",
+    "tone": "更像我",
+    "body": "咖啡的香气还在，但正餐好像没怎么吃。下午上hiphop课跳舞的时候，真的超投入，而且被那个女孩子夸奖了，感觉整个人都亮了起来。学习的时候，脑子里总是会闪过她夸奖的画面，所以努力起来也更有动力。虽然有点累，但心里却很平静，觉得今天算是比较开心的一天。",
+    "sharedSentence": "感觉整个人都亮了起来。",
+    "qualityNotes": [
+      "删除了‘充满了阳光’，改为更贴近个人感受的描述。",
+      "调整了语言，使其更口语化，符合日记的风格。",
+      "避免了过度总结的表达，力求真实自然。"
+    ]
+  },
+  "latestRun": {
+    "id": "run-1786464648056",
+    "createdAt": "2026-08-11T16:10:48.056Z",
+    "rawContext": {
+      "date": "2026-05-18",
+      "timezone": "Asia/Shanghai",
+      "active_input": {
+        "feelings": [
+          {
+            "emoji": null,
+            "label": "平静",
+            "category": "feeling",
+            "source": "preset",
+            "user_text": null
+          }
+        ],
+        "activities": [
+          {
+            "emoji": null,
+            "label": "学习",
+            "category": "activity",
+            "source": "preset",
+            "user_text": null
+          },
+          {
+            "emoji": null,
+            "label": "休息",
+            "category": "activity",
+            "source": "preset",
+            "user_text": null
+          }
+        ],
+        "food": [
+          {
+            "emoji": null,
+            "label": "咖啡",
+            "category": "food",
+            "source": "preset",
+            "user_text": null
+          },
+          {
+            "emoji": null,
+            "label": "正餐",
+            "category": "food",
+            "source": "preset",
+            "user_text": null
+          },
+          {
+            "emoji": null,
+            "label": "没怎么吃",
+            "category": "food",
+            "source": "preset",
+            "user_text": null
+          }
+        ],
+        "key_fragments": [],
+        "free_text": "上hiphop课跳舞被女孩子夸奖很开心",
+        "image_inputs": [],
+        "audio_inputs": []
+      },
+      "passive_data": {
+        "sleep": {
+          "enabled": true,
+          "duration_minutes": 380,
+          "quality_score": 68,
+          "sleep_start": "01:20",
+          "sleep_end": "07:40",
+          "stability_score": 72,
+          "source": "wearable_or_health_app"
+        },
+        "activity": {
+          "enabled": true,
+          "steps": 6420,
+          "active_minutes": 38,
+          "exercise_records": [],
+          "source": "wearable_or_health_app"
+        },
+        "stress": {
+          "enabled": true,
+          "stress_score": 72,
+          "average_heart_rate": 88,
+          "high_stress_periods": [
+            {
+              "start": "14:00",
+              "end": "16:00"
+            }
+          ],
+          "source": "wearable_or_health_app"
+        },
+        "calendar": {
+          "enabled": true,
+          "events": [],
+          "summary": {
+            "event_count": 0,
+            "estimated_meeting_or_task_time": "about_2h"
+          }
+        }
+      },
+      "system_context": {
+        "generated_clues_from_ui": [
+          "低能量",
+          "睡眠一般",
+          "节奏尚可",
+          "在慢慢处理事情"
+        ],
+        "draft_status": "new_generation",
+        "language": "zh-CN"
+      },
+      "user_preferences": {
+        "diary_style": {
+          "tone": "更像我",
+          "avoid": [
+            "这样就好"
+          ]
+        }
+      }
+    },
+    "preprocessed": {
+      "normalizedFeelings": [
+        "平静"
+      ],
+      "normalizedActivities": [
+        "学习",
+        "休息"
+      ],
+      "normalizedFood": [
+        "咖啡",
+        "正餐",
+        "没怎么吃"
+      ],
+      "normalizedFragments": [],
+      "keywords": [
+        "上hiphop课跳舞被女孩子夸奖很开心"
+      ],
+      "cleanedFreeText": "上hiphop课跳舞被女孩子夸奖很开心",
+      "mergedSignals": [
+        "低能量",
+        "睡眠一般",
+        "节奏尚可",
+        "在慢慢处理事情",
+        "有睡眠线索",
+        "有活动线索",
+        "有压力线索",
+        "有日程线索"
+      ],
+      "emotionalArc": "今天主要呈现为 平静。",
+      "intentSummary": "用户想记录今天，重点涉及 学习、休息。偏好语气是更像我。"
+    },
+    "profile": {
+      "date": "2026-05-18",
+      "explicit_feelings": [
+        "平静"
+      ],
+      "core_user_note": "上hiphop课跳舞被女孩子夸奖很开心",
+      "events": [
+        "上hiphop课跳舞被女孩子夸奖"
+      ],
+      "food": [
+        "咖啡",
+        "正餐",
+        "没怎么吃"
+      ],
+      "body_state": [
+        "睡眠一般",
+        "活动量较高",
+        "有一定压力感"
+      ],
+      "interpreted_mental_state": [
+        "积极",
+        "开心"
+      ],
+      "daily_rhythm": [
+        "节奏尚可",
+        "在慢慢处理事情"
+      ],
+      "day_summary": "今天用户学习、休息，上hiphop课跳舞被女孩子夸奖很开心，整体感觉平静，有一定压力感。"
+    },
+    "draft": {
+      "title": "今天有点不一样",
+      "subtitle": "",
+      "tone": "更像我",
+      "body": "咖啡的香气还在，但正餐好像没怎么吃。下午上hiphop课跳舞的时候，真的超投入，而且被那个女孩子夸奖了，感觉整个人都亮了起来。学习的时候，脑子里总是会闪过她夸奖的画面，所以努力起来也更有动力。虽然有点累，但心里却很平静，觉得今天算是比较开心的一天。",
+      "sharedSentence": "感觉整个人都亮了起来。",
+      "qualityNotes": [
+        "删除了‘充满了阳光’，改为更贴近个人感受的描述。",
+        "调整了语言，使其更口语化，符合日记的风格。",
+        "避免了过度总结的表达，力求真实自然。"
+      ]
+    }
+  },
+  "diaries": [],
+  "draftBox": [
+    {
+      "id": "draft-1786464648055",
+      "createdAt": "2026-08-11T16:10:48.055Z",
+      "updatedAt": "2026-08-11T16:10:48.055Z",
+      "preview": "咖啡的香气还在，但正餐好像没怎么吃。下午上hiphop课跳舞的时候，真的超投入，",
+      "tone": "更像我",
+      "body": "咖啡的香气还在，但正餐好像没怎么吃。下午上hiphop课跳舞的时候，真的超投入，而且被那个女孩子夸奖了，感觉整个人都亮了起来。学习的时候，脑子里总是会闪过她夸奖的画面，所以努力起来也更有动力。虽然有点累，但心里却很平静，觉得今天算是比较开心的一天。"
+    },
+    {
+      "id": "draft-1786110876435",
+      "createdAt": "2026-08-07T13:54:36.435Z",
+      "updatedAt": "2026-08-07T13:54:36.435Z",
+      "preview": "今天好像被什么东西裹挟着，动作很慢，像冬日里的树，枝干上挂着薄薄的雾气。 阳光透",
+      "tone": "更像我",
+      "body": "今天好像被什么东西裹挟着，动作很慢，像冬日里的树，枝干上挂着薄薄的雾气。 阳光透过窗帘，在书桌上投下淡淡的光影，却没什么温度。 感觉身上有种不争气的疲惫，像刚睡醒的身体，没有办法立刻清醒过来。 晚上做了个短暂的休息，虽然睡眠时间不算短，但感觉深度不够。 这状态很稳定，却也有些难以捉摸，好像在慢慢地、不慌不忙地，处理着什么事情。"
+    },
+    {
+      "id": "draft-1786105511352",
+      "createdAt": "2026-08-07T12:25:11.352Z",
+      "updatedAt": "2026-08-07T12:25:11.352Z",
+      "preview": "今天感觉有些空洞，学习的时候总是注意力不太集中，像是被什么东西蒙住了。午饭出去吃",
+      "tone": "更像我",
+      "body": "今天感觉有些空洞，学习的时候总是注意力不太集中，像是被什么东西蒙住了。午饭出去吃日料，热气腾腾的拉面，也提不起什么精神。回来的路上，想找个地方稍微走走，结果热的厉害，一小会儿就累了。坐在阴凉处，看着阳光刺眼，心里更加烦闷。也许我需要好好调整一下自己的状态。"
+    },
+    {
+      "id": "draft-1786105266567",
+      "createdAt": "2026-08-07T12:21:06.567Z",
+      "updatedAt": "2026-08-07T12:21:06.567Z",
+      "preview": "今天基本上都在学习，感觉像是被困在房间里，课本上的文字像漂浮在空洞里，我努力抓住",
+      "tone": "更像我",
+      "body": "今天基本上都在学习，感觉像是被困在房间里，课本上的文字像漂浮在空洞里，我努力抓住，却总是找不到方向。晚上吃了点日料，鳗鱼的味道稍微好了一些，但太阳依然热，汗水湿透了衣服，走路也变得很慢。路上的人都在急匆匆地走着，像我一样，只是路边的一个影子。这种热，不仅仅是身体上的，还有一种自己不太明白的感受，像是压力，也像是对未来没有头绪。"
+    }
+  ],
+  "resonancePosts": [],
+  "privacySettings": {
+    "sleep": true,
+    "activity": true,
+    "heartRate": false,
+    "location": false,
+    "calendar": true
+  },
+  "preferences": {
+    "preferredTone": "更像我",
+    "styleNotes": [
+      "不要太像万能鸡汤",
+      "保留真实疲惫感",
+      "文字轻一点"
+    ],
+    "recentFeedback": []
+  },
+  "scheduleImports": [],
+  "modelLogs": [
+    {
+      "id": "model-log-1786464648052",
+      "at": "2026-08-11T16:10:48.052Z",
+      "stage": "inspect",
+      "model": "gemma3:4b",
+      "system": "你是 Moonote 的输出检查器。\n你的任务是检查并修正生成内容，让它更自然、不过度夸张、避免空泛套话。\n检查重点：\n1. 是否符合第一人称私人日记口吻\n2. 是否出现了总结腔、报告腔、鸡汤腔\n3. 是否引入了原输入没有的新人物、地点、因果\n4. sharedSentence 是否确实适合分享，且来自正文\n只输出 JSON，不要输出解释。",
+      "prompt": "Day Profile：\n{\n  \"date\": \"2026-05-18\",\n  \"explicit_feelings\": [\n    \"平静\"\n  ],\n  \"core_user_note\": \"上hiphop课跳舞被女孩子夸奖很开心\",\n  \"events\": [\n    \"上hiphop课跳舞被女孩子夸奖\"\n  ],\n  \"food\": [\n    \"咖啡\",\n    \"正餐\",\n    \"没怎么吃\"\n  ],\n  \"body_state\": [\n    \"睡眠一般\",\n    \"活动量较高\",\n    \"有一定压力感\"\n  ],\n  \"interpreted_mental_state\": [\n    \"积极\",\n    \"开心\"\n  ],\n  \"daily_rhythm\": [\n    \"节奏尚可\",\n    \"在慢慢处理事情\"\n  ],\n  \"day_summary\": \"今天用户学习、休息，上hiphop课跳舞被女孩子夸奖很开心，整体感觉平静，有一定压力感。\"\n}\n\n待检查草稿：\n{\n  \"title\": \"今天有点不一样\",\n  \"subtitle\": \"\",\n  \"tone\": \"更像我\",\n  \"body\": \"咖啡的香气还萦绕在鼻尖，但正餐好像没怎么吃。下午去上hiphop课，跳舞的过程真的特别投入，而且被女孩子夸奖了，感觉整个下午都充满了阳光。学习的时候，脑子里一直浮现着那个夸奖的瞬间，努力也更有动力了。虽然感觉有点疲惫，但平静的心情让我觉得一切都挺好的。嗯，今天可能是我比较开心的日子之一。\",\n  \"sharedSentence\": \"感觉整个下午都充满了阳光。\",\n  \"qualityNotes\": []\n}\n\n请返回字段：\n- title: string\n- body: string\n- sharedSentence: string\n- qualityNotes: string[]",
+      "rawResponse": "{\n  \"title\": \"今天有点不一样\",\n  \"body\": \"咖啡的香气还在，但正餐好像没怎么吃。下午上hiphop课跳舞的时候，真的超投入，而且被那个女孩子夸奖了，感觉整个人都亮了起来。学习的时候，脑子里总是会闪过她夸奖的画面，所以努力起来也更有动力。虽然有点累，但心里却很平静，觉得今天算是比较开心的一天。\",\n  \"sharedSentence\": \"感觉整个人都亮了起来。\",\n  \"qualityNotes\": [\n    \"删除了‘充满了阳光’，改为更贴近个人感受的描述。\",\n    \"调整了语言，使其更口语化，符合日记的风格。\",\n    \"避免了过度总结的表达，力求真实自然。\"\n  ]\n}",
+      "parsed": {
+        "title": "今天有点不一样",
+        "body": "咖啡的香气还在，但正餐好像没怎么吃。下午上hiphop课跳舞的时候，真的超投入，而且被那个女孩子夸奖了，感觉整个人都亮了起来。学习的时候，脑子里总是会闪过她夸奖的画面，所以努力起来也更有动力。虽然有点累，但心里却很平静，觉得今天算是比较开心的一天。",
+        "sharedSentence": "感觉整个人都亮了起来。",
+        "qualityNotes": [
+          "删除了‘充满了阳光’，改为更贴近个人感受的描述。",
+          "调整了语言，使其更口语化，符合日记的风格。",
+          "避免了过度总结的表达，力求真实自然。"
+        ]
+      },
+      "fallbackUsed": false,
+      "error": null
+    },
+    {
+      "id": "model-log-1786464629750",
+      "at": "2026-08-11T16:10:29.750Z",
+      "stage": "diary",
+      "model": "gemma3:4b",
+      "system": "你现在是一个日记生成器，你要帮我完成我的个人日记写作，根据我的各项要求、规则和我的具体内容，目标生成一篇语言流畅自然的个人日记。直接生成日记正文。\n\n规则：\n1. 使用第一人称“我”。\n2. 写成自然的私人日记，不要写成总结、报告、健康分析或任务复盘。\n3. 不要逐项复制我的日程内容。\n4. 不要分条列点地说话，而是自然地整体叙述。避免出现例如睡眠、压力、活动、心率、步数等起到结构作用的字段。\n5. 可以把数据转化为身体感受、情绪感受或当天状态。可以适当加入一些抒情、描写。\n6. 不要编造我提供的内容中没有提供的人物、地点、时间、事件或具体动作。\n7. 不要把普通情绪夸张成严重精神问题或医学问题。\n8. 不要使用鼓励式、鸡汤式、总结式结尾。(除非有特殊说明）\n9. 不要直接报数据。\n\n长度要求：\n写 5 到 7 句话。\n总长度控制在 120 到 200 个中文字符之间。",
+      "prompt": "原始点击与补充：\n{\n  \"feelings\": [\n    {\n      \"emoji\": null,\n      \"label\": \"平静\",\n      \"user_text\": null\n    }\n  ],\n  \"activities\": [\n    {\n      \"emoji\": null,\n      \"label\": \"学习\",\n      \"user_text\": null\n    },\n    {\n      \"emoji\": null,\n      \"label\": \"休息\",\n      \"user_text\": null\n    }\n  ],\n  \"food\": [\n    {\n      \"emoji\": null,\n      \"label\": \"咖啡\",\n      \"user_text\": null\n    },\n    {\n      \"emoji\": null,\n      \"label\": \"正餐\",\n      \"user_text\": null\n    },\n    {\n      \"emoji\": null,\n      \"label\": \"没怎么吃\",\n      \"user_text\": null\n    }\n  ],\n  \"key_fragments\": [],\n  \"free_text\": \"上hiphop课跳舞被女孩子夸奖很开心\",\n  \"image_inputs\": [],\n  \"audio_inputs\": []\n}\n\n原始 day context：\n{\n  \"date\": \"2026-05-18\",\n  \"timezone\": \"Asia/Shanghai\",\n  \"active_input\": {\n    \"feelings\": [\n      {\n        \"emoji\": null,\n        \"label\": \"平静\",\n        \"category\": \"feeling\",\n        \"source\": \"preset\",\n        \"user_text\": null\n      }\n    ],\n    \"activities\": [\n      {\n        \"emoji\": null,\n        \"label\": \"学习\",\n        \"category\": \"activity\",\n        \"source\": \"preset\",\n        \"user_text\": null\n      },\n      {\n        \"emoji\": null,\n        \"label\": \"休息\",\n        \"category\": \"activity\",\n        \"source\": \"preset\",\n        \"user_text\": null\n      }\n    ],\n    \"food\": [\n      {\n        \"emoji\": null,\n        \"label\": \"咖啡\",\n        \"category\": \"food\",\n        \"source\": \"preset\",\n        \"user_text\": null\n      },\n      {\n        \"emoji\": null,\n        \"label\": \"正餐\",\n        \"category\": \"food\",\n        \"source\": \"preset\",\n        \"user_text\": null\n      },\n      {\n        \"emoji\": null,\n        \"label\": \"没怎么吃\",\n        \"category\": \"food\",\n        \"source\": \"preset\",\n        \"user_text\": null\n      }\n    ],\n    \"key_fragments\": [],\n    \"free_text\": \"上hiphop课跳舞被女孩子夸奖很开心\",\n    \"image_inputs\": [],\n    \"audio_inputs\": []\n  },\n  \"passive_data\": {\n    \"sleep\": {\n      \"enabled\": true,\n      \"duration_minutes\": 380,\n      \"quality_score\": 68,\n      \"sleep_start\": \"01:20\",\n      \"sleep_end\": \"07:40\",\n      \"stability_score\": 72,\n      \"source\": \"wearable_or_health_app\"\n    },\n    \"activity\": {\n      \"enabled\": true,\n      \"steps\": 6420,\n      \"active_minutes\": 38,\n      \"exercise_records\": [],\n      \"source\": \"wearable_or_health_app\"\n    },\n    \"stress\": {\n      \"enabled\": true,\n      \"stress_score\": 72,\n      \"average_heart_rate\": 88,\n      \"high_stress_periods\": [\n        {\n          \"start\": \"14:00\",\n          \"end\": \"16:00\"\n        }\n      ],\n      \"source\": \"wearable_or_health_app\"\n    },\n    \"calendar\": {\n      \"enabled\": true,\n      \"events\": [],\n      \"summary\": {\n        \"event_count\": 0,\n        \"estimated_meeting_or_task_time\": \"about_2h\"\n      }\n    }\n  },\n  \"system_context\": {\n    \"generated_clues_from_ui\": [\n      \"低能量\",\n      \"睡眠一般\",\n      \"节奏尚可\",\n      \"在慢慢处理事情\"\n    ],\n    \"draft_status\": \"new_generation\",\n    \"language\": \"zh-CN\"\n  },\n  \"user_preferences\": {\n    \"diary_style\": {\n      \"tone\": \"更像我\",\n      \"avoid\": [\n        \"这样就好\"\n      ]\n    }\n  }\n}\n\n预处理结果：\n{\n  \"normalizedFeelings\": [\n    \"平静\"\n  ],\n  \"normalizedActivities\": [\n    \"学习\",\n    \"休息\"\n  ],\n  \"normalizedFood\": [\n    \"咖啡\",\n    \"正餐\",\n    \"没怎么吃\"\n  ],\n  \"normalizedFragments\": [],\n  \"keywords\": [\n    \"上hiphop课跳舞被女孩子夸奖很开心\"\n  ],\n  \"cleanedFreeText\": \"上hiphop课跳舞被女孩子夸奖很开心\",\n  \"mergedSignals\": [\n    \"低能量\",\n    \"睡眠一般\",\n    \"节奏尚可\",\n    \"在慢慢处理事情\",\n    \"有睡眠线索\",\n    \"有活动线索\",\n    \"有压力线索\",\n    \"有日程线索\"\n  ],\n  \"emotionalArc\": \"今天主要呈现为 平静。\",\n  \"intentSummary\": \"用户想记录今天，重点涉及 学习、休息。偏好语气是更像我。\"\n}\n\nday profile：\n{\n  \"date\": \"2026-05-18\",\n  \"explicit_feelings\": [\n    \"平静\"\n  ],\n  \"core_user_note\": \"上hiphop课跳舞被女孩子夸奖很开心\",\n  \"events\": [\n    \"上hiphop课跳舞被女孩子夸奖\"\n  ],\n  \"food\": [\n    \"咖啡\",\n    \"正餐\",\n    \"没怎么吃\"\n  ],\n  \"body_state\": [\n    \"睡眠一般\",\n    \"活动量较高\",\n    \"有一定压力感\"\n  ],\n  \"interpreted_mental_state\": [\n    \"积极\",\n    \"开心\"\n  ],\n  \"daily_rhythm\": [\n    \"节奏尚可\",\n    \"在慢慢处理事情\"\n  ],\n  \"day_summary\": \"今天用户学习、休息，上hiphop课跳舞被女孩子夸奖很开心，整体感觉平静，有一定压力感。\"\n}\n\n用户偏好：\n{\n  \"preferredTone\": \"更像我\",\n  \"styleNotes\": [\n    \"不要太像万能鸡汤\",\n    \"保留真实疲惫感\",\n    \"文字轻一点\"\n  ],\n  \"recentFeedback\": []\n}\n\n额外语气要求：更像我\n\n写作时必须参考用户主动点击的 feelings、activities、food、key_fragments 和 free_text。\n如果用户点了吃的或喝的，且内容适合进入日记语境，不要在理解阶段把它丢掉。\n\n请直接先在心里完成生成，再只输出以下 JSON：\n- title: string\n- body: string\n- sharedSentence: string\n\n其中：\n- body 必须是最终日记正文\n- sharedSentence 必须从 body 中截取一句适合分享到共鸣的话",
+      "rawResponse": "{\n  \"title\": \"今天有点不一样\",\n  \"body\": \"咖啡的香气还萦绕在鼻尖，但正餐好像没怎么吃。下午去上hiphop课，跳舞的过程真的特别投入，而且被女孩子夸奖了，感觉整个下午都充满了阳光。学习的时候，脑子里一直浮现着那个夸奖的瞬间，努力也更有动力了。虽然感觉有点疲惫，但平静的心情让我觉得一切都挺好的。嗯，今天可能是我比较开心的日子之一。\",\n  \"sharedSentence\": \"感觉整个下午都充满了阳光。\"\n}",
+      "parsed": {
+        "title": "今天有点不一样",
+        "body": "咖啡的香气还萦绕在鼻尖，但正餐好像没怎么吃。下午去上hiphop课，跳舞的过程真的特别投入，而且被女孩子夸奖了，感觉整个下午都充满了阳光。学习的时候，脑子里一直浮现着那个夸奖的瞬间，努力也更有动力了。虽然感觉有点疲惫，但平静的心情让我觉得一切都挺好的。嗯，今天可能是我比较开心的日子之一。",
+        "sharedSentence": "感觉整个下午都充满了阳光。"
+      },
+      "fallbackUsed": false,
+      "error": null
+    },
+    {
+      "id": "model-log-1786464608315",
+      "at": "2026-08-11T16:10:08.315Z",
+      "stage": "day_profile",
+      "model": "gemma3:4b",
+      "system": "你是信息解读员。\n\n任务\n\n将输入中的用户主动信息、系统数据和初步线索，整理成简洁、清晰的结构化 day profile，为后续日记生成提供依据。\n\n你需要：\n\n整理零散信息；\n将生硬的数据转换成自然的状态表达；\n将预设 emoji 转换为对应的文字标签；\n合并重复或含义接近的信息；\n优先保留用户主动输入的重要内容；\n概括今天发生了什么、用户感觉如何，以及身体和生活节奏的大致状态。\n\n规则\n只使用输入中已经存在的信息。\n不新增人物、地点、具体时间、具体事件、原因或因果关系。\n用户主动输入的优先级高于系统自动数据。\n预设 emoji 已有文字说明时，只保留文字标签。\nemoji 没有文字说明时，保留原 emoji。\n删除 null、空字符串、空数组、空图片和空语音字段。\n合并重复、近义或相互包含的信息，避免同一内容出现在多个字段中。\n可以将数据解读成自然状态，例如“睡眠一般”“活动量较高”“有一定压力感”，但不要过度推断。\n不进行医学判断、心理诊断或健康建议。\nexplicit_feelings 只填写用户主动表达或主动选择的情绪。\ninterpreted_mental_state 只填写根据系统数据或其他线索可以直接解读出的心理状态。\nevents 填写具体发生、完成、参与或记录的事项。\ndaily_rhythm 填写一天的忙闲程度、任务推进和整体节奏。\nday_summary 只概括已有信息，不新增解释。\n只输出 JSON，不输出分析过程或其他文字。",
+      "prompt": "用户主动点击与补充：\n{\n  \"feelings\": [\n    {\n      \"emoji\": null,\n      \"label\": \"平静\",\n      \"user_text\": null\n    }\n  ],\n  \"activities\": [\n    {\n      \"emoji\": null,\n      \"label\": \"学习\",\n      \"user_text\": null\n    },\n    {\n      \"emoji\": null,\n      \"label\": \"休息\",\n      \"user_text\": null\n    }\n  ],\n  \"food\": [\n    {\n      \"emoji\": null,\n      \"label\": \"咖啡\",\n      \"user_text\": null\n    },\n    {\n      \"emoji\": null,\n      \"label\": \"正餐\",\n      \"user_text\": null\n    },\n    {\n      \"emoji\": null,\n      \"label\": \"没怎么吃\",\n      \"user_text\": null\n    }\n  ],\n  \"key_fragments\": [],\n  \"free_text\": \"上hiphop课跳舞被女孩子夸奖很开心\",\n  \"image_inputs\": [],\n  \"audio_inputs\": []\n}\n\n预处理结果：\n{\n  \"normalizedFeelings\": [\n    \"平静\"\n  ],\n  \"normalizedActivities\": [\n    \"学习\",\n    \"休息\"\n  ],\n  \"normalizedFood\": [\n    \"咖啡\",\n    \"正餐\",\n    \"没怎么吃\"\n  ],\n  \"normalizedFragments\": [],\n  \"keywords\": [\n    \"上hiphop课跳舞被女孩子夸奖很开心\"\n  ],\n  \"cleanedFreeText\": \"上hiphop课跳舞被女孩子夸奖很开心\",\n  \"mergedSignals\": [\n    \"低能量\",\n    \"睡眠一般\",\n    \"节奏尚可\",\n    \"在慢慢处理事情\",\n    \"有睡眠线索\",\n    \"有活动线索\",\n    \"有压力线索\",\n    \"有日程线索\"\n  ],\n  \"emotionalArc\": \"今天主要呈现为 平静。\",\n  \"intentSummary\": \"用户想记录今天，重点涉及 学习、休息。偏好语气是更像我。\"\n}\n\n系统线索：\n{\n  \"date\": \"2026-05-18\",\n  \"timezone\": \"Asia/Shanghai\",\n  \"passive_data\": {\n    \"sleep\": {\n      \"enabled\": true,\n      \"duration_minutes\": 380,\n      \"quality_score\": 68,\n      \"sleep_start\": \"01:20\",\n      \"sleep_end\": \"07:40\",\n      \"stability_score\": 72,\n      \"source\": \"wearable_or_health_app\"\n    },\n    \"activity\": {\n      \"enabled\": true,\n      \"steps\": 6420,\n      \"active_minutes\": 38,\n      \"exercise_records\": [],\n      \"source\": \"wearable_or_health_app\"\n    },\n    \"stress\": {\n      \"enabled\": true,\n      \"stress_score\": 72,\n      \"average_heart_rate\": 88,\n      \"high_stress_periods\": [\n        {\n          \"start\": \"14:00\",\n          \"end\": \"16:00\"\n        }\n      ],\n      \"source\": \"wearable_or_health_app\"\n    },\n    \"calendar\": {\n      \"enabled\": true,\n      \"events\": [],\n      \"summary\": {\n        \"event_count\": 0,\n        \"estimated_meeting_or_task_time\": \"about_2h\"\n      }\n    }\n  },\n  \"system_context\": {\n    \"generated_clues_from_ui\": [\n      \"低能量\",\n      \"睡眠一般\",\n      \"节奏尚可\",\n      \"在慢慢处理事情\"\n    ],\n    \"draft_status\": \"new_generation\",\n    \"language\": \"zh-CN\"\n  }\n}\n\n提醒：\n- explicit_feelings 必须来自用户实际选择或主动输入\n- events 必须优先覆盖 activities、key_fragments、calendar events 中已经存在的内容\n- food 不能遗漏用户点选的食物或饮品\n- day_summary 只能概括已有内容，不能扩写出新情节\n\n请返回字段：\n- date: string\n- explicit_feelings: string[]\n- core_user_note: string\n- events: string[]\n- food: string[]\n- body_state: string[]\n- interpreted_mental_state: string[]\n- daily_rhythm: string[]\n- day_summary: string",
+      "rawResponse": "{\n  \"date\": \"2026-05-18\",\n  \"explicit_feelings\": [\n    \"平静\"\n  ],\n  \"core_user_note\": \"上hiphop课跳舞被女孩子夸奖很开心\",\n  \"events\": [\n    \"上hiphop课跳舞被女孩子夸奖\"\n  ],\n  \"food\": [\n    \"咖啡\",\n    \"正餐\",\n    \"没怎么吃\"\n  ],\n  \"body_state\": [\n    \"睡眠一般\",\n    \"活动量较高\",\n    \"有一定压力感\"\n  ],\n  \"interpreted_mental_state\": [\n    \"积极\",\n    \"开心\"\n  ],\n  \"daily_rhythm\": [\n    \"节奏尚可\",\n    \"在慢慢处理事情\"\n  ],\n  \"day_summary\": \"今天用户学习、休息，上hiphop课跳舞被女孩子夸奖很开心，整体感觉平静，有一定压力感。\"\n}",
+      "parsed": {
+        "date": "2026-05-18",
+        "explicit_feelings": [
+          "平静"
+        ],
+        "core_user_note": "上hiphop课跳舞被女孩子夸奖很开心",
+        "events": [
+          "上hiphop课跳舞被女孩子夸奖"
+        ],
+        "food": [
+          "咖啡",
+          "正餐",
+          "没怎么吃"
+        ],
+        "body_state": [
+          "睡眠一般",
+          "活动量较高",
+          "有一定压力感"
+        ],
+        "interpreted_mental_state": [
+          "积极",
+          "开心"
+        ],
+        "daily_rhythm": [
+          "节奏尚可",
+          "在慢慢处理事情"
+        ],
+        "day_summary": "今天用户学习、休息，上hiphop课跳舞被女孩子夸奖很开心，整体感觉平静，有一定压力感。"
+      },
+      "fallbackUsed": false,
+      "error": null
+    },
+    {
+      "id": "model-log-1786464580688",
+      "at": "2026-08-11T16:09:40.688Z",
+      "stage": "preprocess",
+      "model": "gemma3:4b",
+      "system": "你是 Moonote 的输入预处理器。\n你的任务是把用户每一步主动点击或补充的内容，连同系统信号一起整理成结构化 JSON。\n你必须完整参考：\n- feelings\n- activities\n- food\n- key_fragments\n- free_text\n- image_inputs\n- audio_inputs\n不得忽略用户点选的食物、活动、情绪或关键片段。\n只输出 JSON，不要输出解释。",
+      "prompt": "原始 day context：\n{\n  \"date\": \"2026-05-18\",\n  \"timezone\": \"Asia/Shanghai\",\n  \"active_input\": {\n    \"feelings\": [\n      {\n        \"emoji\": null,\n        \"label\": \"平静\",\n        \"category\": \"feeling\",\n        \"source\": \"preset\",\n        \"user_text\": null\n      }\n    ],\n    \"activities\": [\n      {\n        \"emoji\": null,\n        \"label\": \"学习\",\n        \"category\": \"activity\",\n        \"source\": \"preset\",\n        \"user_text\": null\n      },\n      {\n        \"emoji\": null,\n        \"label\": \"休息\",\n        \"category\": \"activity\",\n        \"source\": \"preset\",\n        \"user_text\": null\n      }\n    ],\n    \"food\": [\n      {\n        \"emoji\": null,\n        \"label\": \"咖啡\",\n        \"category\": \"food\",\n        \"source\": \"preset\",\n        \"user_text\": null\n      },\n      {\n        \"emoji\": null,\n        \"label\": \"正餐\",\n        \"category\": \"food\",\n        \"source\": \"preset\",\n        \"user_text\": null\n      },\n      {\n        \"emoji\": null,\n        \"label\": \"没怎么吃\",\n        \"category\": \"food\",\n        \"source\": \"preset\",\n        \"user_text\": null\n      }\n    ],\n    \"key_fragments\": [],\n    \"free_text\": \"上hiphop课跳舞被女孩子夸奖很开心\",\n    \"image_inputs\": [],\n    \"audio_inputs\": []\n  },\n  \"passive_data\": {\n    \"sleep\": {\n      \"enabled\": true,\n      \"duration_minutes\": 380,\n      \"quality_score\": 68,\n      \"sleep_start\": \"01:20\",\n      \"sleep_end\": \"07:40\",\n      \"stability_score\": 72,\n      \"source\": \"wearable_or_health_app\"\n    },\n    \"activity\": {\n      \"enabled\": true,\n      \"steps\": 6420,\n      \"active_minutes\": 38,\n      \"exercise_records\": [],\n      \"source\": \"wearable_or_health_app\"\n    },\n    \"stress\": {\n      \"enabled\": true,\n      \"stress_score\": 72,\n      \"average_heart_rate\": 88,\n      \"high_stress_periods\": [\n        {\n          \"start\": \"14:00\",\n          \"end\": \"16:00\"\n        }\n      ],\n      \"source\": \"wearable_or_health_app\"\n    },\n    \"calendar\": {\n      \"enabled\": true,\n      \"events\": [],\n      \"summary\": {\n        \"event_count\": 0,\n        \"estimated_meeting_or_task_time\": \"about_2h\"\n      }\n    }\n  },\n  \"system_context\": {\n    \"generated_clues_from_ui\": [\n      \"低能量\",\n      \"睡眠一般\",\n      \"节奏尚可\",\n      \"在慢慢处理事情\"\n    ],\n    \"draft_status\": \"new_generation\",\n    \"language\": \"zh-CN\"\n  },\n  \"user_preferences\": {\n    \"diary_style\": {\n      \"tone\": \"更像我\",\n      \"avoid\": [\n        \"这样就好\"\n      ]\n    }\n  }\n}\n\n其中用户主动选择与补充如下：\n{\n  \"feelings\": [\n    {\n      \"emoji\": null,\n      \"label\": \"平静\",\n      \"user_text\": null\n    }\n  ],\n  \"activities\": [\n    {\n      \"emoji\": null,\n      \"label\": \"学习\",\n      \"user_text\": null\n    },\n    {\n      \"emoji\": null,\n      \"label\": \"休息\",\n      \"user_text\": null\n    }\n  ],\n  \"food\": [\n    {\n      \"emoji\": null,\n      \"label\": \"咖啡\",\n      \"user_text\": null\n    },\n    {\n      \"emoji\": null,\n      \"label\": \"正餐\",\n      \"user_text\": null\n    },\n    {\n      \"emoji\": null,\n      \"label\": \"没怎么吃\",\n      \"user_text\": null\n    }\n  ],\n  \"key_fragments\": [],\n  \"free_text\": \"上hiphop课跳舞被女孩子夸奖很开心\",\n  \"image_inputs\": [],\n  \"audio_inputs\": []\n}\n\n用户偏好：\n{\n  \"preferredTone\": \"更像我\",\n  \"styleNotes\": [\n    \"不要太像万能鸡汤\",\n    \"保留真实疲惫感\",\n    \"文字轻一点\"\n  ],\n  \"recentFeedback\": []\n}\n\n要求：\n- feelings 里的每一个选项都要被阅读\n- activities 里的每一个选项都要被阅读\n- food 里的每一个选项都要被阅读\n- key_fragments 里的每一个选项都要被阅读\n- free_text 有内容时优先保留\n- 不能把用户点过的类别直接丢掉\n\n请返回字段：\n- normalizedFeelings: string[]\n- normalizedActivities: string[]\n- normalizedFood: string[]\n- normalizedFragments: string[]\n- keywords: string[]\n- cleanedFreeText: string\n- mergedSignals: string[]\n- emotionalArc: string\n- intentSummary: string",
+      "rawResponse": null,
+      "parsed": {
+        "normalizedFeelings": [
+          "平静"
+        ],
+        "normalizedActivities": [
+          "学习",
+          "休息"
+        ],
+        "normalizedFood": [
+          "咖啡",
+          "正餐",
+          "没怎么吃"
+        ],
+        "normalizedFragments": [],
+        "keywords": [
+          "上hiphop课跳舞被女孩子夸奖很开心"
+        ],
+        "cleanedFreeText": "上hiphop课跳舞被女孩子夸奖很开心",
+        "mergedSignals": [
+          "低能量",
+          "睡眠一般",
+          "节奏尚可",
+          "在慢慢处理事情",
+          "有睡眠线索",
+          "有活动线索",
+          "有压力线索",
+          "有日程线索"
+        ],
+        "emotionalArc": "今天主要呈现为 平静。",
+        "intentSummary": "用户想记录今天，重点涉及 学习、休息。偏好语气是更像我。"
+      },
+      "fallbackUsed": true,
+      "error": "This operation was aborted"
+    },
+    {
+      "id": "model-log-1786464580680",
+      "at": "2026-08-11T16:09:40.681Z",
+      "stage": "preprocess",
+      "model": "gemma3:4b",
+      "system": "你是 Moonote 的输入预处理器。\n你的任务是把用户每一步主动点击或补充的内容，连同系统信号一起整理成结构化 JSON。\n你必须完整参考：\n- feelings\n- activities\n- food\n- key_fragments\n- free_text\n- image_inputs\n- audio_inputs\n不得忽略用户点选的食物、活动、情绪或关键片段。\n只输出 JSON，不要输出解释。",
+      "prompt": "原始 day context：\n{\n  \"date\": \"2026-05-18\",\n  \"timezone\": \"Asia/Shanghai\",\n  \"active_input\": {\n    \"feelings\": [\n      {\n        \"emoji\": null,\n        \"label\": \"平静\",\n        \"category\": \"feeling\",\n        \"source\": \"preset\",\n        \"user_text\": null\n      }\n    ],\n    \"activities\": [\n      {\n        \"emoji\": null,\n        \"label\": \"学习\",\n        \"category\": \"activity\",\n        \"source\": \"preset\",\n        \"user_text\": null\n      },\n      {\n        \"emoji\": null,\n        \"label\": \"休息\",\n        \"category\": \"activity\",\n        \"source\": \"preset\",\n        \"user_text\": null\n      }\n    ],\n    \"food\": [\n      {\n        \"emoji\": null,\n        \"label\": \"咖啡\",\n        \"category\": \"food\",\n        \"source\": \"preset\",\n        \"user_text\": null\n      },\n      {\n        \"emoji\": null,\n        \"label\": \"正餐\",\n        \"category\": \"food\",\n        \"source\": \"preset\",\n        \"user_text\": null\n      },\n      {\n        \"emoji\": null,\n        \"label\": \"没怎么吃\",\n        \"category\": \"food\",\n        \"source\": \"preset\",\n        \"user_text\": null\n      }\n    ],\n    \"key_fragments\": [],\n    \"free_text\": \"上hiphop课跳舞被女孩子夸奖很开心\",\n    \"image_inputs\": [],\n    \"audio_inputs\": []\n  },\n  \"passive_data\": {\n    \"sleep\": {\n      \"enabled\": true,\n      \"duration_minutes\": 380,\n      \"quality_score\": 68,\n      \"sleep_start\": \"01:20\",\n      \"sleep_end\": \"07:40\",\n      \"stability_score\": 72,\n      \"source\": \"wearable_or_health_app\"\n    },\n    \"activity\": {\n      \"enabled\": true,\n      \"steps\": 6420,\n      \"active_minutes\": 38,\n      \"exercise_records\": [],\n      \"source\": \"wearable_or_health_app\"\n    },\n    \"stress\": {\n      \"enabled\": true,\n      \"stress_score\": 72,\n      \"average_heart_rate\": 88,\n      \"high_stress_periods\": [\n        {\n          \"start\": \"14:00\",\n          \"end\": \"16:00\"\n        }\n      ],\n      \"source\": \"wearable_or_health_app\"\n    },\n    \"calendar\": {\n      \"enabled\": true,\n      \"events\": [],\n      \"summary\": {\n        \"event_count\": 0,\n        \"estimated_meeting_or_task_time\": \"about_2h\"\n      }\n    }\n  },\n  \"system_context\": {\n    \"generated_clues_from_ui\": [\n      \"低能量\",\n      \"睡眠一般\",\n      \"节奏尚可\",\n      \"在慢慢处理事情\"\n    ],\n    \"draft_status\": \"new_generation\",\n    \"language\": \"zh-CN\"\n  },\n  \"user_preferences\": {\n    \"diary_style\": {\n      \"tone\": \"更像我\",\n      \"avoid\": [\n        \"这样就好\"\n      ]\n    }\n  }\n}\n\n其中用户主动选择与补充如下：\n{\n  \"feelings\": [\n    {\n      \"emoji\": null,\n      \"label\": \"平静\",\n      \"user_text\": null\n    }\n  ],\n  \"activities\": [\n    {\n      \"emoji\": null,\n      \"label\": \"学习\",\n      \"user_text\": null\n    },\n    {\n      \"emoji\": null,\n      \"label\": \"休息\",\n      \"user_text\": null\n    }\n  ],\n  \"food\": [\n    {\n      \"emoji\": null,\n      \"label\": \"咖啡\",\n      \"user_text\": null\n    },\n    {\n      \"emoji\": null,\n      \"label\": \"正餐\",\n      \"user_text\": null\n    },\n    {\n      \"emoji\": null,\n      \"label\": \"没怎么吃\",\n      \"user_text\": null\n    }\n  ],\n  \"key_fragments\": [],\n  \"free_text\": \"上hiphop课跳舞被女孩子夸奖很开心\",\n  \"image_inputs\": [],\n  \"audio_inputs\": []\n}\n\n用户偏好：\n{\n  \"preferredTone\": \"更像我\",\n  \"styleNotes\": [\n    \"不要太像万能鸡汤\",\n    \"保留真实疲惫感\",\n    \"文字轻一点\"\n  ],\n  \"recentFeedback\": []\n}\n\n要求：\n- feelings 里的每一个选项都要被阅读\n- activities 里的每一个选项都要被阅读\n- food 里的每一个选项都要被阅读\n- key_fragments 里的每一个选项都要被阅读\n- free_text 有内容时优先保留\n- 不能把用户点过的类别直接丢掉\n\n请返回字段：\n- normalizedFeelings: string[]\n- normalizedActivities: string[]\n- normalizedFood: string[]\n- normalizedFragments: string[]\n- keywords: string[]\n- cleanedFreeText: string\n- mergedSignals: string[]\n- emotionalArc: string\n- intentSummary: string",
+      "rawResponse": null,
+      "parsed": null,
+      "fallbackUsed": false,
+      "error": "This operation was aborted"
+    },
+    {
+      "id": "model-log-1786463367288",
+      "at": "2026-08-11T15:49:27.288Z",
+      "stage": "day_profile",
+      "model": "gemma3:4b",
+      "system": "你是信息解读员。\n\n任务\n\n将输入中的用户主动信息、系统数据和初步线索，整理成简洁、清晰的结构化 day profile，为后续日记生成提供依据。\n\n你需要：\n\n整理零散信息；\n将生硬的数据转换成自然的状态表达；\n将预设 emoji 转换为对应的文字标签；\n合并重复或含义接近的信息；\n优先保留用户主动输入的重要内容；\n概括今天发生了什么、用户感觉如何，以及身体和生活节奏的大致状态。\n\n规则\n只使用输入中已经存在的信息。\n不新增人物、地点、具体时间、具体事件、原因或因果关系。\n用户主动输入的优先级高于系统自动数据。\n预设 emoji 已有文字说明时，只保留文字标签。\nemoji 没有文字说明时，保留原 emoji。\n删除 null、空字符串、空数组、空图片和空语音字段。\n合并重复、近义或相互包含的信息，避免同一内容出现在多个字段中。\n可以将数据解读成自然状态，例如“睡眠一般”“活动量较高”“有一定压力感”，但不要过度推断。\n不进行医学判断、心理诊断或健康建议。\nexplicit_feelings 只填写用户主动表达或主动选择的情绪。\ninterpreted_mental_state 只填写根据系统数据或其他线索可以直接解读出的心理状态。\nevents 填写具体发生、完成、参与或记录的事项。\ndaily_rhythm 填写一天的忙闲程度、任务推进和整体节奏。\nday_summary 只概括已有信息，不新增解释。\n只输出 JSON，不输出分析过程或其他文字。",
+      "prompt": "用户主动点击与补充：\n{\n  \"feelings\": [],\n  \"activities\": [],\n  \"food\": [],\n  \"key_fragments\": [],\n  \"free_text\": \"\",\n  \"image_inputs\": [],\n  \"audio_inputs\": []\n}\n\n预处理结果：\n{\n  \"normalizedFeelings\": [],\n  \"normalizedActivities\": [],\n  \"normalizedFood\": [],\n  \"normalizedFragments\": [],\n  \"keywords\": [],\n  \"cleanedFreeText\": \"\",\n  \"mergedSignals\": [\n    \"低能量\",\n    \"睡眠一般\",\n    \"节奏尚可\",\n    \"在慢慢处理事情\",\n    \"有睡眠线索\",\n    \"有活动线索\",\n    \"有压力线索\",\n    \"有日程线索\"\n  ],\n  \"emotionalArc\": \"今天的情绪表达比较克制。\",\n  \"intentSummary\": \"用户想记录今天的整体状态。偏好语气是更像我。\"\n}\n\n系统线索：\n{\n  \"date\": \"2026-05-18\",\n  \"timezone\": \"Asia/Shanghai\",\n  \"passive_data\": {\n    \"sleep\": {\n      \"enabled\": true,\n      \"duration_minutes\": 380,\n      \"quality_score\": 68,\n      \"sleep_start\": \"01:20\",\n      \"sleep_end\": \"07:40\",\n      \"stability_score\": 72,\n      \"source\": \"wearable_or_health_app\"\n    },\n    \"activity\": {\n      \"enabled\": true,\n      \"steps\": 6420,\n      \"active_minutes\": 38,\n      \"exercise_records\": [],\n      \"source\": \"wearable_or_health_app\"\n    },\n    \"stress\": {\n      \"enabled\": true,\n      \"stress_score\": 72,\n      \"average_heart_rate\": 88,\n      \"high_stress_periods\": [\n        {\n          \"start\": \"14:00\",\n          \"end\": \"16:00\"\n        }\n      ],\n      \"source\": \"wearable_or_health_app\"\n    },\n    \"calendar\": {\n      \"enabled\": true,\n      \"events\": [],\n      \"summary\": {\n        \"event_count\": 0,\n        \"estimated_meeting_or_task_time\": \"about_2h\"\n      }\n    }\n  },\n  \"system_context\": {\n    \"generated_clues_from_ui\": [\n      \"低能量\",\n      \"睡眠一般\",\n      \"节奏尚可\",\n      \"在慢慢处理事情\"\n    ],\n    \"draft_status\": \"new_generation\",\n    \"language\": \"zh-CN\"\n  }\n}\n\n提醒：\n- explicit_feelings 必须来自用户实际选择或主动输入\n- events 必须优先覆盖 activities、key_fragments、calendar events 中已经存在的内容\n- food 不能遗漏用户点选的食物或饮品\n- day_summary 只能概括已有内容，不能扩写出新情节\n\n请返回字段：\n- date: string\n- explicit_feelings: string[]\n- core_user_note: string\n- events: string[]\n- food: string[]\n- body_state: string[]\n- interpreted_mental_state: string[]\n- daily_rhythm: string[]\n- day_summary: string",
+      "rawResponse": null,
+      "parsed": {
+        "date": "2026-05-18",
+        "explicit_feelings": [],
+        "core_user_note": "",
+        "events": [],
+        "food": [],
+        "body_state": [
+          "睡眠一般",
+          "有活动记录"
+        ],
+        "interpreted_mental_state": [
+          "低能量",
+          "睡眠一般",
+          "节奏尚可",
+          "在慢慢处理事情",
+          "有睡眠线索",
+          "有活动线索",
+          "有压力线索",
+          "有日程线索"
+        ],
+        "daily_rhythm": [
+          "用户想记录今天的整体状态。偏好语气是更像我。"
+        ],
+        "day_summary": "今天的情绪表达比较克制。"
+      },
+      "fallbackUsed": true,
+      "error": "This operation was aborted"
+    },
+    {
+      "id": "model-log-1786463367285",
+      "at": "2026-08-11T15:49:27.285Z",
+      "stage": "day_profile",
+      "model": "gemma3:4b",
+      "system": "你是信息解读员。\n\n任务\n\n将输入中的用户主动信息、系统数据和初步线索，整理成简洁、清晰的结构化 day profile，为后续日记生成提供依据。\n\n你需要：\n\n整理零散信息；\n将生硬的数据转换成自然的状态表达；\n将预设 emoji 转换为对应的文字标签；\n合并重复或含义接近的信息；\n优先保留用户主动输入的重要内容；\n概括今天发生了什么、用户感觉如何，以及身体和生活节奏的大致状态。\n\n规则\n只使用输入中已经存在的信息。\n不新增人物、地点、具体时间、具体事件、原因或因果关系。\n用户主动输入的优先级高于系统自动数据。\n预设 emoji 已有文字说明时，只保留文字标签。\nemoji 没有文字说明时，保留原 emoji。\n删除 null、空字符串、空数组、空图片和空语音字段。\n合并重复、近义或相互包含的信息，避免同一内容出现在多个字段中。\n可以将数据解读成自然状态，例如“睡眠一般”“活动量较高”“有一定压力感”，但不要过度推断。\n不进行医学判断、心理诊断或健康建议。\nexplicit_feelings 只填写用户主动表达或主动选择的情绪。\ninterpreted_mental_state 只填写根据系统数据或其他线索可以直接解读出的心理状态。\nevents 填写具体发生、完成、参与或记录的事项。\ndaily_rhythm 填写一天的忙闲程度、任务推进和整体节奏。\nday_summary 只概括已有信息，不新增解释。\n只输出 JSON，不输出分析过程或其他文字。",
+      "prompt": "用户主动点击与补充：\n{\n  \"feelings\": [],\n  \"activities\": [],\n  \"food\": [],\n  \"key_fragments\": [],\n  \"free_text\": \"\",\n  \"image_inputs\": [],\n  \"audio_inputs\": []\n}\n\n预处理结果：\n{\n  \"normalizedFeelings\": [],\n  \"normalizedActivities\": [],\n  \"normalizedFood\": [],\n  \"normalizedFragments\": [],\n  \"keywords\": [],\n  \"cleanedFreeText\": \"\",\n  \"mergedSignals\": [\n    \"低能量\",\n    \"睡眠一般\",\n    \"节奏尚可\",\n    \"在慢慢处理事情\",\n    \"有睡眠线索\",\n    \"有活动线索\",\n    \"有压力线索\",\n    \"有日程线索\"\n  ],\n  \"emotionalArc\": \"今天的情绪表达比较克制。\",\n  \"intentSummary\": \"用户想记录今天的整体状态。偏好语气是更像我。\"\n}\n\n系统线索：\n{\n  \"date\": \"2026-05-18\",\n  \"timezone\": \"Asia/Shanghai\",\n  \"passive_data\": {\n    \"sleep\": {\n      \"enabled\": true,\n      \"duration_minutes\": 380,\n      \"quality_score\": 68,\n      \"sleep_start\": \"01:20\",\n      \"sleep_end\": \"07:40\",\n      \"stability_score\": 72,\n      \"source\": \"wearable_or_health_app\"\n    },\n    \"activity\": {\n      \"enabled\": true,\n      \"steps\": 6420,\n      \"active_minutes\": 38,\n      \"exercise_records\": [],\n      \"source\": \"wearable_or_health_app\"\n    },\n    \"stress\": {\n      \"enabled\": true,\n      \"stress_score\": 72,\n      \"average_heart_rate\": 88,\n      \"high_stress_periods\": [\n        {\n          \"start\": \"14:00\",\n          \"end\": \"16:00\"\n        }\n      ],\n      \"source\": \"wearable_or_health_app\"\n    },\n    \"calendar\": {\n      \"enabled\": true,\n      \"events\": [],\n      \"summary\": {\n        \"event_count\": 0,\n        \"estimated_meeting_or_task_time\": \"about_2h\"\n      }\n    }\n  },\n  \"system_context\": {\n    \"generated_clues_from_ui\": [\n      \"低能量\",\n      \"睡眠一般\",\n      \"节奏尚可\",\n      \"在慢慢处理事情\"\n    ],\n    \"draft_status\": \"new_generation\",\n    \"language\": \"zh-CN\"\n  }\n}\n\n提醒：\n- explicit_feelings 必须来自用户实际选择或主动输入\n- events 必须优先覆盖 activities、key_fragments、calendar events 中已经存在的内容\n- food 不能遗漏用户点选的食物或饮品\n- day_summary 只能概括已有内容，不能扩写出新情节\n\n请返回字段：\n- date: string\n- explicit_feelings: string[]\n- core_user_note: string\n- events: string[]\n- food: string[]\n- body_state: string[]\n- interpreted_mental_state: string[]\n- daily_rhythm: string[]\n- day_summary: string",
+      "rawResponse": null,
+      "parsed": null,
+      "fallbackUsed": false,
+      "error": "This operation was aborted"
+    },
+    {
+      "id": "model-log-1786463337276",
+      "at": "2026-08-11T15:48:57.276Z",
+      "stage": "preprocess",
+      "model": "gemma3:4b",
+      "system": "你是 Moonote 的输入预处理器。\n你的任务是把用户每一步主动点击或补充的内容，连同系统信号一起整理成结构化 JSON。\n你必须完整参考：\n- feelings\n- activities\n- food\n- key_fragments\n- free_text\n- image_inputs\n- audio_inputs\n不得忽略用户点选的食物、活动、情绪或关键片段。\n只输出 JSON，不要输出解释。",
+      "prompt": "原始 day context：\n{\n  \"date\": \"2026-05-18\",\n  \"timezone\": \"Asia/Shanghai\",\n  \"active_input\": {\n    \"feelings\": [],\n    \"activities\": [],\n    \"food\": [],\n    \"key_fragments\": [],\n    \"free_text\": \"\",\n    \"image_inputs\": [],\n    \"audio_inputs\": []\n  },\n  \"passive_data\": {\n    \"sleep\": {\n      \"enabled\": true,\n      \"duration_minutes\": 380,\n      \"quality_score\": 68,\n      \"sleep_start\": \"01:20\",\n      \"sleep_end\": \"07:40\",\n      \"stability_score\": 72,\n      \"source\": \"wearable_or_health_app\"\n    },\n    \"activity\": {\n      \"enabled\": true,\n      \"steps\": 6420,\n      \"active_minutes\": 38,\n      \"exercise_records\": [],\n      \"source\": \"wearable_or_health_app\"\n    },\n    \"stress\": {\n      \"enabled\": true,\n      \"stress_score\": 72,\n      \"average_heart_rate\": 88,\n      \"high_stress_periods\": [\n        {\n          \"start\": \"14:00\",\n          \"end\": \"16:00\"\n        }\n      ],\n      \"source\": \"wearable_or_health_app\"\n    },\n    \"calendar\": {\n      \"enabled\": true,\n      \"events\": [],\n      \"summary\": {\n        \"event_count\": 0,\n        \"estimated_meeting_or_task_time\": \"about_2h\"\n      }\n    }\n  },\n  \"system_context\": {\n    \"generated_clues_from_ui\": [\n      \"低能量\",\n      \"睡眠一般\",\n      \"节奏尚可\",\n      \"在慢慢处理事情\"\n    ],\n    \"draft_status\": \"new_generation\",\n    \"language\": \"zh-CN\"\n  },\n  \"user_preferences\": {\n    \"diary_style\": {\n      \"tone\": \"更像我\",\n      \"avoid\": [\n        \"这样就好\"\n      ]\n    }\n  }\n}\n\n其中用户主动选择与补充如下：\n{\n  \"feelings\": [],\n  \"activities\": [],\n  \"food\": [],\n  \"key_fragments\": [],\n  \"free_text\": \"\",\n  \"image_inputs\": [],\n  \"audio_inputs\": []\n}\n\n用户偏好：\n{\n  \"preferredTone\": \"更像我\",\n  \"styleNotes\": [\n    \"不要太像万能鸡汤\",\n    \"保留真实疲惫感\",\n    \"文字轻一点\"\n  ],\n  \"recentFeedback\": []\n}\n\n要求：\n- feelings 里的每一个选项都要被阅读\n- activities 里的每一个选项都要被阅读\n- food 里的每一个选项都要被阅读\n- key_fragments 里的每一个选项都要被阅读\n- free_text 有内容时优先保留\n- 不能把用户点过的类别直接丢掉\n\n请返回字段：\n- normalizedFeelings: string[]\n- normalizedActivities: string[]\n- normalizedFood: string[]\n- normalizedFragments: string[]\n- keywords: string[]\n- cleanedFreeText: string\n- mergedSignals: string[]\n- emotionalArc: string\n- intentSummary: string",
+      "rawResponse": null,
+      "parsed": {
+        "normalizedFeelings": [],
+        "normalizedActivities": [],
+        "normalizedFood": [],
+        "normalizedFragments": [],
+        "keywords": [],
+        "cleanedFreeText": "",
+        "mergedSignals": [
+          "低能量",
+          "睡眠一般",
+          "节奏尚可",
+          "在慢慢处理事情",
+          "有睡眠线索",
+          "有活动线索",
+          "有压力线索",
+          "有日程线索"
+        ],
+        "emotionalArc": "今天的情绪表达比较克制。",
+        "intentSummary": "用户想记录今天的整体状态。偏好语气是更像我。"
+      },
+      "fallbackUsed": true,
+      "error": "This operation was aborted"
+    },
+    {
+      "id": "model-log-1786463337269",
+      "at": "2026-08-11T15:48:57.269Z",
+      "stage": "preprocess",
+      "model": "gemma3:4b",
+      "system": "你是 Moonote 的输入预处理器。\n你的任务是把用户每一步主动点击或补充的内容，连同系统信号一起整理成结构化 JSON。\n你必须完整参考：\n- feelings\n- activities\n- food\n- key_fragments\n- free_text\n- image_inputs\n- audio_inputs\n不得忽略用户点选的食物、活动、情绪或关键片段。\n只输出 JSON，不要输出解释。",
+      "prompt": "原始 day context：\n{\n  \"date\": \"2026-05-18\",\n  \"timezone\": \"Asia/Shanghai\",\n  \"active_input\": {\n    \"feelings\": [],\n    \"activities\": [],\n    \"food\": [],\n    \"key_fragments\": [],\n    \"free_text\": \"\",\n    \"image_inputs\": [],\n    \"audio_inputs\": []\n  },\n  \"passive_data\": {\n    \"sleep\": {\n      \"enabled\": true,\n      \"duration_minutes\": 380,\n      \"quality_score\": 68,\n      \"sleep_start\": \"01:20\",\n      \"sleep_end\": \"07:40\",\n      \"stability_score\": 72,\n      \"source\": \"wearable_or_health_app\"\n    },\n    \"activity\": {\n      \"enabled\": true,\n      \"steps\": 6420,\n      \"active_minutes\": 38,\n      \"exercise_records\": [],\n      \"source\": \"wearable_or_health_app\"\n    },\n    \"stress\": {\n      \"enabled\": true,\n      \"stress_score\": 72,\n      \"average_heart_rate\": 88,\n      \"high_stress_periods\": [\n        {\n          \"start\": \"14:00\",\n          \"end\": \"16:00\"\n        }\n      ],\n      \"source\": \"wearable_or_health_app\"\n    },\n    \"calendar\": {\n      \"enabled\": true,\n      \"events\": [],\n      \"summary\": {\n        \"event_count\": 0,\n        \"estimated_meeting_or_task_time\": \"about_2h\"\n      }\n    }\n  },\n  \"system_context\": {\n    \"generated_clues_from_ui\": [\n      \"低能量\",\n      \"睡眠一般\",\n      \"节奏尚可\",\n      \"在慢慢处理事情\"\n    ],\n    \"draft_status\": \"new_generation\",\n    \"language\": \"zh-CN\"\n  },\n  \"user_preferences\": {\n    \"diary_style\": {\n      \"tone\": \"更像我\",\n      \"avoid\": [\n        \"这样就好\"\n      ]\n    }\n  }\n}\n\n其中用户主动选择与补充如下：\n{\n  \"feelings\": [],\n  \"activities\": [],\n  \"food\": [],\n  \"key_fragments\": [],\n  \"free_text\": \"\",\n  \"image_inputs\": [],\n  \"audio_inputs\": []\n}\n\n用户偏好：\n{\n  \"preferredTone\": \"更像我\",\n  \"styleNotes\": [\n    \"不要太像万能鸡汤\",\n    \"保留真实疲惫感\",\n    \"文字轻一点\"\n  ],\n  \"recentFeedback\": []\n}\n\n要求：\n- feelings 里的每一个选项都要被阅读\n- activities 里的每一个选项都要被阅读\n- food 里的每一个选项都要被阅读\n- key_fragments 里的每一个选项都要被阅读\n- free_text 有内容时优先保留\n- 不能把用户点过的类别直接丢掉\n\n请返回字段：\n- normalizedFeelings: string[]\n- normalizedActivities: string[]\n- normalizedFood: string[]\n- normalizedFragments: string[]\n- keywords: string[]\n- cleanedFreeText: string\n- mergedSignals: string[]\n- emotionalArc: string\n- intentSummary: string",
+      "rawResponse": null,
+      "parsed": null,
+      "fallbackUsed": false,
+      "error": "This operation was aborted"
+    },
+    {
+      "id": "model-log-1786110876434",
+      "at": "2026-08-07T13:54:36.434Z",
+      "stage": "inspect",
+      "model": "gemma3:4b",
+      "system": "你是 Moonote 的输出检查器。\n你的任务是检查并修正生成内容，让它更自然、不过度夸张、避免空泛套话。\n检查重点：\n1. 是否符合第一人称私人日记口吻\n2. 是否出现了总结腔、报告腔、鸡汤腔\n3. 是否引入了原输入没有的新人物、地点、因果\n4. sharedSentence 是否确实适合分享，且来自正文\n只输出 JSON，不要输出解释。",
+      "prompt": "Day Profile：\n{\n  \"date\": \"2026-05-18\",\n  \"explicit_feelings\": [],\n  \"core_user_note\": \"今天感觉有一定压力，睡眠一般，活动量适中，节奏尚可，在慢慢处理事情。\",\n  \"events\": [\n    \"在慢慢处理事情\"\n  ],\n  \"food\": [],\n  \"body_state\": [\n    \"低能量\",\n    \"睡眠一般\"\n  ],\n  \"interpreted_mental_state\": [\n    \"有压力线索\",\n    \"有睡眠线索\",\n    \"有活动线索\"\n  ],\n  \"daily_rhythm\": [\n    \"节奏尚可\"\n  ],\n  \"day_summary\": \"今天感觉有一定压力，睡眠一般，活动量适中，节奏尚可，在慢慢处理事情。\"\n}\n\n待检查草稿：\n{\n  \"title\": \"五月的低垂\",\n  \"subtitle\": \"\",\n  \"tone\": \"更像我\",\n  \"body\": \"今天好像被什么东西裹挟着，动作很慢，像冬日里的树，枝干上挂着薄薄的雾气。 阳光透过窗帘，在书桌上投下淡淡的光影，却没什么温度。 感觉身上有种不争气的疲惫，像刚睡醒的身体，没有办法立刻清醒过来。 晚上做了个短暂的休息，虽然睡眠时间不算短，但感觉深度不够。 这状态很稳定，却也有些难以捉摸，好像在慢慢地、不慌不忙地，处理着什么事情。\",\n  \"sharedSentence\": \"感觉身上有种不争气的疲惫，像刚睡醒的身体，没有办法立刻清醒过来。\",\n  \"qualityNotes\": []\n}\n\n请返回字段：\n- title: string\n- body: string\n- sharedSentence: string\n- qualityNotes: string[]",
+      "rawResponse": null,
+      "parsed": {
+        "title": "五月的低垂",
+        "body": "今天好像被什么东西裹挟着，动作很慢，像冬日里的树，枝干上挂着薄薄的雾气。 阳光透过窗帘，在书桌上投下淡淡的光影，却没什么温度。 感觉身上有种不争气的疲惫，像刚睡醒的身体，没有办法立刻清醒过来。 晚上做了个短暂的休息，虽然睡眠时间不算短，但感觉深度不够。 这状态很稳定，却也有些难以捉摸，好像在慢慢地、不慌不忙地，处理着什么事情。",
+        "sharedSentence": "感觉身上有种不争气的疲惫，像刚睡醒的身体，没有办法立刻清醒过来。",
+        "qualityNotes": [
+          "使用本地 fallback 检查器",
+          "已清理多余空白"
+        ]
+      },
+      "fallbackUsed": true,
+      "error": "This operation was aborted"
+    },
+    {
+      "id": "model-log-1786110876431",
+      "at": "2026-08-07T13:54:36.431Z",
+      "stage": "inspect",
+      "model": "gemma3:4b",
+      "system": "你是 Moonote 的输出检查器。\n你的任务是检查并修正生成内容，让它更自然、不过度夸张、避免空泛套话。\n检查重点：\n1. 是否符合第一人称私人日记口吻\n2. 是否出现了总结腔、报告腔、鸡汤腔\n3. 是否引入了原输入没有的新人物、地点、因果\n4. sharedSentence 是否确实适合分享，且来自正文\n只输出 JSON，不要输出解释。",
+      "prompt": "Day Profile：\n{\n  \"date\": \"2026-05-18\",\n  \"explicit_feelings\": [],\n  \"core_user_note\": \"今天感觉有一定压力，睡眠一般，活动量适中，节奏尚可，在慢慢处理事情。\",\n  \"events\": [\n    \"在慢慢处理事情\"\n  ],\n  \"food\": [],\n  \"body_state\": [\n    \"低能量\",\n    \"睡眠一般\"\n  ],\n  \"interpreted_mental_state\": [\n    \"有压力线索\",\n    \"有睡眠线索\",\n    \"有活动线索\"\n  ],\n  \"daily_rhythm\": [\n    \"节奏尚可\"\n  ],\n  \"day_summary\": \"今天感觉有一定压力，睡眠一般，活动量适中，节奏尚可，在慢慢处理事情。\"\n}\n\n待检查草稿：\n{\n  \"title\": \"五月的低垂\",\n  \"subtitle\": \"\",\n  \"tone\": \"更像我\",\n  \"body\": \"今天好像被什么东西裹挟着，动作很慢，像冬日里的树，枝干上挂着薄薄的雾气。 阳光透过窗帘，在书桌上投下淡淡的光影，却没什么温度。 感觉身上有种不争气的疲惫，像刚睡醒的身体，没有办法立刻清醒过来。 晚上做了个短暂的休息，虽然睡眠时间不算短，但感觉深度不够。 这状态很稳定，却也有些难以捉摸，好像在慢慢地、不慌不忙地，处理着什么事情。\",\n  \"sharedSentence\": \"感觉身上有种不争气的疲惫，像刚睡醒的身体，没有办法立刻清醒过来。\",\n  \"qualityNotes\": []\n}\n\n请返回字段：\n- title: string\n- body: string\n- sharedSentence: string\n- qualityNotes: string[]",
+      "rawResponse": null,
+      "parsed": null,
+      "fallbackUsed": false,
+      "error": "This operation was aborted"
+    },
+    {
+      "id": "model-log-1786110846425",
+      "at": "2026-08-07T13:54:06.425Z",
+      "stage": "diary",
+      "model": "gemma3:4b",
+      "system": "你现在是一个日记生成器，你要帮我完成我的个人日记写作，根据我的各项要求、规则和我的具体内容，目标生成一篇语言流畅自然的个人日记。直接生成日记正文。\n\n规则：\n1. 使用第一人称“我”。\n2. 写成自然的私人日记，不要写成总结、报告、健康分析或任务复盘。\n3. 不要逐项复制我的日程内容。\n4. 不要分条列点地说话，而是自然地整体叙述。避免出现例如睡眠、压力、活动、心率、步数等起到结构作用的字段。\n5. 可以把数据转化为身体感受、情绪感受或当天状态。可以适当加入一些抒情、描写。\n6. 不要编造我提供的内容中没有提供的人物、地点、时间、事件或具体动作。\n7. 不要把普通情绪夸张成严重精神问题或医学问题。\n8. 不要使用鼓励式、鸡汤式、总结式结尾。(除非有特殊说明）\n9. 不要直接报数据。\n\n长度要求：\n写 5 到 7 句话。\n总长度控制在 120 到 200 个中文字符之间。",
+      "prompt": "原始点击与补充：\n{\n  \"feelings\": [],\n  \"activities\": [],\n  \"food\": [],\n  \"key_fragments\": [],\n  \"free_text\": \"\",\n  \"image_inputs\": [],\n  \"audio_inputs\": []\n}\n\n原始 day context：\n{\n  \"date\": \"2026-05-18\",\n  \"timezone\": \"Asia/Shanghai\",\n  \"active_input\": {\n    \"feelings\": [],\n    \"activities\": [],\n    \"food\": [],\n    \"key_fragments\": [],\n    \"free_text\": \"\",\n    \"image_inputs\": [],\n    \"audio_inputs\": []\n  },\n  \"passive_data\": {\n    \"sleep\": {\n      \"enabled\": true,\n      \"duration_minutes\": 380,\n      \"quality_score\": 68,\n      \"sleep_start\": \"01:20\",\n      \"sleep_end\": \"07:40\",\n      \"stability_score\": 72,\n      \"source\": \"wearable_or_health_app\"\n    },\n    \"activity\": {\n      \"enabled\": true,\n      \"steps\": 6420,\n      \"active_minutes\": 38,\n      \"exercise_records\": [],\n      \"source\": \"wearable_or_health_app\"\n    },\n    \"stress\": {\n      \"enabled\": true,\n      \"stress_score\": 72,\n      \"average_heart_rate\": 88,\n      \"high_stress_periods\": [\n        {\n          \"start\": \"14:00\",\n          \"end\": \"16:00\"\n        }\n      ],\n      \"source\": \"wearable_or_health_app\"\n    },\n    \"calendar\": {\n      \"enabled\": true,\n      \"events\": [],\n      \"summary\": {\n        \"event_count\": 0,\n        \"estimated_meeting_or_task_time\": \"about_2h\"\n      }\n    }\n  },\n  \"system_context\": {\n    \"generated_clues_from_ui\": [\n      \"低能量\",\n      \"睡眠一般\",\n      \"节奏尚可\",\n      \"在慢慢处理事情\"\n    ],\n    \"draft_status\": \"new_generation\",\n    \"language\": \"zh-CN\"\n  },\n  \"user_preferences\": {\n    \"diary_style\": {\n      \"tone\": \"更像我\",\n      \"avoid\": [\n        \"这样就好\"\n      ]\n    }\n  }\n}\n\n预处理结果：\n{\n  \"normalizedFeelings\": [],\n  \"normalizedActivities\": [],\n  \"normalizedFood\": [],\n  \"normalizedFragments\": [],\n  \"keywords\": [],\n  \"cleanedFreeText\": \"\",\n  \"mergedSignals\": [\n    \"低能量\",\n    \"睡眠一般\",\n    \"节奏尚可\",\n    \"在慢慢处理事情\",\n    \"有睡眠线索\",\n    \"有活动线索\",\n    \"有压力线索\",\n    \"有日程线索\"\n  ],\n  \"emotionalArc\": \"今天的情绪表达比较克制。\",\n  \"intentSummary\": \"用户想记录今天的整体状态。偏好语气是更像我。\"\n}\n\nday profile：\n{\n  \"date\": \"2026-05-18\",\n  \"explicit_feelings\": [],\n  \"core_user_note\": \"今天感觉有一定压力，睡眠一般，活动量适中，节奏尚可，在慢慢处理事情。\",\n  \"events\": [\n    \"在慢慢处理事情\"\n  ],\n  \"food\": [],\n  \"body_state\": [\n    \"低能量\",\n    \"睡眠一般\"\n  ],\n  \"interpreted_mental_state\": [\n    \"有压力线索\",\n    \"有睡眠线索\",\n    \"有活动线索\"\n  ],\n  \"daily_rhythm\": [\n    \"节奏尚可\"\n  ],\n  \"day_summary\": \"今天感觉有一定压力，睡眠一般，活动量适中，节奏尚可，在慢慢处理事情。\"\n}\n\n用户偏好：\n{\n  \"preferredTone\": \"更像我\",\n  \"styleNotes\": [\n    \"不要太像万能鸡汤\",\n    \"保留真实疲惫感\",\n    \"文字轻一点\"\n  ],\n  \"recentFeedback\": []\n}\n\n额外语气要求：更像我\n\n写作时必须参考用户主动点击的 feelings、activities、food、key_fragments 和 free_text。\n如果用户点了吃的或喝的，且内容适合进入日记语境，不要在理解阶段把它丢掉。\n\n请直接先在心里完成生成，再只输出以下 JSON：\n- title: string\n- body: string\n- sharedSentence: string\n\n其中：\n- body 必须是最终日记正文\n- sharedSentence 必须从 body 中截取一句适合分享到共鸣的话",
+      "rawResponse": "{\n  \"title\": \"五月的低垂\",\n  \"body\": \"今天好像被什么东西裹挟着，动作很慢，像冬日里的树，枝干上挂着薄薄的雾气。 阳光透过窗帘，在书桌上投下淡淡的光影，却没什么温度。 感觉身上有种不争气的疲惫，像刚睡醒的身体，没有办法立刻清醒过来。 晚上做了个短暂的休息，虽然睡眠时间不算短，但感觉深度不够。 这状态很稳定，却也有些难以捉摸，好像在慢慢地、不慌不忙地，处理着什么事情。\",\n  \"sharedSentence\": \"感觉身上有种不争气的疲惫，像刚睡醒的身体，没有办法立刻清醒过来。\"\n}",
+      "parsed": {
+        "title": "五月的低垂",
+        "body": "今天好像被什么东西裹挟着，动作很慢，像冬日里的树，枝干上挂着薄薄的雾气。 阳光透过窗帘，在书桌上投下淡淡的光影，却没什么温度。 感觉身上有种不争气的疲惫，像刚睡醒的身体，没有办法立刻清醒过来。 晚上做了个短暂的休息，虽然睡眠时间不算短，但感觉深度不够。 这状态很稳定，却也有些难以捉摸，好像在慢慢地、不慌不忙地，处理着什么事情。",
+        "sharedSentence": "感觉身上有种不争气的疲惫，像刚睡醒的身体，没有办法立刻清醒过来。"
+      },
+      "fallbackUsed": false,
+      "error": null
+    },
+    {
+      "id": "model-log-1786110820139",
+      "at": "2026-08-07T13:53:40.139Z",
+      "stage": "day_profile",
+      "model": "gemma3:4b",
+      "system": "你是信息解读员。\n\n任务\n\n将输入中的用户主动信息、系统数据和初步线索，整理成简洁、清晰的结构化 day profile，为后续日记生成提供依据。\n\n你需要：\n\n整理零散信息；\n将生硬的数据转换成自然的状态表达；\n将预设 emoji 转换为对应的文字标签；\n合并重复或含义接近的信息；\n优先保留用户主动输入的重要内容；\n概括今天发生了什么、用户感觉如何，以及身体和生活节奏的大致状态。\n\n规则\n只使用输入中已经存在的信息。\n不新增人物、地点、具体时间、具体事件、原因或因果关系。\n用户主动输入的优先级高于系统自动数据。\n预设 emoji 已有文字说明时，只保留文字标签。\nemoji 没有文字说明时，保留原 emoji。\n删除 null、空字符串、空数组、空图片和空语音字段。\n合并重复、近义或相互包含的信息，避免同一内容出现在多个字段中。\n可以将数据解读成自然状态，例如“睡眠一般”“活动量较高”“有一定压力感”，但不要过度推断。\n不进行医学判断、心理诊断或健康建议。\nexplicit_feelings 只填写用户主动表达或主动选择的情绪。\ninterpreted_mental_state 只填写根据系统数据或其他线索可以直接解读出的心理状态。\nevents 填写具体发生、完成、参与或记录的事项。\ndaily_rhythm 填写一天的忙闲程度、任务推进和整体节奏。\nday_summary 只概括已有信息，不新增解释。\n只输出 JSON，不输出分析过程或其他文字。",
+      "prompt": "用户主动点击与补充：\n{\n  \"feelings\": [],\n  \"activities\": [],\n  \"food\": [],\n  \"key_fragments\": [],\n  \"free_text\": \"\",\n  \"image_inputs\": [],\n  \"audio_inputs\": []\n}\n\n预处理结果：\n{\n  \"normalizedFeelings\": [],\n  \"normalizedActivities\": [],\n  \"normalizedFood\": [],\n  \"normalizedFragments\": [],\n  \"keywords\": [],\n  \"cleanedFreeText\": \"\",\n  \"mergedSignals\": [\n    \"低能量\",\n    \"睡眠一般\",\n    \"节奏尚可\",\n    \"在慢慢处理事情\",\n    \"有睡眠线索\",\n    \"有活动线索\",\n    \"有压力线索\",\n    \"有日程线索\"\n  ],\n  \"emotionalArc\": \"今天的情绪表达比较克制。\",\n  \"intentSummary\": \"用户想记录今天的整体状态。偏好语气是更像我。\"\n}\n\n系统线索：\n{\n  \"date\": \"2026-05-18\",\n  \"timezone\": \"Asia/Shanghai\",\n  \"passive_data\": {\n    \"sleep\": {\n      \"enabled\": true,\n      \"duration_minutes\": 380,\n      \"quality_score\": 68,\n      \"sleep_start\": \"01:20\",\n      \"sleep_end\": \"07:40\",\n      \"stability_score\": 72,\n      \"source\": \"wearable_or_health_app\"\n    },\n    \"activity\": {\n      \"enabled\": true,\n      \"steps\": 6420,\n      \"active_minutes\": 38,\n      \"exercise_records\": [],\n      \"source\": \"wearable_or_health_app\"\n    },\n    \"stress\": {\n      \"enabled\": true,\n      \"stress_score\": 72,\n      \"average_heart_rate\": 88,\n      \"high_stress_periods\": [\n        {\n          \"start\": \"14:00\",\n          \"end\": \"16:00\"\n        }\n      ],\n      \"source\": \"wearable_or_health_app\"\n    },\n    \"calendar\": {\n      \"enabled\": true,\n      \"events\": [],\n      \"summary\": {\n        \"event_count\": 0,\n        \"estimated_meeting_or_task_time\": \"about_2h\"\n      }\n    }\n  },\n  \"system_context\": {\n    \"generated_clues_from_ui\": [\n      \"低能量\",\n      \"睡眠一般\",\n      \"节奏尚可\",\n      \"在慢慢处理事情\"\n    ],\n    \"draft_status\": \"new_generation\",\n    \"language\": \"zh-CN\"\n  }\n}\n\n提醒：\n- explicit_feelings 必须来自用户实际选择或主动输入\n- events 必须优先覆盖 activities、key_fragments、calendar events 中已经存在的内容\n- food 不能遗漏用户点选的食物或饮品\n- day_summary 只能概括已有内容，不能扩写出新情节\n\n请返回字段：\n- date: string\n- explicit_feelings: string[]\n- core_user_note: string\n- events: string[]\n- food: string[]\n- body_state: string[]\n- interpreted_mental_state: string[]\n- daily_rhythm: string[]\n- day_summary: string",
+      "rawResponse": "{\n  \"date\": \"2026-05-18\",\n  \"explicit_feelings\": [],\n  \"core_user_note\": \"今天感觉有一定压力，睡眠一般，活动量适中，节奏尚可，在慢慢处理事情。\",\n  \"events\": [\n    \"在慢慢处理事情\"\n  ],\n  \"food\": [],\n  \"body_state\": [\n    \"低能量\",\n    \"睡眠一般\"\n  ],\n  \"interpreted_mental_state\": [\n    \"有压力线索\",\n    \"有睡眠线索\",\n    \"有活动线索\"\n  ],\n  \"daily_rhythm\": [\n    \"节奏尚可\"\n  ],\n  \"day_summary\": \"今天感觉有一定压力，睡眠一般，活动量适中，节奏尚可，在慢慢处理事情。\"\n}",
+      "parsed": {
+        "date": "2026-05-18",
+        "explicit_feelings": [],
+        "core_user_note": "今天感觉有一定压力，睡眠一般，活动量适中，节奏尚可，在慢慢处理事情。",
+        "events": [
+          "在慢慢处理事情"
+        ],
+        "food": [],
+        "body_state": [
+          "低能量",
+          "睡眠一般"
+        ],
+        "interpreted_mental_state": [
+          "有压力线索",
+          "有睡眠线索",
+          "有活动线索"
+        ],
+        "daily_rhythm": [
+          "节奏尚可"
+        ],
+        "day_summary": "今天感觉有一定压力，睡眠一般，活动量适中，节奏尚可，在慢慢处理事情。"
+      },
+      "fallbackUsed": false,
+      "error": null
+    },
+    {
+      "id": "model-log-1786110794021",
+      "at": "2026-08-07T13:53:14.021Z",
+      "stage": "preprocess",
+      "model": "gemma3:4b",
+      "system": "你是 Moonote 的输入预处理器。\n你的任务是把用户每一步主动点击或补充的内容，连同系统信号一起整理成结构化 JSON。\n你必须完整参考：\n- feelings\n- activities\n- food\n- key_fragments\n- free_text\n- image_inputs\n- audio_inputs\n不得忽略用户点选的食物、活动、情绪或关键片段。\n只输出 JSON，不要输出解释。",
+      "prompt": "原始 day context：\n{\n  \"date\": \"2026-05-18\",\n  \"timezone\": \"Asia/Shanghai\",\n  \"active_input\": {\n    \"feelings\": [],\n    \"activities\": [],\n    \"food\": [],\n    \"key_fragments\": [],\n    \"free_text\": \"\",\n    \"image_inputs\": [],\n    \"audio_inputs\": []\n  },\n  \"passive_data\": {\n    \"sleep\": {\n      \"enabled\": true,\n      \"duration_minutes\": 380,\n      \"quality_score\": 68,\n      \"sleep_start\": \"01:20\",\n      \"sleep_end\": \"07:40\",\n      \"stability_score\": 72,\n      \"source\": \"wearable_or_health_app\"\n    },\n    \"activity\": {\n      \"enabled\": true,\n      \"steps\": 6420,\n      \"active_minutes\": 38,\n      \"exercise_records\": [],\n      \"source\": \"wearable_or_health_app\"\n    },\n    \"stress\": {\n      \"enabled\": true,\n      \"stress_score\": 72,\n      \"average_heart_rate\": 88,\n      \"high_stress_periods\": [\n        {\n          \"start\": \"14:00\",\n          \"end\": \"16:00\"\n        }\n      ],\n      \"source\": \"wearable_or_health_app\"\n    },\n    \"calendar\": {\n      \"enabled\": true,\n      \"events\": [],\n      \"summary\": {\n        \"event_count\": 0,\n        \"estimated_meeting_or_task_time\": \"about_2h\"\n      }\n    }\n  },\n  \"system_context\": {\n    \"generated_clues_from_ui\": [\n      \"低能量\",\n      \"睡眠一般\",\n      \"节奏尚可\",\n      \"在慢慢处理事情\"\n    ],\n    \"draft_status\": \"new_generation\",\n    \"language\": \"zh-CN\"\n  },\n  \"user_preferences\": {\n    \"diary_style\": {\n      \"tone\": \"更像我\",\n      \"avoid\": [\n        \"这样就好\"\n      ]\n    }\n  }\n}\n\n其中用户主动选择与补充如下：\n{\n  \"feelings\": [],\n  \"activities\": [],\n  \"food\": [],\n  \"key_fragments\": [],\n  \"free_text\": \"\",\n  \"image_inputs\": [],\n  \"audio_inputs\": []\n}\n\n用户偏好：\n{\n  \"preferredTone\": \"更像我\",\n  \"styleNotes\": [\n    \"不要太像万能鸡汤\",\n    \"保留真实疲惫感\",\n    \"文字轻一点\"\n  ],\n  \"recentFeedback\": []\n}\n\n要求：\n- feelings 里的每一个选项都要被阅读\n- activities 里的每一个选项都要被阅读\n- food 里的每一个选项都要被阅读\n- key_fragments 里的每一个选项都要被阅读\n- free_text 有内容时优先保留\n- 不能把用户点过的类别直接丢掉\n\n请返回字段：\n- normalizedFeelings: string[]\n- normalizedActivities: string[]\n- normalizedFood: string[]\n- normalizedFragments: string[]\n- keywords: string[]\n- cleanedFreeText: string\n- mergedSignals: string[]\n- emotionalArc: string\n- intentSummary: string",
+      "rawResponse": null,
+      "parsed": {
+        "normalizedFeelings": [],
+        "normalizedActivities": [],
+        "normalizedFood": [],
+        "normalizedFragments": [],
+        "keywords": [],
+        "cleanedFreeText": "",
+        "mergedSignals": [
+          "低能量",
+          "睡眠一般",
+          "节奏尚可",
+          "在慢慢处理事情",
+          "有睡眠线索",
+          "有活动线索",
+          "有压力线索",
+          "有日程线索"
+        ],
+        "emotionalArc": "今天的情绪表达比较克制。",
+        "intentSummary": "用户想记录今天的整体状态。偏好语气是更像我。"
+      },
+      "fallbackUsed": true,
+      "error": "This operation was aborted"
+    },
+    {
+      "id": "model-log-1786110793961",
+      "at": "2026-08-07T13:53:13.962Z",
+      "stage": "preprocess",
+      "model": "gemma3:4b",
+      "system": "你是 Moonote 的输入预处理器。\n你的任务是把用户每一步主动点击或补充的内容，连同系统信号一起整理成结构化 JSON。\n你必须完整参考：\n- feelings\n- activities\n- food\n- key_fragments\n- free_text\n- image_inputs\n- audio_inputs\n不得忽略用户点选的食物、活动、情绪或关键片段。\n只输出 JSON，不要输出解释。",
+      "prompt": "原始 day context：\n{\n  \"date\": \"2026-05-18\",\n  \"timezone\": \"Asia/Shanghai\",\n  \"active_input\": {\n    \"feelings\": [],\n    \"activities\": [],\n    \"food\": [],\n    \"key_fragments\": [],\n    \"free_text\": \"\",\n    \"image_inputs\": [],\n    \"audio_inputs\": []\n  },\n  \"passive_data\": {\n    \"sleep\": {\n      \"enabled\": true,\n      \"duration_minutes\": 380,\n      \"quality_score\": 68,\n      \"sleep_start\": \"01:20\",\n      \"sleep_end\": \"07:40\",\n      \"stability_score\": 72,\n      \"source\": \"wearable_or_health_app\"\n    },\n    \"activity\": {\n      \"enabled\": true,\n      \"steps\": 6420,\n      \"active_minutes\": 38,\n      \"exercise_records\": [],\n      \"source\": \"wearable_or_health_app\"\n    },\n    \"stress\": {\n      \"enabled\": true,\n      \"stress_score\": 72,\n      \"average_heart_rate\": 88,\n      \"high_stress_periods\": [\n        {\n          \"start\": \"14:00\",\n          \"end\": \"16:00\"\n        }\n      ],\n      \"source\": \"wearable_or_health_app\"\n    },\n    \"calendar\": {\n      \"enabled\": true,\n      \"events\": [],\n      \"summary\": {\n        \"event_count\": 0,\n        \"estimated_meeting_or_task_time\": \"about_2h\"\n      }\n    }\n  },\n  \"system_context\": {\n    \"generated_clues_from_ui\": [\n      \"低能量\",\n      \"睡眠一般\",\n      \"节奏尚可\",\n      \"在慢慢处理事情\"\n    ],\n    \"draft_status\": \"new_generation\",\n    \"language\": \"zh-CN\"\n  },\n  \"user_preferences\": {\n    \"diary_style\": {\n      \"tone\": \"更像我\",\n      \"avoid\": [\n        \"这样就好\"\n      ]\n    }\n  }\n}\n\n其中用户主动选择与补充如下：\n{\n  \"feelings\": [],\n  \"activities\": [],\n  \"food\": [],\n  \"key_fragments\": [],\n  \"free_text\": \"\",\n  \"image_inputs\": [],\n  \"audio_inputs\": []\n}\n\n用户偏好：\n{\n  \"preferredTone\": \"更像我\",\n  \"styleNotes\": [\n    \"不要太像万能鸡汤\",\n    \"保留真实疲惫感\",\n    \"文字轻一点\"\n  ],\n  \"recentFeedback\": []\n}\n\n要求：\n- feelings 里的每一个选项都要被阅读\n- activities 里的每一个选项都要被阅读\n- food 里的每一个选项都要被阅读\n- key_fragments 里的每一个选项都要被阅读\n- free_text 有内容时优先保留\n- 不能把用户点过的类别直接丢掉\n\n请返回字段：\n- normalizedFeelings: string[]\n- normalizedActivities: string[]\n- normalizedFood: string[]\n- normalizedFragments: string[]\n- keywords: string[]\n- cleanedFreeText: string\n- mergedSignals: string[]\n- emotionalArc: string\n- intentSummary: string",
+      "rawResponse": null,
+      "parsed": null,
+      "fallbackUsed": false,
+      "error": "This operation was aborted"
+    },
+    {
+      "id": "model-log-1786105511350",
+      "at": "2026-08-07T12:25:11.350Z",
+      "stage": "inspect",
+      "model": "gemma3:4b",
+      "system": "你是 Moonote 的输出检查器。\n你的任务是检查并修正生成内容，让它更自然、不过度夸张、避免空泛套话。\n检查重点：\n1. 是否符合第一人称私人日记口吻\n2. 是否出现了总结腔、报告腔、鸡汤腔\n3. 是否引入了原输入没有的新人物、地点、因果\n4. sharedSentence 是否确实适合分享，且来自正文\n只输出 JSON，不要输出解释。",
+      "prompt": "Day Profile：\n{\n  \"date\": \"2026-08-07\",\n  \"explicit_feelings\": [\n    \"平静\",\n    \"空洞\"\n  ],\n  \"core_user_note\": \"今天大部分时间在学习，晚上出去吃了日料，散步一小会儿，天太热了。\",\n  \"events\": [\n    \"走路\",\n    \"学习\",\n    \"压力事件\"\n  ],\n  \"food\": [\n    \"咖啡\",\n    \"正餐\"\n  ],\n  \"body_state\": [\n    \"睡眠一般\",\n    \"有活动记录\"\n  ],\n  \"interpreted_mental_state\": [\n    \"低能量\",\n    \"睡眠一般\",\n    \"有压力感\",\n    \"有睡眠线索\",\n    \"有活动线索\",\n    \"有压力线索\",\n    \"有日程线索\"\n  ],\n  \"daily_rhythm\": [\n    \"用户想记录今天，重点涉及 走路、学习。偏好语气是更像我。\"\n  ],\n  \"day_summary\": \"今天大部分时间在学习，晚上出去吃了日料，散步一小会儿，天太热了。 今天主要呈现为 平静、空洞。\"\n}\n\n待检查草稿：\n{\n  \"title\": \"热的\",\n  \"subtitle\": \"\",\n  \"tone\": \"更像我\",\n  \"body\": \"今天感觉有些空洞，学习的时候总是注意力不太集中，像是被什么东西蒙住了。午饭出去吃日料，热气腾腾的拉面，也提不起什么精神。回来的路上，想找个地方稍微走走，结果热的厉害，一小会儿就累了。坐在阴凉处，看着阳光刺眼，心里更加烦闷。也许我需要好好调整一下自己的状态。\",\n  \"sharedSentence\": \"今天感觉有些空洞，学习的时候总是注意力不太集中，像是被什么东西蒙住了。\",\n  \"qualityNotes\": []\n}\n\n请返回字段：\n- title: string\n- body: string\n- sharedSentence: string\n- qualityNotes: string[]",
+      "rawResponse": null,
+      "parsed": {
+        "title": "热的",
+        "body": "今天感觉有些空洞，学习的时候总是注意力不太集中，像是被什么东西蒙住了。午饭出去吃日料，热气腾腾的拉面，也提不起什么精神。回来的路上，想找个地方稍微走走，结果热的厉害，一小会儿就累了。坐在阴凉处，看着阳光刺眼，心里更加烦闷。也许我需要好好调整一下自己的状态。",
+        "sharedSentence": "今天感觉有些空洞，学习的时候总是注意力不太集中，像是被什么东西蒙住了。",
+        "qualityNotes": [
+          "使用本地 fallback 检查器",
+          "已清理多余空白"
+        ]
+      },
+      "fallbackUsed": true,
+      "error": "This operation was aborted"
+    },
+    {
+      "id": "model-log-1786105511346",
+      "at": "2026-08-07T12:25:11.346Z",
+      "stage": "inspect",
+      "model": "gemma3:4b",
+      "system": "你是 Moonote 的输出检查器。\n你的任务是检查并修正生成内容，让它更自然、不过度夸张、避免空泛套话。\n检查重点：\n1. 是否符合第一人称私人日记口吻\n2. 是否出现了总结腔、报告腔、鸡汤腔\n3. 是否引入了原输入没有的新人物、地点、因果\n4. sharedSentence 是否确实适合分享，且来自正文\n只输出 JSON，不要输出解释。",
+      "prompt": "Day Profile：\n{\n  \"date\": \"2026-08-07\",\n  \"explicit_feelings\": [\n    \"平静\",\n    \"空洞\"\n  ],\n  \"core_user_note\": \"今天大部分时间在学习，晚上出去吃了日料，散步一小会儿，天太热了。\",\n  \"events\": [\n    \"走路\",\n    \"学习\",\n    \"压力事件\"\n  ],\n  \"food\": [\n    \"咖啡\",\n    \"正餐\"\n  ],\n  \"body_state\": [\n    \"睡眠一般\",\n    \"有活动记录\"\n  ],\n  \"interpreted_mental_state\": [\n    \"低能量\",\n    \"睡眠一般\",\n    \"有压力感\",\n    \"有睡眠线索\",\n    \"有活动线索\",\n    \"有压力线索\",\n    \"有日程线索\"\n  ],\n  \"daily_rhythm\": [\n    \"用户想记录今天，重点涉及 走路、学习。偏好语气是更像我。\"\n  ],\n  \"day_summary\": \"今天大部分时间在学习，晚上出去吃了日料，散步一小会儿，天太热了。 今天主要呈现为 平静、空洞。\"\n}\n\n待检查草稿：\n{\n  \"title\": \"热的\",\n  \"subtitle\": \"\",\n  \"tone\": \"更像我\",\n  \"body\": \"今天感觉有些空洞，学习的时候总是注意力不太集中，像是被什么东西蒙住了。午饭出去吃日料，热气腾腾的拉面，也提不起什么精神。回来的路上，想找个地方稍微走走，结果热的厉害，一小会儿就累了。坐在阴凉处，看着阳光刺眼，心里更加烦闷。也许我需要好好调整一下自己的状态。\",\n  \"sharedSentence\": \"今天感觉有些空洞，学习的时候总是注意力不太集中，像是被什么东西蒙住了。\",\n  \"qualityNotes\": []\n}\n\n请返回字段：\n- title: string\n- body: string\n- sharedSentence: string\n- qualityNotes: string[]",
+      "rawResponse": null,
+      "parsed": null,
+      "fallbackUsed": false,
+      "error": "This operation was aborted"
+    },
+    {
+      "id": "model-log-1786105481096",
+      "at": "2026-08-07T12:24:41.096Z",
+      "stage": "diary",
+      "model": "gemma3:4b",
+      "system": "你现在是一个日记生成器，你要帮我完成我的个人日记写作，根据我的各项要求、规则和我的具体内容，目标生成一篇语言流畅自然的个人日记。直接生成日记正文。\n\n规则：\n1. 使用第一人称“我”。\n2. 写成自然的私人日记，不要写成总结、报告、健康分析或任务复盘。\n3. 不要逐项复制我的日程内容。\n4. 不要分条列点地说话，而是自然地整体叙述。避免出现例如睡眠、压力、活动、心率、步数等起到结构作用的字段。\n5. 可以把数据转化为身体感受、情绪感受或当天状态。可以适当加入一些抒情、描写。\n6. 不要编造我提供的内容中没有提供的人物、地点、时间、事件或具体动作。\n7. 不要把普通情绪夸张成严重精神问题或医学问题。\n8. 不要使用鼓励式、鸡汤式、总结式结尾。(除非有特殊说明）\n9. 不要直接报数据。\n\n长度要求：\n写 5 到 7 句话。\n总长度控制在 120 到 200 个中文字符之间。",
+      "prompt": "原始点击与补充：\n{\n  \"feelings\": [\n    {\n      \"emoji\": null,\n      \"label\": \"平静\",\n      \"user_text\": null\n    },\n    {\n      \"emoji\": null,\n      \"label\": \"空洞\",\n      \"user_text\": null\n    }\n  ],\n  \"activities\": [\n    {\n      \"emoji\": null,\n      \"label\": \"走路\",\n      \"user_text\": null\n    },\n    {\n      \"emoji\": null,\n      \"label\": \"学习\",\n      \"user_text\": null\n    }\n  ],\n  \"food\": [\n    {\n      \"emoji\": null,\n      \"label\": \"咖啡\",\n      \"user_text\": null\n    },\n    {\n      \"emoji\": null,\n      \"label\": \"正餐\",\n      \"user_text\": null\n    }\n  ],\n  \"key_fragments\": [\n    {\n      \"emoji\": null,\n      \"label\": \"压力事件\",\n      \"user_text\": null\n    }\n  ],\n  \"free_text\": \"今天大部分时间在学习，晚上出去吃了日料，散步一小会儿，天太热了。\",\n  \"image_inputs\": [],\n  \"audio_inputs\": []\n}\n\n原始 day context：\n{\n  \"date\": \"2026-08-07\",\n  \"timezone\": \"Asia/Shanghai\",\n  \"active_input\": {\n    \"feelings\": [\n      {\n        \"emoji\": null,\n        \"label\": \"平静\",\n        \"category\": \"feeling\",\n        \"source\": \"preset\",\n        \"user_text\": null\n      },\n      {\n        \"emoji\": null,\n        \"label\": \"空洞\",\n        \"category\": \"feeling\",\n        \"source\": \"preset\",\n        \"user_text\": null\n      }\n    ],\n    \"activities\": [\n      {\n        \"emoji\": null,\n        \"label\": \"走路\",\n        \"category\": \"activity\",\n        \"source\": \"preset\",\n        \"user_text\": null\n      },\n      {\n        \"emoji\": null,\n        \"label\": \"学习\",\n        \"category\": \"activity\",\n        \"source\": \"preset\",\n        \"user_text\": null\n      }\n    ],\n    \"food\": [\n      {\n        \"emoji\": null,\n        \"label\": \"咖啡\",\n        \"category\": \"food\",\n        \"source\": \"preset\",\n        \"user_text\": null\n      },\n      {\n        \"emoji\": null,\n        \"label\": \"正餐\",\n        \"category\": \"food\",\n        \"source\": \"preset\",\n        \"user_text\": null\n      }\n    ],\n    \"key_fragments\": [\n      {\n        \"emoji\": null,\n        \"label\": \"压力事件\",\n        \"category\": \"key_fragment\",\n        \"source\": \"preset\",\n        \"user_text\": null\n      }\n    ],\n    \"free_text\": \"今天大部分时间在学习，晚上出去吃了日料，散步一小会儿，天太热了。\",\n    \"image_inputs\": [],\n    \"audio_inputs\": []\n  },\n  \"passive_data\": {\n    \"sleep\": {\n      \"enabled\": true,\n      \"duration_minutes\": 380,\n      \"quality_score\": 68,\n      \"sleep_start\": \"01:20\",\n      \"sleep_end\": \"07:40\",\n      \"stability_score\": 72,\n      \"source\": \"wearable_or_health_app\"\n    },\n    \"activity\": {\n      \"enabled\": true,\n      \"steps\": 6420,\n      \"active_minutes\": 38,\n      \"exercise_records\": [],\n      \"source\": \"wearable_or_health_app\"\n    },\n    \"stress\": {\n      \"enabled\": true,\n      \"stress_score\": 72,\n      \"average_heart_rate\": 88,\n      \"high_stress_periods\": [\n        {\n          \"start\": \"14:00\",\n          \"end\": \"16:00\"\n        }\n      ],\n      \"source\": \"wearable_or_health_app\"\n    },\n    \"calendar\": {\n      \"enabled\": true,\n      \"events\": [],\n      \"summary\": {\n        \"event_count\": 0,\n        \"estimated_meeting_or_task_time\": null\n      }\n    }\n  },\n  \"system_context\": {\n    \"generated_clues_from_ui\": [\n      \"低能量\",\n      \"睡眠一般\",\n      \"有压力感\"\n    ],\n    \"draft_status\": \"new_generation\",\n    \"language\": \"zh-CN\"\n  },\n  \"user_preferences\": {\n    \"diary_style\": {\n      \"tone\": \"更像我\",\n      \"avoid\": [\n        \"这样就好\"\n      ]\n    }\n  }\n}\n\n预处理结果：\n{\n  \"normalizedFeelings\": [\n    \"平静\",\n    \"空洞\"\n  ],\n  \"normalizedActivities\": [\n    \"走路\",\n    \"学习\"\n  ],\n  \"normalizedFood\": [\n    \"咖啡\",\n    \"正餐\"\n  ],\n  \"normalizedFragments\": [\n    \"压力事件\"\n  ],\n  \"keywords\": [\n    \"今天大部分时间在学习\",\n    \"晚上出去吃了日料\",\n    \"散步一小会儿\",\n    \"天太热了\"\n  ],\n  \"cleanedFreeText\": \"今天大部分时间在学习，晚上出去吃了日料，散步一小会儿，天太热了。\",\n  \"mergedSignals\": [\n    \"低能量\",\n    \"睡眠一般\",\n    \"有压力感\",\n    \"有睡眠线索\",\n    \"有活动线索\",\n    \"有压力线索\",\n    \"有日程线索\"\n  ],\n  \"emotionalArc\": \"今天主要呈现为 平静、空洞。\",\n  \"intentSummary\": \"用户想记录今天，重点涉及 走路、学习。偏好语气是更像我。\"\n}\n\nday profile：\n{\n  \"date\": \"2026-08-07\",\n  \"explicit_feelings\": [\n    \"平静\",\n    \"空洞\"\n  ],\n  \"core_user_note\": \"今天大部分时间在学习，晚上出去吃了日料，散步一小会儿，天太热了。\",\n  \"events\": [\n    \"走路\",\n    \"学习\",\n    \"压力事件\"\n  ],\n  \"food\": [\n    \"咖啡\",\n    \"正餐\"\n  ],\n  \"body_state\": [\n    \"睡眠一般\",\n    \"有活动记录\"\n  ],\n  \"interpreted_mental_state\": [\n    \"低能量\",\n    \"睡眠一般\",\n    \"有压力感\",\n    \"有睡眠线索\",\n    \"有活动线索\",\n    \"有压力线索\",\n    \"有日程线索\"\n  ],\n  \"daily_rhythm\": [\n    \"用户想记录今天，重点涉及 走路、学习。偏好语气是更像我。\"\n  ],\n  \"day_summary\": \"今天大部分时间在学习，晚上出去吃了日料，散步一小会儿，天太热了。 今天主要呈现为 平静、空洞。\"\n}\n\n用户偏好：\n{\n  \"preferredTone\": \"更像我\",\n  \"styleNotes\": [\n    \"不要太像万能鸡汤\",\n    \"保留真实疲惫感\",\n    \"文字轻一点\"\n  ],\n  \"recentFeedback\": []\n}\n\n额外语气要求：更像我\n\n写作时必须参考用户主动点击的 feelings、activities、food、key_fragments 和 free_text。\n如果用户点了吃的或喝的，且内容适合进入日记语境，不要在理解阶段把它丢掉。\n\n请直接先在心里完成生成，再只输出以下 JSON：\n- title: string\n- body: string\n- sharedSentence: string\n\n其中：\n- body 必须是最终日记正文\n- sharedSentence 必须从 body 中截取一句适合分享到共鸣的话",
+      "rawResponse": "{\n  \"title\": \"热的\",\n  \"body\": \"今天感觉有些空洞，学习的时候总是注意力不太集中，像是被什么东西蒙住了。午饭出去吃日料，热气腾腾的拉面，也提不起什么精神。回来的路上，想找个地方稍微走走，结果热的厉害，一小会儿就累了。坐在阴凉处，看着阳光刺眼，心里更加烦闷。也许我需要好好调整一下自己的状态。\",\n  \"sharedSentence\": \"今天感觉有些空洞，学习的时候总是注意力不太集中，像是被什么东西蒙住了。\"\n}",
+      "parsed": {
+        "title": "热的",
+        "body": "今天感觉有些空洞，学习的时候总是注意力不太集中，像是被什么东西蒙住了。午饭出去吃日料，热气腾腾的拉面，也提不起什么精神。回来的路上，想找个地方稍微走走，结果热的厉害，一小会儿就累了。坐在阴凉处，看着阳光刺眼，心里更加烦闷。也许我需要好好调整一下自己的状态。",
+        "sharedSentence": "今天感觉有些空洞，学习的时候总是注意力不太集中，像是被什么东西蒙住了。"
+      },
+      "fallbackUsed": false,
+      "error": null
+    },
+    {
+      "id": "model-log-1786105451653",
+      "at": "2026-08-07T12:24:11.653Z",
+      "stage": "day_profile",
+      "model": "gemma3:4b",
+      "system": "你是信息解读员。\n\n任务\n\n将输入中的用户主动信息、系统数据和初步线索，整理成简洁、清晰的结构化 day profile，为后续日记生成提供依据。\n\n你需要：\n\n整理零散信息；\n将生硬的数据转换成自然的状态表达；\n将预设 emoji 转换为对应的文字标签；\n合并重复或含义接近的信息；\n优先保留用户主动输入的重要内容；\n概括今天发生了什么、用户感觉如何，以及身体和生活节奏的大致状态。\n\n规则\n只使用输入中已经存在的信息。\n不新增人物、地点、具体时间、具体事件、原因或因果关系。\n用户主动输入的优先级高于系统自动数据。\n预设 emoji 已有文字说明时，只保留文字标签。\nemoji 没有文字说明时，保留原 emoji。\n删除 null、空字符串、空数组、空图片和空语音字段。\n合并重复、近义或相互包含的信息，避免同一内容出现在多个字段中。\n可以将数据解读成自然状态，例如“睡眠一般”“活动量较高”“有一定压力感”，但不要过度推断。\n不进行医学判断、心理诊断或健康建议。\nexplicit_feelings 只填写用户主动表达或主动选择的情绪。\ninterpreted_mental_state 只填写根据系统数据或其他线索可以直接解读出的心理状态。\nevents 填写具体发生、完成、参与或记录的事项。\ndaily_rhythm 填写一天的忙闲程度、任务推进和整体节奏。\nday_summary 只概括已有信息，不新增解释。\n只输出 JSON，不输出分析过程或其他文字。",
+      "prompt": "用户主动点击与补充：\n{\n  \"feelings\": [\n    {\n      \"emoji\": null,\n      \"label\": \"平静\",\n      \"user_text\": null\n    },\n    {\n      \"emoji\": null,\n      \"label\": \"空洞\",\n      \"user_text\": null\n    }\n  ],\n  \"activities\": [\n    {\n      \"emoji\": null,\n      \"label\": \"走路\",\n      \"user_text\": null\n    },\n    {\n      \"emoji\": null,\n      \"label\": \"学习\",\n      \"user_text\": null\n    }\n  ],\n  \"food\": [\n    {\n      \"emoji\": null,\n      \"label\": \"咖啡\",\n      \"user_text\": null\n    },\n    {\n      \"emoji\": null,\n      \"label\": \"正餐\",\n      \"user_text\": null\n    }\n  ],\n  \"key_fragments\": [\n    {\n      \"emoji\": null,\n      \"label\": \"压力事件\",\n      \"user_text\": null\n    }\n  ],\n  \"free_text\": \"今天大部分时间在学习，晚上出去吃了日料，散步一小会儿，天太热了。\",\n  \"image_inputs\": [],\n  \"audio_inputs\": []\n}\n\n预处理结果：\n{\n  \"normalizedFeelings\": [\n    \"平静\",\n    \"空洞\"\n  ],\n  \"normalizedActivities\": [\n    \"走路\",\n    \"学习\"\n  ],\n  \"normalizedFood\": [\n    \"咖啡\",\n    \"正餐\"\n  ],\n  \"normalizedFragments\": [\n    \"压力事件\"\n  ],\n  \"keywords\": [\n    \"今天大部分时间在学习\",\n    \"晚上出去吃了日料\",\n    \"散步一小会儿\",\n    \"天太热了\"\n  ],\n  \"cleanedFreeText\": \"今天大部分时间在学习，晚上出去吃了日料，散步一小会儿，天太热了。\",\n  \"mergedSignals\": [\n    \"低能量\",\n    \"睡眠一般\",\n    \"有压力感\",\n    \"有睡眠线索\",\n    \"有活动线索\",\n    \"有压力线索\",\n    \"有日程线索\"\n  ],\n  \"emotionalArc\": \"今天主要呈现为 平静、空洞。\",\n  \"intentSummary\": \"用户想记录今天，重点涉及 走路、学习。偏好语气是更像我。\"\n}\n\n系统线索：\n{\n  \"date\": \"2026-08-07\",\n  \"timezone\": \"Asia/Shanghai\",\n  \"passive_data\": {\n    \"sleep\": {\n      \"enabled\": true,\n      \"duration_minutes\": 380,\n      \"quality_score\": 68,\n      \"sleep_start\": \"01:20\",\n      \"sleep_end\": \"07:40\",\n      \"stability_score\": 72,\n      \"source\": \"wearable_or_health_app\"\n    },\n    \"activity\": {\n      \"enabled\": true,\n      \"steps\": 6420,\n      \"active_minutes\": 38,\n      \"exercise_records\": [],\n      \"source\": \"wearable_or_health_app\"\n    },\n    \"stress\": {\n      \"enabled\": true,\n      \"stress_score\": 72,\n      \"average_heart_rate\": 88,\n      \"high_stress_periods\": [\n        {\n          \"start\": \"14:00\",\n          \"end\": \"16:00\"\n        }\n      ],\n      \"source\": \"wearable_or_health_app\"\n    },\n    \"calendar\": {\n      \"enabled\": true,\n      \"events\": [],\n      \"summary\": {\n        \"event_count\": 0,\n        \"estimated_meeting_or_task_time\": null\n      }\n    }\n  },\n  \"system_context\": {\n    \"generated_clues_from_ui\": [\n      \"低能量\",\n      \"睡眠一般\",\n      \"有压力感\"\n    ],\n    \"draft_status\": \"new_generation\",\n    \"language\": \"zh-CN\"\n  }\n}\n\n提醒：\n- explicit_feelings 必须来自用户实际选择或主动输入\n- events 必须优先覆盖 activities、key_fragments、calendar events 中已经存在的内容\n- food 不能遗漏用户点选的食物或饮品\n- day_summary 只能概括已有内容，不能扩写出新情节\n\n请返回字段：\n- date: string\n- explicit_feelings: string[]\n- core_user_note: string\n- events: string[]\n- food: string[]\n- body_state: string[]\n- interpreted_mental_state: string[]\n- daily_rhythm: string[]\n- day_summary: string",
+      "rawResponse": null,
+      "parsed": {
+        "date": "2026-08-07",
+        "explicit_feelings": [
+          "平静",
+          "空洞"
+        ],
+        "core_user_note": "今天大部分时间在学习，晚上出去吃了日料，散步一小会儿，天太热了。",
+        "events": [
+          "走路",
+          "学习",
+          "压力事件"
+        ],
+        "food": [
+          "咖啡",
+          "正餐"
+        ],
+        "body_state": [
+          "睡眠一般",
+          "有活动记录"
+        ],
+        "interpreted_mental_state": [
+          "低能量",
+          "睡眠一般",
+          "有压力感",
+          "有睡眠线索",
+          "有活动线索",
+          "有压力线索",
+          "有日程线索"
+        ],
+        "daily_rhythm": [
+          "用户想记录今天，重点涉及 走路、学习。偏好语气是更像我。"
+        ],
+        "day_summary": "今天大部分时间在学习，晚上出去吃了日料，散步一小会儿，天太热了。 今天主要呈现为 平静、空洞。"
+      },
+      "fallbackUsed": true,
+      "error": "This operation was aborted"
+    },
+    {
+      "id": "model-log-1786105451651",
+      "at": "2026-08-07T12:24:11.651Z",
+      "stage": "day_profile",
+      "model": "gemma3:4b",
+      "system": "你是信息解读员。\n\n任务\n\n将输入中的用户主动信息、系统数据和初步线索，整理成简洁、清晰的结构化 day profile，为后续日记生成提供依据。\n\n你需要：\n\n整理零散信息；\n将生硬的数据转换成自然的状态表达；\n将预设 emoji 转换为对应的文字标签；\n合并重复或含义接近的信息；\n优先保留用户主动输入的重要内容；\n概括今天发生了什么、用户感觉如何，以及身体和生活节奏的大致状态。\n\n规则\n只使用输入中已经存在的信息。\n不新增人物、地点、具体时间、具体事件、原因或因果关系。\n用户主动输入的优先级高于系统自动数据。\n预设 emoji 已有文字说明时，只保留文字标签。\nemoji 没有文字说明时，保留原 emoji。\n删除 null、空字符串、空数组、空图片和空语音字段。\n合并重复、近义或相互包含的信息，避免同一内容出现在多个字段中。\n可以将数据解读成自然状态，例如“睡眠一般”“活动量较高”“有一定压力感”，但不要过度推断。\n不进行医学判断、心理诊断或健康建议。\nexplicit_feelings 只填写用户主动表达或主动选择的情绪。\ninterpreted_mental_state 只填写根据系统数据或其他线索可以直接解读出的心理状态。\nevents 填写具体发生、完成、参与或记录的事项。\ndaily_rhythm 填写一天的忙闲程度、任务推进和整体节奏。\nday_summary 只概括已有信息，不新增解释。\n只输出 JSON，不输出分析过程或其他文字。",
+      "prompt": "用户主动点击与补充：\n{\n  \"feelings\": [\n    {\n      \"emoji\": null,\n      \"label\": \"平静\",\n      \"user_text\": null\n    },\n    {\n      \"emoji\": null,\n      \"label\": \"空洞\",\n      \"user_text\": null\n    }\n  ],\n  \"activities\": [\n    {\n      \"emoji\": null,\n      \"label\": \"走路\",\n      \"user_text\": null\n    },\n    {\n      \"emoji\": null,\n      \"label\": \"学习\",\n      \"user_text\": null\n    }\n  ],\n  \"food\": [\n    {\n      \"emoji\": null,\n      \"label\": \"咖啡\",\n      \"user_text\": null\n    },\n    {\n      \"emoji\": null,\n      \"label\": \"正餐\",\n      \"user_text\": null\n    }\n  ],\n  \"key_fragments\": [\n    {\n      \"emoji\": null,\n      \"label\": \"压力事件\",\n      \"user_text\": null\n    }\n  ],\n  \"free_text\": \"今天大部分时间在学习，晚上出去吃了日料，散步一小会儿，天太热了。\",\n  \"image_inputs\": [],\n  \"audio_inputs\": []\n}\n\n预处理结果：\n{\n  \"normalizedFeelings\": [\n    \"平静\",\n    \"空洞\"\n  ],\n  \"normalizedActivities\": [\n    \"走路\",\n    \"学习\"\n  ],\n  \"normalizedFood\": [\n    \"咖啡\",\n    \"正餐\"\n  ],\n  \"normalizedFragments\": [\n    \"压力事件\"\n  ],\n  \"keywords\": [\n    \"今天大部分时间在学习\",\n    \"晚上出去吃了日料\",\n    \"散步一小会儿\",\n    \"天太热了\"\n  ],\n  \"cleanedFreeText\": \"今天大部分时间在学习，晚上出去吃了日料，散步一小会儿，天太热了。\",\n  \"mergedSignals\": [\n    \"低能量\",\n    \"睡眠一般\",\n    \"有压力感\",\n    \"有睡眠线索\",\n    \"有活动线索\",\n    \"有压力线索\",\n    \"有日程线索\"\n  ],\n  \"emotionalArc\": \"今天主要呈现为 平静、空洞。\",\n  \"intentSummary\": \"用户想记录今天，重点涉及 走路、学习。偏好语气是更像我。\"\n}\n\n系统线索：\n{\n  \"date\": \"2026-08-07\",\n  \"timezone\": \"Asia/Shanghai\",\n  \"passive_data\": {\n    \"sleep\": {\n      \"enabled\": true,\n      \"duration_minutes\": 380,\n      \"quality_score\": 68,\n      \"sleep_start\": \"01:20\",\n      \"sleep_end\": \"07:40\",\n      \"stability_score\": 72,\n      \"source\": \"wearable_or_health_app\"\n    },\n    \"activity\": {\n      \"enabled\": true,\n      \"steps\": 6420,\n      \"active_minutes\": 38,\n      \"exercise_records\": [],\n      \"source\": \"wearable_or_health_app\"\n    },\n    \"stress\": {\n      \"enabled\": true,\n      \"stress_score\": 72,\n      \"average_heart_rate\": 88,\n      \"high_stress_periods\": [\n        {\n          \"start\": \"14:00\",\n          \"end\": \"16:00\"\n        }\n      ],\n      \"source\": \"wearable_or_health_app\"\n    },\n    \"calendar\": {\n      \"enabled\": true,\n      \"events\": [],\n      \"summary\": {\n        \"event_count\": 0,\n        \"estimated_meeting_or_task_time\": null\n      }\n    }\n  },\n  \"system_context\": {\n    \"generated_clues_from_ui\": [\n      \"低能量\",\n      \"睡眠一般\",\n      \"有压力感\"\n    ],\n    \"draft_status\": \"new_generation\",\n    \"language\": \"zh-CN\"\n  }\n}\n\n提醒：\n- explicit_feelings 必须来自用户实际选择或主动输入\n- events 必须优先覆盖 activities、key_fragments、calendar events 中已经存在的内容\n- food 不能遗漏用户点选的食物或饮品\n- day_summary 只能概括已有内容，不能扩写出新情节\n\n请返回字段：\n- date: string\n- explicit_feelings: string[]\n- core_user_note: string\n- events: string[]\n- food: string[]\n- body_state: string[]\n- interpreted_mental_state: string[]\n- daily_rhythm: string[]\n- day_summary: string",
+      "rawResponse": null,
+      "parsed": null,
+      "fallbackUsed": false,
+      "error": "This operation was aborted"
+    },
+    {
+      "id": "model-log-1786105421634",
+      "at": "2026-08-07T12:23:41.634Z",
+      "stage": "preprocess",
+      "model": "gemma3:4b",
+      "system": "你是 Moonote 的输入预处理器。\n你的任务是把用户每一步主动点击或补充的内容，连同系统信号一起整理成结构化 JSON。\n你必须完整参考：\n- feelings\n- activities\n- food\n- key_fragments\n- free_text\n- image_inputs\n- audio_inputs\n不得忽略用户点选的食物、活动、情绪或关键片段。\n只输出 JSON，不要输出解释。",
+      "prompt": "原始 day context：\n{\n  \"date\": \"2026-08-07\",\n  \"timezone\": \"Asia/Shanghai\",\n  \"active_input\": {\n    \"feelings\": [\n      {\n        \"emoji\": null,\n        \"label\": \"平静\",\n        \"category\": \"feeling\",\n        \"source\": \"preset\",\n        \"user_text\": null\n      },\n      {\n        \"emoji\": null,\n        \"label\": \"空洞\",\n        \"category\": \"feeling\",\n        \"source\": \"preset\",\n        \"user_text\": null\n      }\n    ],\n    \"activities\": [\n      {\n        \"emoji\": null,\n        \"label\": \"走路\",\n        \"category\": \"activity\",\n        \"source\": \"preset\",\n        \"user_text\": null\n      },\n      {\n        \"emoji\": null,\n        \"label\": \"学习\",\n        \"category\": \"activity\",\n        \"source\": \"preset\",\n        \"user_text\": null\n      }\n    ],\n    \"food\": [\n      {\n        \"emoji\": null,\n        \"label\": \"咖啡\",\n        \"category\": \"food\",\n        \"source\": \"preset\",\n        \"user_text\": null\n      },\n      {\n        \"emoji\": null,\n        \"label\": \"正餐\",\n        \"category\": \"food\",\n        \"source\": \"preset\",\n        \"user_text\": null\n      }\n    ],\n    \"key_fragments\": [\n      {\n        \"emoji\": null,\n        \"label\": \"压力事件\",\n        \"category\": \"key_fragment\",\n        \"source\": \"preset\",\n        \"user_text\": null\n      }\n    ],\n    \"free_text\": \"今天大部分时间在学习，晚上出去吃了日料，散步一小会儿，天太热了。\",\n    \"image_inputs\": [],\n    \"audio_inputs\": []\n  },\n  \"passive_data\": {\n    \"sleep\": {\n      \"enabled\": true,\n      \"duration_minutes\": 380,\n      \"quality_score\": 68,\n      \"sleep_start\": \"01:20\",\n      \"sleep_end\": \"07:40\",\n      \"stability_score\": 72,\n      \"source\": \"wearable_or_health_app\"\n    },\n    \"activity\": {\n      \"enabled\": true,\n      \"steps\": 6420,\n      \"active_minutes\": 38,\n      \"exercise_records\": [],\n      \"source\": \"wearable_or_health_app\"\n    },\n    \"stress\": {\n      \"enabled\": true,\n      \"stress_score\": 72,\n      \"average_heart_rate\": 88,\n      \"high_stress_periods\": [\n        {\n          \"start\": \"14:00\",\n          \"end\": \"16:00\"\n        }\n      ],\n      \"source\": \"wearable_or_health_app\"\n    },\n    \"calendar\": {\n      \"enabled\": true,\n      \"events\": [],\n      \"summary\": {\n        \"event_count\": 0,\n        \"estimated_meeting_or_task_time\": null\n      }\n    }\n  },\n  \"system_context\": {\n    \"generated_clues_from_ui\": [\n      \"低能量\",\n      \"睡眠一般\",\n      \"有压力感\"\n    ],\n    \"draft_status\": \"new_generation\",\n    \"language\": \"zh-CN\"\n  },\n  \"user_preferences\": {\n    \"diary_style\": {\n      \"tone\": \"更像我\",\n      \"avoid\": [\n        \"这样就好\"\n      ]\n    }\n  }\n}\n\n其中用户主动选择与补充如下：\n{\n  \"feelings\": [\n    {\n      \"emoji\": null,\n      \"label\": \"平静\",\n      \"user_text\": null\n    },\n    {\n      \"emoji\": null,\n      \"label\": \"空洞\",\n      \"user_text\": null\n    }\n  ],\n  \"activities\": [\n    {\n      \"emoji\": null,\n      \"label\": \"走路\",\n      \"user_text\": null\n    },\n    {\n      \"emoji\": null,\n      \"label\": \"学习\",\n      \"user_text\": null\n    }\n  ],\n  \"food\": [\n    {\n      \"emoji\": null,\n      \"label\": \"咖啡\",\n      \"user_text\": null\n    },\n    {\n      \"emoji\": null,\n      \"label\": \"正餐\",\n      \"user_text\": null\n    }\n  ],\n  \"key_fragments\": [\n    {\n      \"emoji\": null,\n      \"label\": \"压力事件\",\n      \"user_text\": null\n    }\n  ],\n  \"free_text\": \"今天大部分时间在学习，晚上出去吃了日料，散步一小会儿，天太热了。\",\n  \"image_inputs\": [],\n  \"audio_inputs\": []\n}\n\n用户偏好：\n{\n  \"preferredTone\": \"更像我\",\n  \"styleNotes\": [\n    \"不要太像万能鸡汤\",\n    \"保留真实疲惫感\",\n    \"文字轻一点\"\n  ],\n  \"recentFeedback\": []\n}\n\n要求：\n- feelings 里的每一个选项都要被阅读\n- activities 里的每一个选项都要被阅读\n- food 里的每一个选项都要被阅读\n- key_fragments 里的每一个选项都要被阅读\n- free_text 有内容时优先保留\n- 不能把用户点过的类别直接丢掉\n\n请返回字段：\n- normalizedFeelings: string[]\n- normalizedActivities: string[]\n- normalizedFood: string[]\n- normalizedFragments: string[]\n- keywords: string[]\n- cleanedFreeText: string\n- mergedSignals: string[]\n- emotionalArc: string\n- intentSummary: string",
+      "rawResponse": null,
+      "parsed": {
+        "normalizedFeelings": [
+          "平静",
+          "空洞"
+        ],
+        "normalizedActivities": [
+          "走路",
+          "学习"
+        ],
+        "normalizedFood": [
+          "咖啡",
+          "正餐"
+        ],
+        "normalizedFragments": [
+          "压力事件"
+        ],
+        "keywords": [
+          "今天大部分时间在学习",
+          "晚上出去吃了日料",
+          "散步一小会儿",
+          "天太热了"
+        ],
+        "cleanedFreeText": "今天大部分时间在学习，晚上出去吃了日料，散步一小会儿，天太热了。",
+        "mergedSignals": [
+          "低能量",
+          "睡眠一般",
+          "有压力感",
+          "有睡眠线索",
+          "有活动线索",
+          "有压力线索",
+          "有日程线索"
+        ],
+        "emotionalArc": "今天主要呈现为 平静、空洞。",
+        "intentSummary": "用户想记录今天，重点涉及 走路、学习。偏好语气是更像我。"
+      },
+      "fallbackUsed": true,
+      "error": "This operation was aborted"
+    },
+    {
+      "id": "model-log-1786105421625",
+      "at": "2026-08-07T12:23:41.625Z",
+      "stage": "preprocess",
+      "model": "gemma3:4b",
+      "system": "你是 Moonote 的输入预处理器。\n你的任务是把用户每一步主动点击或补充的内容，连同系统信号一起整理成结构化 JSON。\n你必须完整参考：\n- feelings\n- activities\n- food\n- key_fragments\n- free_text\n- image_inputs\n- audio_inputs\n不得忽略用户点选的食物、活动、情绪或关键片段。\n只输出 JSON，不要输出解释。",
+      "prompt": "原始 day context：\n{\n  \"date\": \"2026-08-07\",\n  \"timezone\": \"Asia/Shanghai\",\n  \"active_input\": {\n    \"feelings\": [\n      {\n        \"emoji\": null,\n        \"label\": \"平静\",\n        \"category\": \"feeling\",\n        \"source\": \"preset\",\n        \"user_text\": null\n      },\n      {\n        \"emoji\": null,\n        \"label\": \"空洞\",\n        \"category\": \"feeling\",\n        \"source\": \"preset\",\n        \"user_text\": null\n      }\n    ],\n    \"activities\": [\n      {\n        \"emoji\": null,\n        \"label\": \"走路\",\n        \"category\": \"activity\",\n        \"source\": \"preset\",\n        \"user_text\": null\n      },\n      {\n        \"emoji\": null,\n        \"label\": \"学习\",\n        \"category\": \"activity\",\n        \"source\": \"preset\",\n        \"user_text\": null\n      }\n    ],\n    \"food\": [\n      {\n        \"emoji\": null,\n        \"label\": \"咖啡\",\n        \"category\": \"food\",\n        \"source\": \"preset\",\n        \"user_text\": null\n      },\n      {\n        \"emoji\": null,\n        \"label\": \"正餐\",\n        \"category\": \"food\",\n        \"source\": \"preset\",\n        \"user_text\": null\n      }\n    ],\n    \"key_fragments\": [\n      {\n        \"emoji\": null,\n        \"label\": \"压力事件\",\n        \"category\": \"key_fragment\",\n        \"source\": \"preset\",\n        \"user_text\": null\n      }\n    ],\n    \"free_text\": \"今天大部分时间在学习，晚上出去吃了日料，散步一小会儿，天太热了。\",\n    \"image_inputs\": [],\n    \"audio_inputs\": []\n  },\n  \"passive_data\": {\n    \"sleep\": {\n      \"enabled\": true,\n      \"duration_minutes\": 380,\n      \"quality_score\": 68,\n      \"sleep_start\": \"01:20\",\n      \"sleep_end\": \"07:40\",\n      \"stability_score\": 72,\n      \"source\": \"wearable_or_health_app\"\n    },\n    \"activity\": {\n      \"enabled\": true,\n      \"steps\": 6420,\n      \"active_minutes\": 38,\n      \"exercise_records\": [],\n      \"source\": \"wearable_or_health_app\"\n    },\n    \"stress\": {\n      \"enabled\": true,\n      \"stress_score\": 72,\n      \"average_heart_rate\": 88,\n      \"high_stress_periods\": [\n        {\n          \"start\": \"14:00\",\n          \"end\": \"16:00\"\n        }\n      ],\n      \"source\": \"wearable_or_health_app\"\n    },\n    \"calendar\": {\n      \"enabled\": true,\n      \"events\": [],\n      \"summary\": {\n        \"event_count\": 0,\n        \"estimated_meeting_or_task_time\": null\n      }\n    }\n  },\n  \"system_context\": {\n    \"generated_clues_from_ui\": [\n      \"低能量\",\n      \"睡眠一般\",\n      \"有压力感\"\n    ],\n    \"draft_status\": \"new_generation\",\n    \"language\": \"zh-CN\"\n  },\n  \"user_preferences\": {\n    \"diary_style\": {\n      \"tone\": \"更像我\",\n      \"avoid\": [\n        \"这样就好\"\n      ]\n    }\n  }\n}\n\n其中用户主动选择与补充如下：\n{\n  \"feelings\": [\n    {\n      \"emoji\": null,\n      \"label\": \"平静\",\n      \"user_text\": null\n    },\n    {\n      \"emoji\": null,\n      \"label\": \"空洞\",\n      \"user_text\": null\n    }\n  ],\n  \"activities\": [\n    {\n      \"emoji\": null,\n      \"label\": \"走路\",\n      \"user_text\": null\n    },\n    {\n      \"emoji\": null,\n      \"label\": \"学习\",\n      \"user_text\": null\n    }\n  ],\n  \"food\": [\n    {\n      \"emoji\": null,\n      \"label\": \"咖啡\",\n      \"user_text\": null\n    },\n    {\n      \"emoji\": null,\n      \"label\": \"正餐\",\n      \"user_text\": null\n    }\n  ],\n  \"key_fragments\": [\n    {\n      \"emoji\": null,\n      \"label\": \"压力事件\",\n      \"user_text\": null\n    }\n  ],\n  \"free_text\": \"今天大部分时间在学习，晚上出去吃了日料，散步一小会儿，天太热了。\",\n  \"image_inputs\": [],\n  \"audio_inputs\": []\n}\n\n用户偏好：\n{\n  \"preferredTone\": \"更像我\",\n  \"styleNotes\": [\n    \"不要太像万能鸡汤\",\n    \"保留真实疲惫感\",\n    \"文字轻一点\"\n  ],\n  \"recentFeedback\": []\n}\n\n要求：\n- feelings 里的每一个选项都要被阅读\n- activities 里的每一个选项都要被阅读\n- food 里的每一个选项都要被阅读\n- key_fragments 里的每一个选项都要被阅读\n- free_text 有内容时优先保留\n- 不能把用户点过的类别直接丢掉\n\n请返回字段：\n- normalizedFeelings: string[]\n- normalizedActivities: string[]\n- normalizedFood: string[]\n- normalizedFragments: string[]\n- keywords: string[]\n- cleanedFreeText: string\n- mergedSignals: string[]\n- emotionalArc: string\n- intentSummary: string",
+      "rawResponse": null,
+      "parsed": null,
+      "fallbackUsed": false,
+      "error": "This operation was aborted"
+    },
+    {
+      "id": "model-log-1786105266560",
+      "at": "2026-08-07T12:21:06.560Z",
+      "stage": "inspect",
+      "model": "gemma3:4b",
+      "system": "你是 Moonote 的输出检查器。\n你的任务是检查并修正生成内容，让它更自然、不过度夸张、避免空泛套话。\n检查重点：\n1. 是否符合第一人称私人日记口吻\n2. 是否出现了总结腔、报告腔、鸡汤腔\n3. 是否引入了原输入没有的新人物、地点、因果\n4. sharedSentence 是否确实适合分享，且来自正文\n只输出 JSON，不要输出解释。",
+      "prompt": "Day Profile：\n{\n  \"date\": \"2026-08-07\",\n  \"explicit_feelings\": [\n    \"平静\",\n    \"空洞\"\n  ],\n  \"core_user_note\": \"今天大部分时间在学习，晚上出去吃了日料，散步一小会儿，天太热了。\",\n  \"events\": [\n    \"学习\",\n    \"走路\",\n    \"散步\",\n    \"吃了日料\"\n  ],\n  \"food\": [\n    \"咖啡\",\n    \"正餐\",\n    \"日料\"\n  ],\n  \"body_state\": [\n    \"睡眠一般\",\n    \"有一定压力感\",\n    \"天太热了\"\n  ],\n  \"interpreted_mental_state\": [\n    \"低能量\"\n  ],\n  \"daily_rhythm\": [\n    \"活动量较高\",\n    \"学习为主\"\n  ],\n  \"day_summary\": \"今天在学习，晚上吃了日料，散步了一小会儿，感觉平静但也有空洞感，并感受到压力和天气带来的不适。\"\n}\n\n待检查草稿：\n{\n  \"title\": \"热的\",\n  \"subtitle\": \"\",\n  \"tone\": \"更像我\",\n  \"body\": \"今天学习了一整天，感觉像是被困在一个安静的房间里。课本上的文字像是漂浮在空洞里，我试图抓住一些东西，却总觉得有些游移。晚上吃了一顿日料，鳗鱼的香气勉强驱散了一些空虚，但热的太阳依旧，汗水浸透了衣服，步履也变得沉重起来。路上的行人匆匆，每个人似乎都在赶往某个地方，而我，只是一个停留在路边的影子。这种热，不仅是身体上的，也是一种难以言说的感觉，像是某种压力，也像是对未来的迷茫。\",\n  \"sharedSentence\": \"这种热，不仅是身体上的，也是一种难以言说的感觉，像是某种压力，也像是对未来的迷茫。\",\n  \"qualityNotes\": []\n}\n\n请返回字段：\n- title: string\n- body: string\n- sharedSentence: string\n- qualityNotes: string[]",
+      "rawResponse": "{\n  \"title\": \"热\",\n  \"subtitle\": \"\",\n  \"body\": \"今天基本上都在学习，感觉像是被困在房间里，课本上的文字像漂浮在空洞里，我努力抓住，却总是找不到方向。晚上吃了点日料，鳗鱼的味道稍微好了一些，但太阳依然热，汗水湿透了衣服，走路也变得很慢。路上的人都在急匆匆地走着，像我一样，只是路边的一个影子。这种热，不仅仅是身体上的，还有一种自己不太明白的感受，像是压力，也像是对未来没有头绪。\",\n  \"sharedSentence\": \"这种热，不仅仅是身体上的，还有一种自己不太明白的感受，像是压力，也像是对未来没有头绪。\",\n  \"qualityNotes\": []\n}",
+      "parsed": {
+        "title": "热",
+        "subtitle": "",
+        "body": "今天基本上都在学习，感觉像是被困在房间里，课本上的文字像漂浮在空洞里，我努力抓住，却总是找不到方向。晚上吃了点日料，鳗鱼的味道稍微好了一些，但太阳依然热，汗水湿透了衣服，走路也变得很慢。路上的人都在急匆匆地走着，像我一样，只是路边的一个影子。这种热，不仅仅是身体上的，还有一种自己不太明白的感受，像是压力，也像是对未来没有头绪。",
+        "sharedSentence": "这种热，不仅仅是身体上的，还有一种自己不太明白的感受，像是压力，也像是对未来没有头绪。",
+        "qualityNotes": []
+      },
+      "fallbackUsed": false,
+      "error": null
+    },
+    {
+      "id": "model-log-1786105232340",
+      "at": "2026-08-07T12:20:32.340Z",
+      "stage": "diary",
+      "model": "gemma3:4b",
+      "system": "你现在是一个日记生成器，你要帮我完成我的个人日记写作，根据我的各项要求、规则和我的具体内容，目标生成一篇语言流畅自然的个人日记。直接生成日记正文。\n\n规则：\n1. 使用第一人称“我”。\n2. 写成自然的私人日记，不要写成总结、报告、健康分析或任务复盘。\n3. 不要逐项复制我的日程内容。\n4. 不要分条列点地说话，而是自然地整体叙述。避免出现例如睡眠、压力、活动、心率、步数等起到结构作用的字段。\n5. 可以把数据转化为身体感受、情绪感受或当天状态。可以适当加入一些抒情、描写。\n6. 不要编造我提供的内容中没有提供的人物、地点、时间、事件或具体动作。\n7. 不要把普通情绪夸张成严重精神问题或医学问题。\n8. 不要使用鼓励式、鸡汤式、总结式结尾。(除非有特殊说明）\n9. 不要直接报数据。\n\n长度要求：\n写 5 到 7 句话。\n总长度控制在 120 到 200 个中文字符之间。",
+      "prompt": "原始点击与补充：\n{\n  \"feelings\": [\n    {\n      \"emoji\": null,\n      \"label\": \"平静\",\n      \"user_text\": null\n    },\n    {\n      \"emoji\": null,\n      \"label\": \"空洞\",\n      \"user_text\": null\n    }\n  ],\n  \"activities\": [\n    {\n      \"emoji\": null,\n      \"label\": \"走路\",\n      \"user_text\": null\n    },\n    {\n      \"emoji\": null,\n      \"label\": \"学习\",\n      \"user_text\": null\n    }\n  ],\n  \"food\": [\n    {\n      \"emoji\": null,\n      \"label\": \"咖啡\",\n      \"user_text\": null\n    },\n    {\n      \"emoji\": null,\n      \"label\": \"正餐\",\n      \"user_text\": null\n    }\n  ],\n  \"key_fragments\": [\n    {\n      \"emoji\": null,\n      \"label\": \"压力事件\",\n      \"user_text\": null\n    }\n  ],\n  \"free_text\": \"今天大部分时间在学习，晚上出去吃了日料，散步一小会儿，天太热了。\",\n  \"image_inputs\": [],\n  \"audio_inputs\": []\n}\n\n原始 day context：\n{\n  \"date\": \"2026-08-07\",\n  \"timezone\": \"Asia/Shanghai\",\n  \"active_input\": {\n    \"feelings\": [\n      {\n        \"emoji\": null,\n        \"label\": \"平静\",\n        \"category\": \"feeling\",\n        \"source\": \"preset\",\n        \"user_text\": null\n      },\n      {\n        \"emoji\": null,\n        \"label\": \"空洞\",\n        \"category\": \"feeling\",\n        \"source\": \"preset\",\n        \"user_text\": null\n      }\n    ],\n    \"activities\": [\n      {\n        \"emoji\": null,\n        \"label\": \"走路\",\n        \"category\": \"activity\",\n        \"source\": \"preset\",\n        \"user_text\": null\n      },\n      {\n        \"emoji\": null,\n        \"label\": \"学习\",\n        \"category\": \"activity\",\n        \"source\": \"preset\",\n        \"user_text\": null\n      }\n    ],\n    \"food\": [\n      {\n        \"emoji\": null,\n        \"label\": \"咖啡\",\n        \"category\": \"food\",\n        \"source\": \"preset\",\n        \"user_text\": null\n      },\n      {\n        \"emoji\": null,\n        \"label\": \"正餐\",\n        \"category\": \"food\",\n        \"source\": \"preset\",\n        \"user_text\": null\n      }\n    ],\n    \"key_fragments\": [\n      {\n        \"emoji\": null,\n        \"label\": \"压力事件\",\n        \"category\": \"key_fragment\",\n        \"source\": \"preset\",\n        \"user_text\": null\n      }\n    ],\n    \"free_text\": \"今天大部分时间在学习，晚上出去吃了日料，散步一小会儿，天太热了。\",\n    \"image_inputs\": [],\n    \"audio_inputs\": []\n  },\n  \"passive_data\": {\n    \"sleep\": {\n      \"enabled\": true,\n      \"duration_minutes\": 380,\n      \"quality_score\": 68,\n      \"sleep_start\": \"01:20\",\n      \"sleep_end\": \"07:40\",\n      \"stability_score\": 72,\n      \"source\": \"wearable_or_health_app\"\n    },\n    \"activity\": {\n      \"enabled\": true,\n      \"steps\": 6420,\n      \"active_minutes\": 38,\n      \"exercise_records\": [],\n      \"source\": \"wearable_or_health_app\"\n    },\n    \"stress\": {\n      \"enabled\": true,\n      \"stress_score\": 72,\n      \"average_heart_rate\": 88,\n      \"high_stress_periods\": [\n        {\n          \"start\": \"14:00\",\n          \"end\": \"16:00\"\n        }\n      ],\n      \"source\": \"wearable_or_health_app\"\n    },\n    \"calendar\": {\n      \"enabled\": true,\n      \"events\": [],\n      \"summary\": {\n        \"event_count\": 0,\n        \"estimated_meeting_or_task_time\": null\n      }\n    }\n  },\n  \"system_context\": {\n    \"generated_clues_from_ui\": [\n      \"低能量\",\n      \"睡眠一般\",\n      \"有压力感\"\n    ],\n    \"draft_status\": \"new_generation\",\n    \"language\": \"zh-CN\"\n  },\n  \"user_preferences\": {\n    \"diary_style\": {\n      \"tone\": \"更像我\",\n      \"avoid\": [\n        \"这样就好\"\n      ]\n    }\n  }\n}\n\n预处理结果：\n{\n  \"normalizedFeelings\": [\n    \"平静\",\n    \"空洞\"\n  ],\n  \"normalizedActivities\": [\n    \"走路\",\n    \"学习\"\n  ],\n  \"normalizedFood\": [\n    \"咖啡\",\n    \"正餐\"\n  ],\n  \"normalizedFragments\": [\n    \"压力事件\"\n  ],\n  \"keywords\": [\n    \"压力事件\",\n    \"学习\",\n    \"走路\",\n    \"日料\",\n    \"天太热了\"\n  ],\n  \"cleanedFreeText\": \"今天大部分时间在学习，晚上出去吃了日料，散步一小会儿，天太热了。\",\n  \"mergedSignals\": [\n    \"平静\",\n    \"空洞\",\n    \"走路\",\n    \"学习\",\n    \"压力事件\",\n    \"日料\",\n    \"天太热了\"\n  ],\n  \"emotionalArc\": \"平静与空洞交织，感受到压力事件和天气带来的不适。\",\n  \"intentSummary\": \"记录了学习、饮食、户外活动和感受，并暗示了压力和不适。\"\n}\n\nday profile：\n{\n  \"date\": \"2026-08-07\",\n  \"explicit_feelings\": [\n    \"平静\",\n    \"空洞\"\n  ],\n  \"core_user_note\": \"今天大部分时间在学习，晚上出去吃了日料，散步一小会儿，天太热了。\",\n  \"events\": [\n    \"学习\",\n    \"走路\",\n    \"散步\",\n    \"吃了日料\"\n  ],\n  \"food\": [\n    \"咖啡\",\n    \"正餐\",\n    \"日料\"\n  ],\n  \"body_state\": [\n    \"睡眠一般\",\n    \"有一定压力感\",\n    \"天太热了\"\n  ],\n  \"interpreted_mental_state\": [\n    \"低能量\"\n  ],\n  \"daily_rhythm\": [\n    \"活动量较高\",\n    \"学习为主\"\n  ],\n  \"day_summary\": \"今天在学习，晚上吃了日料，散步了一小会儿，感觉平静但也有空洞感，并感受到压力和天气带来的不适。\"\n}\n\n用户偏好：\n{\n  \"preferredTone\": \"更像我\",\n  \"styleNotes\": [\n    \"不要太像万能鸡汤\",\n    \"保留真实疲惫感\",\n    \"文字轻一点\"\n  ],\n  \"recentFeedback\": []\n}\n\n额外语气要求：更像我\n\n写作时必须参考用户主动点击的 feelings、activities、food、key_fragments 和 free_text。\n如果用户点了吃的或喝的，且内容适合进入日记语境，不要在理解阶段把它丢掉。\n\n请直接先在心里完成生成，再只输出以下 JSON：\n- title: string\n- body: string\n- sharedSentence: string\n\n其中：\n- body 必须是最终日记正文\n- sharedSentence 必须从 body 中截取一句适合分享到共鸣的话",
+      "rawResponse": "{\n  \"title\": \"热的\",\n  \"body\": \"今天学习了一整天，感觉像是被困在一个安静的房间里。课本上的文字像是漂浮在空洞里，我试图抓住一些东西，却总觉得有些游移。晚上吃了一顿日料，鳗鱼的香气勉强驱散了一些空虚，但热的太阳依旧，汗水浸透了衣服，步履也变得沉重起来。路上的行人匆匆，每个人似乎都在赶往某个地方，而我，只是一个停留在路边的影子。这种热，不仅是身体上的，也是一种难以言说的感觉，像是某种压力，也像是对未来的迷茫。\",\n  \"sharedSentence\": \"这种热，不仅是身体上的，也是一种难以言说的感觉，像是某种压力，也像是对未来的迷茫。\"\n}",
+      "parsed": {
+        "title": "热的",
+        "body": "今天学习了一整天，感觉像是被困在一个安静的房间里。课本上的文字像是漂浮在空洞里，我试图抓住一些东西，却总觉得有些游移。晚上吃了一顿日料，鳗鱼的香气勉强驱散了一些空虚，但热的太阳依旧，汗水浸透了衣服，步履也变得沉重起来。路上的行人匆匆，每个人似乎都在赶往某个地方，而我，只是一个停留在路边的影子。这种热，不仅是身体上的，也是一种难以言说的感觉，像是某种压力，也像是对未来的迷茫。",
+        "sharedSentence": "这种热，不仅是身体上的，也是一种难以言说的感觉，像是某种压力，也像是对未来的迷茫。"
+      },
+      "fallbackUsed": false,
+      "error": null
+    },
+    {
+      "id": "model-log-1786105186437",
+      "at": "2026-08-07T12:19:46.437Z",
+      "stage": "day_profile",
+      "model": "gemma3:4b",
+      "system": "你是信息解读员。\n\n任务\n\n将输入中的用户主动信息、系统数据和初步线索，整理成简洁、清晰的结构化 day profile，为后续日记生成提供依据。\n\n你需要：\n\n整理零散信息；\n将生硬的数据转换成自然的状态表达；\n将预设 emoji 转换为对应的文字标签；\n合并重复或含义接近的信息；\n优先保留用户主动输入的重要内容；\n概括今天发生了什么、用户感觉如何，以及身体和生活节奏的大致状态。\n\n规则\n只使用输入中已经存在的信息。\n不新增人物、地点、具体时间、具体事件、原因或因果关系。\n用户主动输入的优先级高于系统自动数据。\n预设 emoji 已有文字说明时，只保留文字标签。\nemoji 没有文字说明时，保留原 emoji。\n删除 null、空字符串、空数组、空图片和空语音字段。\n合并重复、近义或相互包含的信息，避免同一内容出现在多个字段中。\n可以将数据解读成自然状态，例如“睡眠一般”“活动量较高”“有一定压力感”，但不要过度推断。\n不进行医学判断、心理诊断或健康建议。\nexplicit_feelings 只填写用户主动表达或主动选择的情绪。\ninterpreted_mental_state 只填写根据系统数据或其他线索可以直接解读出的心理状态。\nevents 填写具体发生、完成、参与或记录的事项。\ndaily_rhythm 填写一天的忙闲程度、任务推进和整体节奏。\nday_summary 只概括已有信息，不新增解释。\n只输出 JSON，不输出分析过程或其他文字。",
+      "prompt": "原始 day context：\n{\n  \"date\": \"2026-08-07\",\n  \"timezone\": \"Asia/Shanghai\",\n  \"active_input\": {\n    \"feelings\": [\n      {\n        \"emoji\": null,\n        \"label\": \"平静\",\n        \"category\": \"feeling\",\n        \"source\": \"preset\",\n        \"user_text\": null\n      },\n      {\n        \"emoji\": null,\n        \"label\": \"空洞\",\n        \"category\": \"feeling\",\n        \"source\": \"preset\",\n        \"user_text\": null\n      }\n    ],\n    \"activities\": [\n      {\n        \"emoji\": null,\n        \"label\": \"走路\",\n        \"category\": \"activity\",\n        \"source\": \"preset\",\n        \"user_text\": null\n      },\n      {\n        \"emoji\": null,\n        \"label\": \"学习\",\n        \"category\": \"activity\",\n        \"source\": \"preset\",\n        \"user_text\": null\n      }\n    ],\n    \"food\": [\n      {\n        \"emoji\": null,\n        \"label\": \"咖啡\",\n        \"category\": \"food\",\n        \"source\": \"preset\",\n        \"user_text\": null\n      },\n      {\n        \"emoji\": null,\n        \"label\": \"正餐\",\n        \"category\": \"food\",\n        \"source\": \"preset\",\n        \"user_text\": null\n      }\n    ],\n    \"key_fragments\": [\n      {\n        \"emoji\": null,\n        \"label\": \"压力事件\",\n        \"category\": \"key_fragment\",\n        \"source\": \"preset\",\n        \"user_text\": null\n      }\n    ],\n    \"free_text\": \"今天大部分时间在学习，晚上出去吃了日料，散步一小会儿，天太热了。\",\n    \"image_inputs\": [],\n    \"audio_inputs\": []\n  },\n  \"passive_data\": {\n    \"sleep\": {\n      \"enabled\": true,\n      \"duration_minutes\": 380,\n      \"quality_score\": 68,\n      \"sleep_start\": \"01:20\",\n      \"sleep_end\": \"07:40\",\n      \"stability_score\": 72,\n      \"source\": \"wearable_or_health_app\"\n    },\n    \"activity\": {\n      \"enabled\": true,\n      \"steps\": 6420,\n      \"active_minutes\": 38,\n      \"exercise_records\": [],\n      \"source\": \"wearable_or_health_app\"\n    },\n    \"stress\": {\n      \"enabled\": true,\n      \"stress_score\": 72,\n      \"average_heart_rate\": 88,\n      \"high_stress_periods\": [\n        {\n          \"start\": \"14:00\",\n          \"end\": \"16:00\"\n        }\n      ],\n      \"source\": \"wearable_or_health_app\"\n    },\n    \"calendar\": {\n      \"enabled\": true,\n      \"events\": [],\n      \"summary\": {\n        \"event_count\": 0,\n        \"estimated_meeting_or_task_time\": null\n      }\n    }\n  },\n  \"system_context\": {\n    \"generated_clues_from_ui\": [\n      \"低能量\",\n      \"睡眠一般\",\n      \"有压力感\"\n    ],\n    \"draft_status\": \"new_generation\",\n    \"language\": \"zh-CN\"\n  },\n  \"user_preferences\": {\n    \"diary_style\": {\n      \"tone\": \"更像我\",\n      \"avoid\": [\n        \"这样就好\"\n      ]\n    }\n  }\n}\n\n用户主动点击与补充：\n{\n  \"feelings\": [\n    {\n      \"emoji\": null,\n      \"label\": \"平静\",\n      \"user_text\": null\n    },\n    {\n      \"emoji\": null,\n      \"label\": \"空洞\",\n      \"user_text\": null\n    }\n  ],\n  \"activities\": [\n    {\n      \"emoji\": null,\n      \"label\": \"走路\",\n      \"user_text\": null\n    },\n    {\n      \"emoji\": null,\n      \"label\": \"学习\",\n      \"user_text\": null\n    }\n  ],\n  \"food\": [\n    {\n      \"emoji\": null,\n      \"label\": \"咖啡\",\n      \"user_text\": null\n    },\n    {\n      \"emoji\": null,\n      \"label\": \"正餐\",\n      \"user_text\": null\n    }\n  ],\n  \"key_fragments\": [\n    {\n      \"emoji\": null,\n      \"label\": \"压力事件\",\n      \"user_text\": null\n    }\n  ],\n  \"free_text\": \"今天大部分时间在学习，晚上出去吃了日料，散步一小会儿，天太热了。\",\n  \"image_inputs\": [],\n  \"audio_inputs\": []\n}\n\n预处理结果：\n{\n  \"normalizedFeelings\": [\n    \"平静\",\n    \"空洞\"\n  ],\n  \"normalizedActivities\": [\n    \"走路\",\n    \"学习\"\n  ],\n  \"normalizedFood\": [\n    \"咖啡\",\n    \"正餐\"\n  ],\n  \"normalizedFragments\": [\n    \"压力事件\"\n  ],\n  \"keywords\": [\n    \"压力事件\",\n    \"学习\",\n    \"走路\",\n    \"日料\",\n    \"天太热了\"\n  ],\n  \"cleanedFreeText\": \"今天大部分时间在学习，晚上出去吃了日料，散步一小会儿，天太热了。\",\n  \"mergedSignals\": [\n    \"平静\",\n    \"空洞\",\n    \"走路\",\n    \"学习\",\n    \"压力事件\",\n    \"日料\",\n    \"天太热了\"\n  ],\n  \"emotionalArc\": \"平静与空洞交织，感受到压力事件和天气带来的不适。\",\n  \"intentSummary\": \"记录了学习、饮食、户外活动和感受，并暗示了压力和不适。\"\n}\n\n提醒：\n- explicit_feelings 必须来自用户实际选择或主动输入\n- events 必须优先覆盖 activities、key_fragments、calendar events 中已经存在的内容\n- food 不能遗漏用户点选的食物或饮品\n- day_summary 只能概括已有内容，不能扩写出新情节\n\n请返回字段：\n- date: string\n- explicit_feelings: string[]\n- core_user_note: string\n- events: string[]\n- food: string[]\n- body_state: string[]\n- interpreted_mental_state: string[]\n- daily_rhythm: string[]\n- day_summary: string",
+      "rawResponse": "{\n  \"date\": \"2026-08-07\",\n  \"explicit_feelings\": [\n    \"平静\",\n    \"空洞\"\n  ],\n  \"core_user_note\": \"今天大部分时间在学习，晚上出去吃了日料，散步一小会儿，天太热了。\",\n  \"events\": [\n    \"学习\",\n    \"走路\",\n    \"散步\",\n    \"吃了日料\"\n  ],\n  \"food\": [\n    \"咖啡\",\n    \"正餐\",\n    \"日料\"\n  ],\n  \"body_state\": [\n    \"睡眠一般\",\n    \"有一定压力感\",\n    \"天太热了\"\n  ],\n  \"interpreted_mental_state\": [\n    \"低能量\"\n  ],\n  \"daily_rhythm\": [\n    \"活动量较高\",\n    \"学习为主\"\n  ],\n  \"day_summary\": \"今天在学习，晚上吃了日料，散步了一小会儿，感觉平静但也有空洞感，并感受到压力和天气带来的不适。\"\n}",
+      "parsed": {
+        "date": "2026-08-07",
+        "explicit_feelings": [
+          "平静",
+          "空洞"
+        ],
+        "core_user_note": "今天大部分时间在学习，晚上出去吃了日料，散步一小会儿，天太热了。",
+        "events": [
+          "学习",
+          "走路",
+          "散步",
+          "吃了日料"
+        ],
+        "food": [
+          "咖啡",
+          "正餐",
+          "日料"
+        ],
+        "body_state": [
+          "睡眠一般",
+          "有一定压力感",
+          "天太热了"
+        ],
+        "interpreted_mental_state": [
+          "低能量"
+        ],
+        "daily_rhythm": [
+          "活动量较高",
+          "学习为主"
+        ],
+        "day_summary": "今天在学习，晚上吃了日料，散步了一小会儿，感觉平静但也有空洞感，并感受到压力和天气带来的不适。"
+      },
+      "fallbackUsed": false,
+      "error": null
+    },
+    {
+      "id": "model-log-1786105134971",
+      "at": "2026-08-07T12:18:54.971Z",
+      "stage": "preprocess",
+      "model": "gemma3:4b",
+      "system": "你是 Moonote 的输入预处理器。\n你的任务是把用户每一步主动点击或补充的内容，连同系统信号一起整理成结构化 JSON。\n你必须完整参考：\n- feelings\n- activities\n- food\n- key_fragments\n- free_text\n- image_inputs\n- audio_inputs\n不得忽略用户点选的食物、活动、情绪或关键片段。\n只输出 JSON，不要输出解释。",
+      "prompt": "原始 day context：\n{\n  \"date\": \"2026-08-07\",\n  \"timezone\": \"Asia/Shanghai\",\n  \"active_input\": {\n    \"feelings\": [\n      {\n        \"emoji\": null,\n        \"label\": \"平静\",\n        \"category\": \"feeling\",\n        \"source\": \"preset\",\n        \"user_text\": null\n      },\n      {\n        \"emoji\": null,\n        \"label\": \"空洞\",\n        \"category\": \"feeling\",\n        \"source\": \"preset\",\n        \"user_text\": null\n      }\n    ],\n    \"activities\": [\n      {\n        \"emoji\": null,\n        \"label\": \"走路\",\n        \"category\": \"activity\",\n        \"source\": \"preset\",\n        \"user_text\": null\n      },\n      {\n        \"emoji\": null,\n        \"label\": \"学习\",\n        \"category\": \"activity\",\n        \"source\": \"preset\",\n        \"user_text\": null\n      }\n    ],\n    \"food\": [\n      {\n        \"emoji\": null,\n        \"label\": \"咖啡\",\n        \"category\": \"food\",\n        \"source\": \"preset\",\n        \"user_text\": null\n      },\n      {\n        \"emoji\": null,\n        \"label\": \"正餐\",\n        \"category\": \"food\",\n        \"source\": \"preset\",\n        \"user_text\": null\n      }\n    ],\n    \"key_fragments\": [\n      {\n        \"emoji\": null,\n        \"label\": \"压力事件\",\n        \"category\": \"key_fragment\",\n        \"source\": \"preset\",\n        \"user_text\": null\n      }\n    ],\n    \"free_text\": \"今天大部分时间在学习，晚上出去吃了日料，散步一小会儿，天太热了。\",\n    \"image_inputs\": [],\n    \"audio_inputs\": []\n  },\n  \"passive_data\": {\n    \"sleep\": {\n      \"enabled\": true,\n      \"duration_minutes\": 380,\n      \"quality_score\": 68,\n      \"sleep_start\": \"01:20\",\n      \"sleep_end\": \"07:40\",\n      \"stability_score\": 72,\n      \"source\": \"wearable_or_health_app\"\n    },\n    \"activity\": {\n      \"enabled\": true,\n      \"steps\": 6420,\n      \"active_minutes\": 38,\n      \"exercise_records\": [],\n      \"source\": \"wearable_or_health_app\"\n    },\n    \"stress\": {\n      \"enabled\": true,\n      \"stress_score\": 72,\n      \"average_heart_rate\": 88,\n      \"high_stress_periods\": [\n        {\n          \"start\": \"14:00\",\n          \"end\": \"16:00\"\n        }\n      ],\n      \"source\": \"wearable_or_health_app\"\n    },\n    \"calendar\": {\n      \"enabled\": true,\n      \"events\": [],\n      \"summary\": {\n        \"event_count\": 0,\n        \"estimated_meeting_or_task_time\": null\n      }\n    }\n  },\n  \"system_context\": {\n    \"generated_clues_from_ui\": [\n      \"低能量\",\n      \"睡眠一般\",\n      \"有压力感\"\n    ],\n    \"draft_status\": \"new_generation\",\n    \"language\": \"zh-CN\"\n  },\n  \"user_preferences\": {\n    \"diary_style\": {\n      \"tone\": \"更像我\",\n      \"avoid\": [\n        \"这样就好\"\n      ]\n    }\n  }\n}\n\n其中用户主动选择与补充如下：\n{\n  \"feelings\": [\n    {\n      \"emoji\": null,\n      \"label\": \"平静\",\n      \"user_text\": null\n    },\n    {\n      \"emoji\": null,\n      \"label\": \"空洞\",\n      \"user_text\": null\n    }\n  ],\n  \"activities\": [\n    {\n      \"emoji\": null,\n      \"label\": \"走路\",\n      \"user_text\": null\n    },\n    {\n      \"emoji\": null,\n      \"label\": \"学习\",\n      \"user_text\": null\n    }\n  ],\n  \"food\": [\n    {\n      \"emoji\": null,\n      \"label\": \"咖啡\",\n      \"user_text\": null\n    },\n    {\n      \"emoji\": null,\n      \"label\": \"正餐\",\n      \"user_text\": null\n    }\n  ],\n  \"key_fragments\": [\n    {\n      \"emoji\": null,\n      \"label\": \"压力事件\",\n      \"user_text\": null\n    }\n  ],\n  \"free_text\": \"今天大部分时间在学习，晚上出去吃了日料，散步一小会儿，天太热了。\",\n  \"image_inputs\": [],\n  \"audio_inputs\": []\n}\n\n用户偏好：\n{\n  \"preferredTone\": \"更像我\",\n  \"styleNotes\": [\n    \"不要太像万能鸡汤\",\n    \"保留真实疲惫感\",\n    \"文字轻一点\"\n  ],\n  \"recentFeedback\": []\n}\n\n要求：\n- feelings 里的每一个选项都要被阅读\n- activities 里的每一个选项都要被阅读\n- food 里的每一个选项都要被阅读\n- key_fragments 里的每一个选项都要被阅读\n- free_text 有内容时优先保留\n- 不能把用户点过的类别直接丢掉\n\n请返回字段：\n- normalizedFeelings: string[]\n- normalizedActivities: string[]\n- normalizedFood: string[]\n- normalizedFragments: string[]\n- keywords: string[]\n- cleanedFreeText: string\n- mergedSignals: string[]\n- emotionalArc: string\n- intentSummary: string",
+      "rawResponse": "{\n  \"normalizedFeelings\": [\n    \"平静\",\n    \"空洞\"\n  ],\n  \"normalizedActivities\": [\n    \"走路\",\n    \"学习\"\n  ],\n  \"normalizedFood\": [\n    \"咖啡\",\n    \"正餐\"\n  ],\n  \"normalizedFragments\": [\n    \"压力事件\"\n  ],\n  \"keywords\": [\n    \"压力事件\",\n    \"学习\",\n    \"走路\",\n    \"日料\",\n    \"天太热了\"\n  ],\n  \"cleanedFreeText\": \"今天大部分时间在学习，晚上出去吃了日料，散步一小会儿，天太热了。\",\n  \"mergedSignals\": [\n    \"平静\",\n    \"空洞\",\n    \"走路\",\n    \"学习\",\n    \"压力事件\",\n    \"日料\",\n    \"天太热了\"\n  ],\n  \"emotionalArc\": \"平静与空洞交织，感受到压力事件和天气带来的不适。\",\n  \"intentSummary\": \"记录了学习、饮食、户外活动和感受，并暗示了压力和不适。\"\n}",
+      "parsed": {
+        "normalizedFeelings": [
+          "平静",
+          "空洞"
+        ],
+        "normalizedActivities": [
+          "走路",
+          "学习"
+        ],
+        "normalizedFood": [
+          "咖啡",
+          "正餐"
+        ],
+        "normalizedFragments": [
+          "压力事件"
+        ],
+        "keywords": [
+          "压力事件",
+          "学习",
+          "走路",
+          "日料",
+          "天太热了"
+        ],
+        "cleanedFreeText": "今天大部分时间在学习，晚上出去吃了日料，散步一小会儿，天太热了。",
+        "mergedSignals": [
+          "平静",
+          "空洞",
+          "走路",
+          "学习",
+          "压力事件",
+          "日料",
+          "天太热了"
+        ],
+        "emotionalArc": "平静与空洞交织，感受到压力事件和天气带来的不适。",
+        "intentSummary": "记录了学习、饮食、户外活动和感受，并暗示了压力和不适。"
+      },
+      "fallbackUsed": false,
+      "error": null
+    }
+  ]
+}

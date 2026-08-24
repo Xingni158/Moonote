@@ -1,0 +1,13 @@
+node_modules
+.expo
+dist
+.DS_Store
+
+server/data/moonote.sqlite
+server/data/moonote.sqlite-shm
+server/data/moonote.sqlite-wal
+server/data/uploads
+
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
