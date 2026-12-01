@@ -1,5 +1,6 @@
 import React, { useEffect, useMemo, useState } from "react";
 import {
+  Image,
   Platform,
   Pressable,
   SafeAreaView,
@@ -14,6 +15,12 @@ import {
 import { colors, radii, spacing } from "./src/theme";
 
 const IS_WEB = Platform.OS === "web";
+const moonoteOrbit = require("./assets/moonote-orbit.png");
+const coverSerif = Platform.select({
+  web: '"Iowan Old Style", Georgia, "Songti SC", "Noto Serif CJK SC", serif',
+  ios: "Georgia",
+  default: "serif"
+});
 
 type Screen =
   | "welcome"
@@ -1046,7 +1053,7 @@ function App() {
   };
 
   const BottomTabs = () => (
-    <View style={styles.bottomNav}>
+    <View accessibilityRole="tablist" style={styles.bottomNav}>
       <TabItem label="今日" active={activeTab === "today"} onPress={() => goTab("today")} />
       <TabItem label="日记" active={activeTab === "diaries"} onPress={() => goTab("diaries")} />
       <TabItem label="共鸣" active={activeTab === "resonance"} onPress={() => goTab("resonance")} />
@@ -1056,7 +1063,7 @@ function App() {
 
   return (
     <SafeAreaView style={styles.safe}>
-      <StatusBar barStyle="dark-content" />
+      <StatusBar barStyle="light-content" />
       {screen === "welcome" ? (
         <WelcomeScreen onStart={handleEnterApp} />
       ) : (
@@ -1074,7 +1081,7 @@ function App() {
           {screen === "today" && (
             <ScreenLayout bottomTabs={<BottomTabs />}>
               <Header eyebrow={todayData.greeting} title={displayDateTitle} />
-              <Card style={styles.todayStatusCard}>
+              <Card flat style={styles.todayStatusCard}>
                 <Text style={styles.cardTitle}>今天</Text>
                 <Text style={styles.bodyText}>{todayData.status}</Text>
                 <View style={styles.row}>
@@ -1094,7 +1101,7 @@ function App() {
                 </View>
               </Card>
               <PrimaryButton label="开始记录今天" onPress={() => setScreen("add")} />
-              <Card>
+              <Card flat>
                 <Text style={styles.cardTitle}>{formatMonthTitle(APP_TODAY)}</Text>
                 <View style={styles.weekRow}>
                   {["一", "二", "三", "四", "五", "六", "日"].map((day) => (
@@ -1128,7 +1135,7 @@ function App() {
                   </View>
                 ))}
               </Card>
-              <Card style={styles.scheduleCard}>
+              <Card flat style={styles.scheduleCard}>
                 <View style={[styles.row, styles.spaceBetween]}>
                   <Text style={styles.cardTitle}>日程与待办</Text>
                   <View style={styles.scheduleActions}>
@@ -1155,7 +1162,7 @@ function App() {
                       value={scheduleQuickInput}
                       onChangeText={setScheduleQuickInput}
                       placeholder="添加一条待办"
-                      placeholderTextColor="#8F7D75"
+                      placeholderTextColor={colors.subtext}
                       style={styles.inlineInput}
                     />
                     <SecondaryButton
@@ -1236,16 +1243,16 @@ function App() {
           {screen === "add" && (
             <ScreenLayout bottomTabs={<BottomTabs />}>
               <TopBar title="今日数据与线索" onBack={() => setScreen("today")} />
-              <Card style={styles.signalContainerCard}>
-                <Text style={styles.cardTitle}>今日信号</Text>
-                <View style={styles.signalGrid}>
-                  <SignalStatCard label="睡眠" icon="月" value="68/100" meta="稳定性 72" />
-                  <SignalStatCard label="活动" icon="步" value="6420" meta="38分钟" />
-                  <SignalStatCard label="压力" icon="压" value="72/100" meta="高压 14:00–16:00" />
-                  <SignalStatCard label="日程" icon="程" value={`${todayData.quickTodos.length || 3}个事件`} meta="连续会议 2h" />
+              <View style={styles.signalSection}>
+                <Text accessibilityRole="header" style={styles.signalSectionTitle}>今日信号</Text>
+                <View style={styles.signalList}>
+                  <SignalRow label="睡眠" value="68" unit="/100" meta="稳定性 72" />
+                  <SignalRow label="活动" value="6420" meta="38分钟" />
+                  <SignalRow label="压力" value="72" unit="/100" meta="高压 14:00–16:00" />
+                  <SignalRow label="日程" value={String(todayData.quickTodos.length || 3)} unit="个事件" meta="连续会议 2h" />
                 </View>
-              </Card>
-              <Card style={styles.clueCard}>
+              </View>
+              <Card flat style={styles.clueCard}>
                 <Text style={styles.cardTitle}>Moonote 推荐的今日线索</Text>
                 <View style={styles.clueRows}>
                   <View style={styles.chipWrap}>
@@ -1271,8 +1278,8 @@ function App() {
                     ))}
                   </View>
                 </View>
+                <Text style={styles.helperCaption}>这些线索来自今天的睡眠、活动、压力和日程信号。</Text>
               </Card>
-              <Text style={styles.helperCaption}>这些线索来自今天的睡眠、活动、压力和日程信号。</Text>
               <SecondaryButton
                 label="更多"
                 onPress={() => {
@@ -1286,7 +1293,7 @@ function App() {
           )}
 
           {screen === "profile" && (
-            <ScreenLayout>
+            <ScreenLayout footer={<PrimaryButton label="生成日记草稿" onPress={() => void handleGenerateDraft(undefined, true)} />}>
               <View style={styles.profileTopBar}>
                 <Pressable onPress={() => setScreen("add")}>
                   <Text style={styles.profileBackText}>返回</Text>
@@ -1295,8 +1302,8 @@ function App() {
                   <Text style={styles.profileSkipText}>跳过</Text>
                 </Pressable>
               </View>
-              <Text style={styles.profileFigmaTitle}>补充一点今天</Text>
-              <Card style={styles.profilePickerCard}>
+              <Text accessibilityRole="header" style={styles.profileFigmaTitle}>补充一点今天</Text>
+              <Card flat style={styles.profilePickerCard}>
                 <Text style={styles.profilePickerTitle}>今天的感觉</Text>
                 <View style={styles.profilePickerWrap}>
                   {feelingChoices.map((item) => (
@@ -1308,7 +1315,7 @@ function App() {
                       onPress={() => toggleItem(item.label, selectedMoods, setSelectedMoods)}
                     />
                   ))}
-                  <AddChip onPress={() => setShowCustomMoodInput((current) => !current)} />
+                  <AddChip label="添加心情" tile onPress={() => setShowCustomMoodInput((current) => !current)} />
                 </View>
                 {showCustomMoodInput ? (
                   <View style={styles.inlineInputRow}>
@@ -1316,7 +1323,7 @@ function App() {
                       value={customMoodInput}
                       onChangeText={setCustomMoodInput}
                       placeholder="添加自定义心情"
-                      placeholderTextColor="#8F7D75"
+                      placeholderTextColor={colors.subtext}
                       style={styles.inlineInput}
                     />
                     <SecondaryButton
@@ -1330,7 +1337,7 @@ function App() {
                   </View>
                 ) : null}
               </Card>
-              <Card style={styles.profilePickerCard}>
+              <Card flat style={styles.profilePickerCard}>
                 <Text style={styles.profilePickerTitle}>今天做了什么</Text>
                 <View style={styles.profilePickerWrap}>
                   {activityChoices.map((item) => (
@@ -1341,9 +1348,10 @@ function App() {
                       active={selectedTopics.includes(item.label)}
                       onPress={() => toggleItem(item.label, selectedTopics, setSelectedTopics)}
                       compact
+                      stampColor={colors.activityStamp}
                     />
                   ))}
-                  <AddChip onPress={() => setShowCustomTopicInput((current) => !current)} />
+                  <AddChip label="添加活动" onPress={() => setShowCustomTopicInput((current) => !current)} />
                 </View>
                 {showCustomTopicInput ? (
                   <View style={styles.inlineInputRow}>
@@ -1351,7 +1359,7 @@ function App() {
                       value={customTopicInput}
                       onChangeText={setCustomTopicInput}
                       placeholder="添加自定义活动"
-                      placeholderTextColor="#8F7D75"
+                      placeholderTextColor={colors.subtext}
                       style={styles.inlineInput}
                     />
                     <SecondaryButton
@@ -1365,7 +1373,7 @@ function App() {
                   </View>
                 ) : null}
               </Card>
-              <Card style={styles.profilePickerCard}>
+              <Card flat style={styles.profilePickerCard}>
                 <Text style={styles.profilePickerTitle}>吃了点什么</Text>
                 <View style={styles.profilePickerWrap}>
                   {foodChoices.map((item) => (
@@ -1376,9 +1384,10 @@ function App() {
                       active={selectedFoods.includes(item.label)}
                       onPress={() => toggleItem(item.label, selectedFoods, setSelectedFoods)}
                       compact
+                      stampColor={colors.foodStamp}
                     />
                   ))}
-                  <AddChip onPress={() => setShowCustomFoodInput((current) => !current)} />
+                  <AddChip label="添加吃喝" onPress={() => setShowCustomFoodInput((current) => !current)} />
                 </View>
                 {showCustomFoodInput ? (
                   <View style={styles.inlineInputRow}>
@@ -1386,7 +1395,7 @@ function App() {
                       value={customFoodInput}
                       onChangeText={setCustomFoodInput}
                       placeholder="添加自定义吃喝"
-                      placeholderTextColor="#8F7D75"
+                      placeholderTextColor={colors.subtext}
                       style={styles.inlineInput}
                     />
                     <SecondaryButton
@@ -1400,7 +1409,7 @@ function App() {
                   </View>
                 ) : null}
               </Card>
-              <Card style={styles.profilePickerCard}>
+              <Card flat style={styles.profilePickerCard}>
                 <Text style={styles.profilePickerTitle}>关键片段</Text>
                 <View style={styles.profilePickerWrap}>
                   {fragmentChoices.map((item) => (
@@ -1411,9 +1420,10 @@ function App() {
                       active={selectedEvents.includes(item.label)}
                       onPress={() => toggleItem(item.label, selectedEvents, setSelectedEvents)}
                       compact
+                      stampColor={colors.fragmentStamp}
                     />
                   ))}
-                  <AddChip onPress={() => setShowCustomEventInput((current) => !current)} />
+                  <AddChip label="添加片段" onPress={() => setShowCustomEventInput((current) => !current)} />
                 </View>
                 {showCustomEventInput ? (
                   <View style={styles.inlineInputRow}>
@@ -1421,7 +1431,7 @@ function App() {
                       value={customEventInput}
                       onChangeText={setCustomEventInput}
                       placeholder="添加自定义片段"
-                      placeholderTextColor="#8F7D75"
+                      placeholderTextColor={colors.subtext}
                       style={styles.inlineInput}
                     />
                     <SecondaryButton
@@ -1435,13 +1445,13 @@ function App() {
                   </View>
                 ) : null}
               </Card>
-              <Card style={styles.profileInputCard}>
+              <Card flat style={styles.profileInputCard}>
                 <Text style={styles.profilePickerTitle}>还有想补充的吗？</Text>
                 <TextInput
                   value={reflection}
                   onChangeText={setReflection}
                   placeholder="一句话、关键词、碎碎念都可以"
-                  placeholderTextColor="#8F7D75"
+                  placeholderTextColor={colors.subtext}
                   multiline
                   style={[styles.textArea, styles.profileInputTextArea]}
                 />
@@ -1454,7 +1464,7 @@ function App() {
                 />
               </View>
               {uploadedImages.length ? (
-                <Card style={styles.profilePickerCard}>
+                <Card flat style={styles.profilePickerCard}>
                   <Text style={styles.profilePickerTitle}>已添加图片</Text>
                   {uploadedImages.map((item) => (
                     <Text key={item.name} style={styles.metaText}>
@@ -1463,7 +1473,6 @@ function App() {
                   ))}
                 </Card>
               ) : null}
-              <PrimaryButton label="生成日记草稿" onPress={() => void handleGenerateDraft(undefined, true)} />
             </ScreenLayout>
           )}
 
@@ -1489,20 +1498,20 @@ function App() {
           )}
 
           {screen === "draft" && (
-            <ScreenLayout>
+            <ScreenLayout footer={<PrimaryButton label="保存日记" onPress={() => setScreen("feedback")} />}>
               <TopBar title="今日日记草稿" onBack={() => setScreen(draftBackScreen)} />
               <Card style={styles.draftCard}>
                 <Text style={styles.diaryText}>
                   {generatedDiary || "这里还没有草稿内容，先完成今天的输入再生成。"}
                 </Text>
               </Card>
-              <Card style={styles.toneCard}>
+              <Card flat style={styles.toneCard}>
                 <Text style={styles.cardTitle}>想调整什么？</Text>
                 <TextInput
                   value={draftAdjustment}
                   onChangeText={setDraftAdjustment}
                   placeholder="比如：更短一点、少一点感叹、更像我的语气"
-                  placeholderTextColor="#8F7D75"
+                  placeholderTextColor={colors.subtext}
                   multiline
                   style={[styles.textArea, styles.draftAdjustInput]}
                 />
@@ -1513,14 +1522,13 @@ function App() {
                   narrow
                 />
               </Card>
-              <PrimaryButton label="保存日记" onPress={() => setScreen("feedback")} />
             </ScreenLayout>
           )}
 
           {screen === "feedback" && (
             <ScreenLayout>
               <Header eyebrow="" title="这次生成怎么样？" />
-              <Card style={styles.feedbackCard}>
+              <Card flat style={styles.feedbackCard}>
                 <Text style={styles.feedbackTitle}>这篇日记像你的状态吗？</Text>
                 <ChipWrap
                   items={["不太像", "有一点像", "很像"]}
@@ -1529,7 +1537,7 @@ function App() {
                   onToggle={(value) => setAccuracyFeedback(value as FeedbackLevel)}
                 />
               </Card>
-              <Card style={styles.feedbackCard}>
+              <Card flat style={styles.feedbackCard}>
                 <Text style={styles.feedbackTitle}>如果你愿意，也可以补充一点</Text>
                 <ChipWrap
                   items={["太总结", "太长", "不像我的语气", "漏了重要细节", "这样就好"]}
@@ -1537,13 +1545,13 @@ function App() {
                   onToggle={toggleStyleFeedback}
                 />
               </Card>
-              <Card style={styles.feedbackCard}>
+              <Card flat style={styles.feedbackCard}>
                 <Text style={styles.feedbackTitle}>想补充什么？</Text>
                 <TextInput
                   value={feedbackNote}
                   onChangeText={setFeedbackNote}
                   placeholder="可以写写你希望 Moonote 更接近的语气，或者这次哪里不太对"
-                  placeholderTextColor="#8F7D75"
+                  placeholderTextColor={colors.subtext}
                   multiline
                   style={[styles.textArea, styles.feedbackInputBox]}
                 />
@@ -1608,14 +1616,14 @@ function App() {
                       value={editedDiaryTitle}
                       onChangeText={setEditedDiaryTitle}
                       placeholder="日记标题"
-                      placeholderTextColor="#8F7D75"
+                      placeholderTextColor={colors.subtext}
                       style={[styles.textArea, styles.detailTitleInput]}
                     />
                     <TextInput
                       value={editedDiaryBody}
                       onChangeText={setEditedDiaryBody}
                       placeholder="日记正文"
-                      placeholderTextColor="#8F7D75"
+                      placeholderTextColor={colors.subtext}
                       multiline
                       style={[styles.textArea, styles.detailBodyInput]}
                     />
@@ -1687,15 +1695,26 @@ function App() {
                   shareSentenceOptions.map((sentence, index) => (
                     <Pressable
                       key={sentence}
+                      accessibilityRole="radio"
+                      aria-checked={index === selectedShareSentence}
                       onPress={() => setSelectedShareSentence(index)}
                       style={[styles.shareSentenceChip, index === selectedShareSentence && styles.shareSentenceChipActive]}
                     >
+                      <View style={styles.shareRadio}>
+                        {index === selectedShareSentence ? <View style={styles.shareRadioFill} /> : null}
+                      </View>
                       <Text style={styles.shareSentenceText}>{sentence}</Text>
                     </Pressable>
                   ))
                 ) : (
                   <Text style={styles.metaText}>生成正文后，这里才会出现可分享的句子。</Text>
                 )}
+                {shareSentenceOptions[selectedShareSentence] ? (
+                  <View style={styles.sharePreview}>
+                    <Text style={styles.cardTitle}>发布预览</Text>
+                    <Text style={styles.sharePreviewText}>{shareSentenceOptions[selectedShareSentence]}</Text>
+                  </View>
+                ) : null}
                 <PrimaryButton
                   label="分享到共鸣"
                   onPress={() => void handleShareToResonance()}
@@ -1756,7 +1775,7 @@ function App() {
           {screen === "me" && (
             <ScreenLayout bottomTabs={<BottomTabs />}>
               <Header eyebrow="" title="我的" />
-              <Card style={styles.meHeroCard}>
+              <Card flat style={styles.meHeroCard}>
                 <View style={styles.meUserRow}>
                   <View style={styles.avatarWrap}>
                     <Text style={styles.avatarText}>X</Text>
@@ -1768,12 +1787,12 @@ function App() {
                 </View>
               </Card>
               <SectionTitle title="记录与草稿" />
-              <Card style={styles.groupCard}>
+              <Card flat style={styles.menuGroup}>
                 <MenuRow label="草稿箱" value="未完成的记录和草稿" onPress={() => openDraftBox("me")} chevron />
                 <MenuRow label="日记统计" value="记录天数、日记数量与近期节奏" onPress={() => setScreen("stats")} chevron />
               </Card>
               <SectionTitle title="偏好与数据" />
-              <Card style={styles.groupCard}>
+              <Card flat style={styles.menuGroup}>
                 <MenuRow
                   label="写作偏好"
                   value={getPreferenceSummary(preferences?.preferredTone)}
@@ -1784,7 +1803,7 @@ function App() {
                 <MenuRow label="本地 AI" value="了解本地生成与模型设置" onPress={() => setScreen("assistant")} chevron />
               </Card>
               <SectionTitle title="帮助" />
-              <Card style={styles.groupCard}>
+              <Card flat style={styles.menuGroup}>
                 <MenuRow label="AI 助手" value="查看产品使用与数据相关问题" onPress={() => setScreen("assistant")} chevron />
               </Card>
             </ScreenLayout>
@@ -1868,7 +1887,7 @@ function App() {
                   value={preferenceNote}
                   onChangeText={setPreferenceNote}
                   placeholder="比如：少一点夸张、保留停顿感"
-                  placeholderTextColor="#8F7D75"
+                  placeholderTextColor={colors.subtext}
                   multiline
                   style={[styles.textArea, styles.preferenceInput]}
                 />
@@ -1880,11 +1899,11 @@ function App() {
           {screen === "privacy" && (
             <ScreenLayout bottomTabs={<BottomTabs />}>
               <Header eyebrow="未授权的数据不会参与生成" title="隐私与数据" />
-              <Card style={styles.privacyInfoCard}>
+              <Card flat style={styles.privacyInfoCard}>
                 <Text style={styles.feedbackTitle}>Moonote 的原则</Text>
                 <Text style={styles.feedbackNote}>优先使用抽象后的日常信号，而不是直接展示原始隐私数据。</Text>
               </Card>
-              <Card style={styles.groupCard}>
+              <Card flat>
                 <Text style={styles.feedbackTitle}>数据来源</Text>
                 <ToggleRow label="睡眠" value={privacy.sleep} onValueChange={(value) => void handlePrivacyUpdate("sleep", value)} />
                 <ToggleRow label="步数与活动" value={privacy.activity} onValueChange={(value) => void handlePrivacyUpdate("activity", value)} />
@@ -1892,7 +1911,7 @@ function App() {
                 <ToggleRow label="位置移动" value={privacy.location} onValueChange={(value) => void handlePrivacyUpdate("location", value)} />
                 <ToggleRow label="日历事件" value={privacy.calendar} onValueChange={(value) => void handlePrivacyUpdate("calendar", value)} />
               </Card>
-              <Card style={styles.privacyInfoCard}>
+              <Card flat style={styles.privacyInfoCard}>
                 <Text style={styles.feedbackTitle}>抽象信号说明</Text>
                 <Text style={styles.feedbackNote}>例如“睡眠：较短”“压力：偏高”这类结果会用于生成，但不会在首页直接展示原始时长、具体位置轨迹或完整健康明细。</Text>
               </Card>
@@ -1903,7 +1922,7 @@ function App() {
           {screen === "assistant" && (
             <ScreenLayout bottomTabs={<BottomTabs />}>
               <TopBar title="AI 助手" onBack={() => setScreen("me")} subtitle="帮你理解 Moonote 的使用、数据和本地生成。" />
-              <Card style={styles.privacyInfoCard}>
+              <Card flat style={styles.privacyInfoCard}>
                 <Text style={styles.feedbackTitle}>Moonote 小助手</Text>
                 <Text style={styles.feedbackNote}>可以帮你了解本地生成、数据授权、写作偏好和数据删除。</Text>
               </Card>
@@ -1919,20 +1938,20 @@ function App() {
                   {item.open ? <Text style={styles.feedbackNote}>{assistantAnswers[item.question]}</Text> : null}
                 </Card>
               ))}
-              <Card style={styles.privacyInfoCard}>
+              <Card flat style={styles.privacyInfoCard}>
                 <Text style={styles.feedbackTitle}>输入问题</Text>
                 <TextInput
                   value={assistantQuestion}
                   onChangeText={setAssistantQuestion}
                   placeholder="输入 Moonote 相关问题…"
-                  placeholderTextColor="#8F7D75"
+                  placeholderTextColor={colors.subtext}
                   multiline
                   style={[styles.textArea, styles.assistantInputBox]}
                 />
                 <SecondaryButton label="发送问题" onPress={() => void handleAskAssistant()} narrow />
                 {assistantAnswer ? <Text style={styles.feedbackNote}>{assistantAnswer}</Text> : null}
               </Card>
-              <Card style={styles.privacyInfoCard}>
+              <Card flat style={styles.privacyInfoCard}>
                 <Text style={styles.feedbackTitle}>当前设备状态</Text>
                 <Text style={styles.feedbackNote}>
                   {modelStatus?.reachable
@@ -1950,22 +1969,28 @@ function App() {
 
 function WelcomeScreen({ onStart }: { onStart: () => void }) {
   return (
-    <View style={styles.phoneShell}>
-      <Glow />
+    <View style={[styles.phoneShell, styles.coverShell]}>
       <View style={styles.welcomeContent}>
-        <View>
-          <Text style={styles.brand}>Moonote</Text>
+        <Text accessibilityRole="header" style={styles.brand}>Moonote</Text>
+        <View style={styles.coverArtwork}>
+          <Image
+            source={moonoteOrbit}
+            resizeMode="contain"
+            accessible={false}
+            style={styles.coverImage}
+          />
+        </View>
+        <View style={styles.coverClosing}>
           <Text style={styles.welcomeTitle}>把今天，轻轻记下来</Text>
+          <Pressable
+            accessibilityRole="button"
+            style={({ pressed }) => [styles.primarySurface, styles.coverButton, pressed && styles.primaryPressed]}
+            onPress={onStart}
+          >
+            <Text style={styles.coverButtonText}>打开日记</Text>
+            <View style={styles.coverArrow} />
+          </Pressable>
         </View>
-        <View style={styles.focalWrap}>
-          <View style={styles.moonLarge} />
-          <View style={styles.moonSmall} />
-          <View style={styles.lineBlue} />
-          <View style={styles.lineGold} />
-          <View style={styles.lineBlueShort} />
-          <View style={styles.dotBlue} />
-        </View>
-        <PrimaryButton label="进入 Moonote" onPress={onStart} />
       </View>
     </View>
   );
@@ -1973,28 +1998,20 @@ function WelcomeScreen({ onStart }: { onStart: () => void }) {
 
 function ScreenLayout({
   children,
-  bottomTabs
+  bottomTabs,
+  footer
 }: {
   children: React.ReactNode;
   bottomTabs?: React.ReactNode;
+  footer?: React.ReactNode;
 }) {
   return (
     <>
-      <Glow />
       <ScrollView style={styles.scroll} contentContainerStyle={styles.scrollContent} showsVerticalScrollIndicator={false}>
         {children}
-        <View style={{ height: bottomTabs ? 96 : 20 }} />
       </ScrollView>
+      {footer ? <View style={styles.screenFooter}>{footer}</View> : null}
       {bottomTabs}
-    </>
-  );
-}
-
-function Glow() {
-  return (
-    <>
-      <View style={styles.glowTop} />
-      <View style={styles.glowBottom} />
     </>
   );
 }
@@ -2003,7 +2020,7 @@ function Header({ eyebrow, title }: { eyebrow?: string; title: string }) {
   return (
     <View style={[styles.header, !eyebrow && styles.headerCompact]}>
       {eyebrow ? <Text style={styles.eyebrow}>{eyebrow}</Text> : null}
-      <Text style={styles.title}>{title}</Text>
+      <Text accessibilityRole="header" style={styles.title}>{title}</Text>
     </View>
   );
 }
@@ -2020,13 +2037,14 @@ function TopBar({
   return (
     <View style={styles.topBar}>
       {onBack ? (
-        <Pressable onPress={onBack}>
+        <Pressable accessibilityRole="button" style={styles.backAction} onPress={onBack}>
+          <View style={styles.backChevron} />
           <Text style={styles.backText}>返回</Text>
         </Pressable>
       ) : (
         <View />
       )}
-      <Text style={styles.topBarTitle}>{title}</Text>
+      <Text accessibilityRole="header" style={styles.topBarTitle}>{title}</Text>
       {subtitle ? <Text style={styles.topBarSubtitle}>{subtitle}</Text> : null}
     </View>
   );
@@ -2034,17 +2052,23 @@ function TopBar({
 
 function Card({
   children,
+  flat,
   style
 }: {
   children: React.ReactNode;
+  flat?: boolean;
   style?: object;
 }) {
-  return <View style={[styles.card, style]}>{children}</View>;
+  return <View style={[styles.card, flat && styles.flatSection, style]}>{children}</View>;
 }
 
 function PrimaryButton({ label, onPress }: { label: string; onPress?: () => void }) {
   return (
-    <Pressable style={styles.primaryButton} onPress={onPress}>
+    <Pressable
+      accessibilityRole="button"
+      style={({ pressed }) => [styles.primarySurface, styles.primaryButton, pressed && styles.primaryPressed]}
+      onPress={onPress}
+    >
       <Text style={styles.primaryButtonText}>{label}</Text>
     </Pressable>
   );
@@ -2065,8 +2089,10 @@ function SecondaryButton({
 }) {
   return (
     <Pressable
-      style={[
+      accessibilityRole="button"
+      style={({ pressed }) => [
         styles.secondaryButton,
+        pressed && styles.secondaryPressed,
         !half && !narrow && styles.fullWidthButton,
         half && styles.halfButton,
         compact && styles.compactButton,
@@ -2081,8 +2107,8 @@ function SecondaryButton({
 
 function TabItem({ label, active, onPress }: { label: string; active?: boolean; onPress?: () => void }) {
   return (
-    <Pressable style={[styles.tabItem, active && styles.tabItemActive]} onPress={onPress}>
-      <View style={[styles.tabDot, active && styles.tabDotActive]} />
+    <Pressable accessibilityRole="tab" aria-selected={active} style={styles.tabItem} onPress={onPress}>
+      <View style={[styles.tabIndicator, active && styles.tabIndicatorActive]} />
       <Text style={[styles.tabLabel, active && styles.tabLabelActive]}>{label}</Text>
     </Pressable>
   );
@@ -2106,6 +2132,8 @@ function ChipWrap({
         return (
           <Pressable
             key={item}
+            accessibilityRole="button"
+            aria-pressed={active}
             style={[styles.chip, active && styles.chipActive, singleSelect && active && styles.chipSingleActive]}
             onPress={() => onToggle(item)}
           >
@@ -2138,7 +2166,15 @@ function ToggleRow({
   return (
     <View style={[styles.row, styles.spaceBetween, styles.toggleRow]}>
       <Text style={styles.bodyText}>{label}</Text>
-      <Switch value={value} onValueChange={onValueChange} trackColor={{ true: colors.primary, false: "#D8D0C6" }} />
+      <Switch
+        accessibilityLabel={label}
+        value={value}
+        onValueChange={onValueChange}
+        thumbColor={colors.primary}
+        trackColor={{ true: colors.switchOn, false: colors.switchOff }}
+        ios_backgroundColor={colors.switchOff}
+        {...(IS_WEB ? { activeThumbColor: colors.primary } : {})}
+      />
     </View>
   );
 }
@@ -2155,27 +2191,22 @@ function MiniTag({ label }: { label: string }) {
   );
 }
 
-function SignalStatCard({
-  label,
-  icon,
-  value,
-  meta
-}: {
+function SignalRow({ label, value, unit, meta }: {
   label: string;
-  icon: string;
   value: string;
+  unit?: string;
   meta: string;
 }) {
   return (
-    <View style={styles.signalCard}>
-      <View style={styles.signalHeader}>
-        <View style={styles.signalIconWrap}>
-          <Text style={styles.signalIconText}>{icon}</Text>
-        </View>
+    <View style={styles.signalRow}>
+      <View style={styles.signalDescription}>
         <Text style={styles.signalLabel}>{label}</Text>
+        <Text style={styles.signalMeta}>{meta}</Text>
       </View>
-      <Text style={styles.signalValue}>{value}</Text>
-      <Text style={styles.signalMeta}>{meta}</Text>
+      <Text style={styles.signalValue}>
+        {value}
+        {unit ? <Text style={styles.signalUnit}>{unit}</Text> : null}
+      </Text>
     </View>
   );
 }
@@ -2212,22 +2243,35 @@ function PickerChip({
   label,
   active,
   onPress,
-  compact
+  compact,
+  stampColor = colors.moonStamp
 }: {
   emoji: string;
   label: string;
   active?: boolean;
   onPress?: () => void;
   compact?: boolean;
+  stampColor?: string;
 }) {
   return (
-    <Pressable style={[styles.pickerChip, compact && styles.pickerChipCompact, active && styles.pickerChipActive]} onPress={onPress}>
-      <View style={[styles.pickerChipIcon, active && styles.pickerChipIconActive]}>
-        <Text style={styles.pickerChipEmoji}>{emoji}</Text>
+    <Pressable
+      accessibilityRole="button"
+      accessibilityLabel={label}
+      aria-pressed={Boolean(active)}
+      style={({ pressed }) => [
+        styles.pickerChip,
+        compact ? styles.pickerChipCompact : styles.pickerTile,
+        active && styles.pickerChipActive,
+        pressed && styles.secondaryPressed
+      ]}
+      onPress={onPress}
+    >
+      <View style={[styles.pickerChipIcon, compact && styles.pickerChipIconCompact, { backgroundColor: stampColor }]}>
+        <Text style={[styles.pickerChipEmoji, compact && styles.pickerChipEmojiCompact]}>{emoji}</Text>
       </View>
       <Text style={[styles.pickerChipLabel, active && styles.pickerChipLabelActive]}>{label}</Text>
       {active ? (
-        <View style={styles.pickerChipCheck}>
+        <View style={[styles.pickerChipCheck, compact && styles.pickerChipCheckCompact]}>
           <Text style={styles.pickerChipCheckText}>✓</Text>
         </View>
       ) : null}
@@ -2235,10 +2279,16 @@ function PickerChip({
   );
 }
 
-function AddChip({ onPress }: { onPress?: () => void }) {
+function AddChip({ label, tile, onPress }: { label: string; tile?: boolean; onPress?: () => void }) {
   return (
-    <Pressable style={styles.addChip} onPress={onPress}>
+    <Pressable
+      accessibilityRole="button"
+      accessibilityLabel={label}
+      style={[styles.addChip, tile && styles.pickerTile]}
+      onPress={onPress}
+    >
       <Text style={styles.addChipText}>＋</Text>
+      {tile ? <Text style={styles.pickerChipLabel}>添加</Text> : null}
     </Pressable>
   );
 }
@@ -2259,7 +2309,11 @@ function MenuRow({
   chevron?: boolean;
 }) {
   return (
-    <Pressable style={styles.menuRow} onPress={onPress}>
+    <Pressable
+      accessibilityRole="button"
+      style={({ pressed }) => [styles.menuRow, pressed && styles.secondaryPressed]}
+      onPress={onPress}
+    >
       <View style={styles.menuRowLeft}>
         <Text style={styles.menuRowLabel}>{label}</Text>
         <Text style={styles.menuRowValue}>{value}</Text>
@@ -2294,23 +2348,22 @@ function DetailMetricSection({
 const styles = StyleSheet.create({
   safe: {
     flex: 1,
-    backgroundColor: "#EEE7DB",
+    backgroundColor: colors.canvas,
     alignItems: IS_WEB ? "center" : undefined,
     justifyContent: IS_WEB ? "center" : undefined
   },
   phoneShell: {
     flex: IS_WEB ? undefined : 1,
-    width: IS_WEB ? 390 : undefined,
-    height: IS_WEB ? 844 : undefined,
-    maxWidth: IS_WEB ? 390 : undefined,
-    marginHorizontal: 12,
-    marginVertical: 16,
+    width: IS_WEB ? "100%" : undefined,
+    height: IS_WEB ? "100%" : undefined,
+    maxWidth: IS_WEB ? 402 : undefined,
+    maxHeight: IS_WEB ? 844 : undefined,
     borderRadius: radii.screen,
     borderWidth: 1,
     borderColor: colors.border,
     backgroundColor: colors.background,
     overflow: "hidden",
-    shadowColor: "#6E5A47",
+    shadowColor: colors.shadow,
     shadowOpacity: 0.1,
     shadowRadius: 20,
     shadowOffset: { width: 0, height: 10 }
@@ -2319,119 +2372,103 @@ const styles = StyleSheet.create({
     flex: 1
   },
   scrollContent: {
-    paddingTop: 36,
+    paddingTop: 24,
+    paddingBottom: 20,
     paddingHorizontal: spacing.page,
     gap: spacing.section
   },
   loadingBanner: {
     paddingHorizontal: spacing.page,
     paddingVertical: 10,
-    backgroundColor: "#EEF2FB",
+    backgroundColor: colors.accent,
     borderBottomWidth: 1,
-    borderBottomColor: "#D5DDF0"
+    borderBottomColor: colors.accentBorder
   },
   loadingBannerText: {
-    color: "#4F5D85",
+    color: colors.primary,
     fontSize: 13,
     lineHeight: 18
   },
   errorBanner: {
     paddingHorizontal: spacing.page,
     paddingVertical: 10,
-    backgroundColor: "#FBECEC",
+    backgroundColor: colors.errorSurface,
     borderBottomWidth: 1,
-    borderBottomColor: "#E9C9C9"
+    borderBottomColor: colors.errorBorder
   },
   errorBannerText: {
-    color: "#9B4B4B",
+    color: colors.errorText,
     fontSize: 13,
     lineHeight: 18
   },
-  glowTop: {
-    position: "absolute",
-    right: -18,
-    top: -10,
-    width: 176,
-    height: 176,
-    borderRadius: 88,
-    backgroundColor: colors.glowGold
-  },
-  glowBottom: {
-    position: "absolute",
-    left: -24,
-    bottom: 150,
-    width: 124,
-    height: 124,
-    borderRadius: 62,
-    backgroundColor: colors.glowBlue
+  coverShell: {
+    backgroundColor: colors.background,
+    borderColor: colors.background
   },
   welcomeContent: {
     flex: 1,
-    paddingHorizontal: spacing.page,
-    paddingTop: 56,
-    paddingBottom: 40,
-    justifyContent: "space-between"
+    paddingHorizontal: 27,
+    paddingTop: 38,
+    paddingBottom: 28,
+    justifyContent: "space-between",
+    gap: 25
   },
   brand: {
-    fontSize: 34,
-    lineHeight: 48,
-    color: colors.text,
-    fontWeight: "700"
+    fontFamily: coverSerif,
+    fontSize: 58,
+    lineHeight: 66,
+    letterSpacing: -3.5,
+    color: colors.primary
+  },
+  coverArtwork: {
+    flex: 1,
+    minHeight: 0,
+    justifyContent: "center",
+    alignItems: "center"
+  },
+  coverImage: {
+    width: "100%",
+    height: "100%",
+    maxWidth: 350
+  },
+  coverClosing: {
+    borderTopWidth: 1,
+    borderTopColor: colors.coverLine,
+    paddingTop: 20,
+    gap: 19
   },
   welcomeTitle: {
-    marginTop: 10,
-    fontSize: 24,
-    lineHeight: 34,
-    color: colors.text,
+    fontFamily: coverSerif,
+    fontSize: 23,
+    lineHeight: 32,
+    letterSpacing: 0.2,
+    color: colors.primary
+  },
+  coverButton: {
+    paddingHorizontal: 15,
+    flexDirection: "row",
+    justifyContent: "space-between"
+  },
+  coverButtonText: {
+    color: colors.background,
+    fontSize: 15,
+    lineHeight: 21,
     fontWeight: "600"
   },
-  focalWrap: {
-    height: 280,
-    justifyContent: "center"
-  },
-  moonLarge: {
-    width: 98,
-    height: 98,
-    borderRadius: 49,
-    backgroundColor: colors.glowGold
-  },
-  moonSmall: {
-    width: 64,
-    height: 64,
-    borderRadius: 32,
-    backgroundColor: "rgba(255,255,255,0.55)",
-    marginTop: 28
-  },
-  lineBlue: {
-    width: 94,
-    height: 10,
-    borderRadius: 8,
-    backgroundColor: "#CAD4F1",
-    marginTop: 32
-  },
-  lineGold: {
-    width: 146,
-    height: 10,
-    borderRadius: 8,
-    backgroundColor: "#F7E3B0",
-    marginTop: 10
-  },
-  lineBlueShort: {
-    width: 96,
-    height: 10,
-    borderRadius: 8,
-    backgroundColor: "#CBD6EF",
-    marginTop: 10
-  },
-  dotBlue: {
-    width: 16,
-    height: 16,
-    borderRadius: 8,
-    backgroundColor: colors.primary,
-    marginTop: 8
+  coverArrow: {
+    width: 9,
+    height: 9,
+    borderTopWidth: 1.5,
+    borderRightWidth: 1.5,
+    borderColor: colors.background,
+    transform: [{ rotate: "45deg" }],
+    marginRight: 5
   },
   header: {
-    gap: 6
+    gap: 6,
+    paddingBottom: 14,
+    borderBottomWidth: StyleSheet.hairlineWidth,
+    borderBottomColor: colors.coverLine
   },
   headerCompact: {
     gap: 0
@@ -2442,24 +2479,47 @@ const styles = StyleSheet.create({
     color: colors.subtext
   },
   title: {
-    fontSize: 28,
-    lineHeight: 39,
+    fontFamily: coverSerif,
+    fontSize: 30,
+    lineHeight: 41,
+    letterSpacing: -0.5,
     color: colors.text,
-    fontWeight: "700"
+    fontWeight: "400"
   },
   topBar: {
-    gap: 8
+    gap: 8,
+    paddingBottom: 14,
+    borderBottomWidth: StyleSheet.hairlineWidth,
+    borderBottomColor: colors.coverLine
+  },
+  backAction: {
+    minHeight: 44,
+    alignSelf: "flex-start",
+    flexDirection: "row",
+    alignItems: "center",
+    gap: 9,
+    paddingHorizontal: 4
+  },
+  backChevron: {
+    width: 7,
+    height: 7,
+    borderLeftWidth: 1.5,
+    borderBottomWidth: 1.5,
+    borderColor: colors.primary,
+    transform: [{ rotate: "45deg" }]
   },
   backText: {
-    fontSize: 15,
+    fontSize: 14,
     lineHeight: 22,
     color: colors.subtext
   },
   topBarTitle: {
-    fontSize: 22,
-    lineHeight: 30,
+    fontFamily: coverSerif,
+    fontSize: 30,
+    lineHeight: 40,
+    letterSpacing: -0.5,
     color: colors.text,
-    fontWeight: "700"
+    fontWeight: "400"
   },
   topBarSubtitle: {
     fontSize: 15,
@@ -2473,7 +2533,7 @@ const styles = StyleSheet.create({
     color: colors.subtext
   },
   profileTopBar: {
-    width: 350,
+    width: "100%",
     alignSelf: "center",
     flexDirection: "row",
     justifyContent: "space-between",
@@ -2492,15 +2552,19 @@ const styles = StyleSheet.create({
     fontWeight: "500"
   },
   profileFigmaTitle: {
-    width: 350,
+    fontFamily: coverSerif,
+    width: "100%",
     alignSelf: "center",
     color: colors.text,
     fontSize: 28,
     lineHeight: 40,
-    fontWeight: "700"
+    paddingBottom: 12,
+    borderBottomWidth: StyleSheet.hairlineWidth,
+    borderBottomColor: colors.coverLine,
+    fontWeight: "400"
   },
   backPillWrap: {
-    width: 350,
+    width: "100%",
     alignSelf: "center"
   },
   backPill: {
@@ -2509,7 +2573,7 @@ const styles = StyleSheet.create({
     borderRadius: 18,
     borderWidth: 1,
     borderColor: colors.border,
-    backgroundColor: "rgba(255, 253, 249, 0.88)",
+    backgroundColor: colors.card,
     alignItems: "center",
     justifyContent: "center"
   },
@@ -2522,16 +2586,21 @@ const styles = StyleSheet.create({
   card: {
     backgroundColor: colors.card,
     borderColor: colors.border,
-    borderWidth: 1,
+    borderWidth: StyleSheet.hairlineWidth,
     borderRadius: radii.card,
     padding: spacing.card,
     gap: 10,
-    shadowColor: "#6E5A47",
-    shadowOpacity: 0.08,
-    shadowRadius: 16,
-    shadowOffset: { width: 0, height: 8 },
-    width: 350,
+    width: "100%",
     alignSelf: "center"
+  },
+  flatSection: {
+    backgroundColor: "transparent",
+    borderWidth: 0,
+    borderRadius: 0,
+    borderBottomWidth: StyleSheet.hairlineWidth,
+    paddingHorizontal: 0,
+    paddingTop: 0,
+    paddingBottom: 16
   },
   cardTitle: {
     fontSize: 16,
@@ -2555,18 +2624,29 @@ const styles = StyleSheet.create({
     color: colors.subtext,
     fontWeight: "600"
   },
-  primaryButton: {
-    height: 48,
-    width: 350,
-    alignSelf: "center",
+  primarySurface: {
+    minHeight: 48,
     borderRadius: radii.button,
     alignItems: "center",
+    backgroundColor: colors.primary
+  },
+  primaryButton: {
+    width: "100%",
+    alignSelf: "center",
     justifyContent: "center",
-    backgroundColor: colors.primary,
-    shadowColor: "#6E5A47",
-    shadowOpacity: 0.08,
-    shadowRadius: 16,
-    shadowOffset: { width: 0, height: 8 }
+    paddingHorizontal: 15,
+    paddingVertical: 10
+  },
+  primaryPressed: {
+    backgroundColor: colors.primaryPressed
+  },
+  screenFooter: {
+    paddingHorizontal: spacing.page,
+    paddingTop: 12,
+    paddingBottom: 15,
+    borderTopWidth: 1,
+    borderTopColor: colors.border,
+    backgroundColor: colors.background
   },
   primaryButtonText: {
     color: colors.primaryText,
@@ -2575,28 +2655,33 @@ const styles = StyleSheet.create({
     fontWeight: "600"
   },
   secondaryButton: {
-    height: 48,
+    minHeight: 48,
     borderRadius: radii.button,
     alignItems: "center",
     justifyContent: "center",
     borderWidth: 1,
     borderColor: colors.border,
-    backgroundColor: "#FDFBF7",
-    paddingHorizontal: 16
+    backgroundColor: "transparent",
+    paddingHorizontal: 16,
+    paddingVertical: 9
+  },
+  secondaryPressed: {
+    backgroundColor: colors.accent
   },
   fullWidthButton: {
-    width: 350,
+    width: "100%",
     alignSelf: "center"
   },
   compactButton: {
-    width: 112,
-    flexShrink: 0
+    maxWidth: 130,
+    paddingHorizontal: 12
   },
   narrowButton: {
-    width: 104,
+    minWidth: 116,
     alignSelf: "flex-start"
   },
   secondaryButtonText: {
+    textAlign: "center",
     color: colors.text,
     fontSize: 15,
     lineHeight: 21,
@@ -2623,7 +2708,7 @@ const styles = StyleSheet.create({
     borderRadius: 14,
     borderWidth: 1,
     borderColor: colors.border,
-    backgroundColor: "#FDFBF7",
+    backgroundColor: colors.input,
     paddingHorizontal: 12,
     color: colors.text,
     fontSize: 14
@@ -2636,7 +2721,7 @@ const styles = StyleSheet.create({
     justifyContent: "space-between"
   },
   weekLabel: {
-    width: 38,
+    flex: 1,
     textAlign: "center",
     color: colors.subtext,
     fontSize: 12,
@@ -2648,8 +2733,8 @@ const styles = StyleSheet.create({
     marginTop: 6
   },
   dateCell: {
-    width: 38,
-    height: 42,
+    flex: 1,
+    height: 44,
     borderRadius: 10,
     alignItems: "center",
     justifyContent: "center",
@@ -2663,7 +2748,7 @@ const styles = StyleSheet.create({
   },
   dateCellLinked: {
     borderWidth: 1,
-    borderColor: "#D8C7B3"
+    borderColor: colors.accentBorder
   },
   dateNumber: {
     color: colors.text,
@@ -2724,7 +2809,7 @@ const styles = StyleSheet.create({
     borderWidth: 1,
     borderColor: colors.border,
     borderRadius: 18,
-    backgroundColor: "#FEFCF8",
+    backgroundColor: colors.card,
     paddingHorizontal: 13,
     paddingVertical: 13,
     gap: 12
@@ -2739,8 +2824,8 @@ const styles = StyleSheet.create({
     height: 18,
     borderRadius: 9,
     borderWidth: 1.5,
-    borderColor: "#D8C7B3",
-    backgroundColor: "#FFFDF9"
+    borderColor: colors.accentBorder,
+    backgroundColor: colors.card
   },
   statusCircleDone: {
     borderColor: colors.primary,
@@ -2763,15 +2848,15 @@ const styles = StyleSheet.create({
     minHeight: 28,
     borderRadius: 999,
     borderWidth: 1,
-    borderColor: "#C8C0E0",
-    backgroundColor: "#EEECFB",
+    borderColor: colors.accentBorder,
+    backgroundColor: colors.accent,
     paddingHorizontal: 10,
     alignItems: "center",
     justifyContent: "center"
   },
   scheduleChipMuted: {
     borderColor: colors.border,
-    backgroundColor: "#FEFCF8"
+    backgroundColor: colors.card
   },
   scheduleChipDone: {
     minHeight: 18,
@@ -2780,7 +2865,7 @@ const styles = StyleSheet.create({
   scheduleChipText: {
     fontSize: 12,
     lineHeight: 18,
-    color: "#7375A3",
+    color: colors.primary,
     fontWeight: "500"
   },
   scheduleChipTextMuted: {
@@ -2796,12 +2881,12 @@ const styles = StyleSheet.create({
     gap: 10
   },
   quickAddButton: {
-    width: 24,
-    height: 24,
-    borderRadius: 12,
+    width: 44,
+    height: 44,
+    borderRadius: 15,
     borderWidth: 1,
     borderColor: colors.border,
-    backgroundColor: "#FDFBF7",
+    backgroundColor: colors.input,
     alignItems: "center",
     justifyContent: "center"
   },
@@ -2812,50 +2897,40 @@ const styles = StyleSheet.create({
     fontWeight: "500"
   },
   bottomNav: {
-    position: "absolute",
-    left: 20,
-    right: 20,
-    bottom: 18,
-    height: 72,
-    borderRadius: radii.nav,
-    borderWidth: 1,
-    borderColor: colors.border,
+    minHeight: 62,
+    flexShrink: 0,
+    borderTopWidth: StyleSheet.hairlineWidth,
+    borderTopColor: colors.border,
     backgroundColor: colors.card,
     paddingHorizontal: 12,
-    paddingVertical: 10,
+    paddingVertical: 7,
     flexDirection: "row",
-    justifyContent: "space-between",
-    shadowColor: "#6E5A47",
-    shadowOpacity: 0.08,
-    shadowRadius: 16,
-    shadowOffset: { width: 0, height: 8 }
+    gap: 8
   },
   tabItem: {
-    width: 64,
-    borderRadius: 18,
+    flex: 1,
+    minHeight: 44,
     alignItems: "center",
     justifyContent: "center",
-    gap: 4
+    gap: 6
   },
-  tabItemActive: {
-    backgroundColor: colors.accent
+  tabIndicator: {
+    width: 17,
+    height: 2,
+    borderRadius: 1,
+    backgroundColor: "transparent"
   },
-  tabDot: {
-    width: 16,
-    height: 16,
-    borderRadius: 8,
-    backgroundColor: "#AEA7B3"
-  },
-  tabDotActive: {
+  tabIndicatorActive: {
     backgroundColor: colors.primary
   },
   tabLabel: {
-    fontSize: 11,
+    fontSize: 12,
     lineHeight: 15,
     color: colors.subtext
   },
   tabLabelActive: {
-    color: "#545263"
+    fontWeight: "700",
+    color: colors.primary
   },
   chipWrap: {
     flexDirection: "row",
@@ -2863,21 +2938,21 @@ const styles = StyleSheet.create({
     gap: 8
   },
   chip: {
-    minHeight: 36,
+    minHeight: 44,
     borderRadius: radii.chip,
     paddingHorizontal: 14,
     paddingVertical: 8,
     backgroundColor: colors.chipFill,
     borderWidth: 1,
-    borderColor: "#EFE5D7"
+    borderColor: colors.border
   },
   chipActive: {
     backgroundColor: colors.chipSelected,
-    borderColor: "#D9C8AF"
+    borderColor: colors.accentBorder
   },
   chipSingleActive: {
-    backgroundColor: "#E5EAF8",
-    borderColor: "#C8D2EE"
+    backgroundColor: colors.accent,
+    borderColor: colors.accentBorder
   },
   chipText: {
     color: colors.text,
@@ -2895,7 +2970,7 @@ const styles = StyleSheet.create({
     alignItems: "center",
     justifyContent: "center",
     borderWidth: 1,
-    borderColor: "#EFE5D7"
+    borderColor: colors.border
   },
   energyDotActive: {
     backgroundColor: colors.primary
@@ -2913,76 +2988,65 @@ const styles = StyleSheet.create({
     borderRadius: 18,
     borderWidth: 1,
     borderColor: colors.border,
-    backgroundColor: "#FDFBF7",
+    backgroundColor: colors.input,
     padding: 14,
     color: colors.text,
     fontSize: 15,
     lineHeight: 22,
     textAlignVertical: "top"
   },
-  signalGrid: {
-    flexDirection: "row",
-    flexWrap: "wrap",
+  signalSection: {
     gap: 12
   },
-  signalContainerCard: {
-    minHeight: 347,
-    gap: 12
-  },
-  signalCard: {
-    width: 153,
-    minHeight: 130,
-    borderRadius: 24,
-    padding: 14,
-    backgroundColor: "rgba(255,253,250,0.96)",
-    borderWidth: 1,
-    borderColor: "rgba(232,217,204,0.45)",
-    shadowColor: "#8F7869",
-    shadowOpacity: 0.08,
-    shadowRadius: 12,
-    shadowOffset: { width: 0, height: 8 },
-    gap: 8
-  },
-  signalHeader: {
-    flexDirection: "row",
-    alignItems: "center",
-    gap: 10
-  },
-  signalIconWrap: {
-    width: 28,
-    height: 28,
-    borderRadius: 14,
-    backgroundColor: "#F8F0E2",
-    borderWidth: 1,
-    borderColor: "rgba(219,201,186,0.55)",
-    alignItems: "center",
-    justifyContent: "center"
-  },
-  signalIconText: {
-    color: "#75615C",
-    fontSize: 12,
-    lineHeight: 16,
+  signalSectionTitle: {
+    color: colors.text,
+    fontSize: 21,
+    lineHeight: 29,
     fontWeight: "600"
   },
+  signalList: {
+    borderTopWidth: StyleSheet.hairlineWidth,
+    borderTopColor: colors.border
+  },
+  signalRow: {
+    minHeight: 69,
+    paddingVertical: 10,
+    flexDirection: "row",
+    alignItems: "center",
+    justifyContent: "space-between",
+    gap: 12,
+    borderBottomWidth: StyleSheet.hairlineWidth,
+    borderBottomColor: colors.border
+  },
+  signalDescription: {
+    flex: 1,
+    gap: 4
+  },
   signalLabel: {
-    color: "#6E5957",
-    fontSize: 14,
-    lineHeight: 20,
+    color: colors.text,
+    fontSize: 15,
+    lineHeight: 22,
     fontWeight: "600"
   },
   signalValue: {
-    color: "#382E38",
-    fontSize: 22,
-    lineHeight: 28,
-    fontWeight: "600"
+    color: colors.primary,
+    fontSize: 29,
+    lineHeight: 37,
+    fontWeight: "600",
+    fontVariant: ["tabular-nums"]
+  },
+  signalUnit: {
+    color: colors.subtext,
+    fontSize: 13,
+    lineHeight: 20,
+    fontWeight: "400"
   },
   signalMeta: {
-    color: "#85736E",
+    color: colors.subtext,
     fontSize: 12,
     lineHeight: 18
   },
   clueCard: {
-    minHeight: 156,
     gap: 12
   },
   clueRows: {
@@ -2992,13 +3056,13 @@ const styles = StyleSheet.create({
     gap: 12
   },
   feedbackTitle: {
-    color: "#3D333D",
+    color: colors.text,
     fontSize: 17,
     lineHeight: 24,
     fontWeight: "600"
   },
   feedbackNote: {
-    color: "#7D6B69",
+    color: colors.subtext,
     fontSize: 13,
     lineHeight: 19
   },
@@ -3007,30 +3071,31 @@ const styles = StyleSheet.create({
     borderRadius: 18,
     borderWidth: 1,
     borderColor: colors.border,
-    backgroundColor: "#FEFCF8",
+    backgroundColor: colors.card,
     padding: 14,
     justifyContent: "flex-start"
   },
   feedbackPlaceholder: {
-    color: "#8F7D75",
+    color: colors.subtext,
     fontSize: 14,
     lineHeight: 22
   },
   feedbackActionWrap: {
-    width: 350,
+    width: "100%",
     alignSelf: "center",
     gap: 12
   },
   skipText: {
-    color: "#736169",
+    color: colors.subtext,
     fontSize: 15,
     lineHeight: 22,
     textAlign: "center"
   },
   filterRow: {
-    width: 350,
+    width: "100%",
     alignSelf: "center",
     flexDirection: "row",
+    flexWrap: "wrap",
     gap: 8,
     alignItems: "center"
   },
@@ -3041,13 +3106,13 @@ const styles = StyleSheet.create({
     borderRadius: 999,
     borderWidth: 1,
     borderColor: colors.border,
-    backgroundColor: "#FFFDF9",
+    backgroundColor: colors.card,
     alignItems: "center",
     justifyContent: "center"
   },
   filterChipActive: {
-    backgroundColor: "#F8E8C7",
-    borderColor: "#F8E8C7"
+    backgroundColor: colors.accent,
+    borderColor: colors.accent
   },
   filterChipSmall: {
     minHeight: 36,
@@ -3055,14 +3120,15 @@ const styles = StyleSheet.create({
     paddingVertical: 9
   },
   statsGrid: {
-    width: 350,
+    width: "100%",
     alignSelf: "center",
     flexDirection: "row",
     flexWrap: "wrap",
     gap: 10
   },
   statsCard: {
-    width: 170,
+    width: "48%",
+    flexGrow: 1,
     minHeight: 104
   },
   statsValue: {
@@ -3088,7 +3154,7 @@ const styles = StyleSheet.create({
     borderRadius: 12,
     borderWidth: 1,
     borderColor: colors.border,
-    backgroundColor: "#FDFBF7",
+    backgroundColor: colors.input,
     alignItems: "center",
     justifyContent: "center"
   },
@@ -3111,7 +3177,7 @@ const styles = StyleSheet.create({
     borderRadius: 20,
     borderWidth: 1,
     borderColor: colors.border,
-    backgroundColor: "#FDFBF7",
+    backgroundColor: colors.input,
     alignItems: "center",
     justifyContent: "center"
   },
@@ -3136,17 +3202,13 @@ const styles = StyleSheet.create({
     fontWeight: "500"
   },
   filterChipTextActive: {
-    color: "#3B3638"
+    color: colors.text
   },
   profilePickerCard: {
-    minHeight: 122,
-    gap: 12,
-    borderRadius: 24
+    gap: 13
   },
   profileInputCard: {
-    minHeight: 82,
-    gap: 12,
-    borderRadius: 24
+    gap: 12
   },
   profilePickerTitle: {
     color: colors.text,
@@ -3160,43 +3222,50 @@ const styles = StyleSheet.create({
     gap: 8
   },
   pickerChip: {
-    minHeight: 36,
-    borderRadius: 18,
+    minHeight: 44,
+    borderRadius: radii.chip,
     borderWidth: 1,
-    borderColor: colors.border,
-    backgroundColor: "#FFFDF9",
-    paddingLeft: 9,
-    paddingRight: 14,
-    flexDirection: "row",
-    alignItems: "center",
-    gap: 6
-  },
-  pickerChipCompact: {
-    minHeight: 28
-  },
-  pickerChipActive: {
-    backgroundColor: "#F5EACE",
-    borderColor: "#C9A978",
-    borderWidth: 1.5,
-    shadowColor: "#B89463",
-    shadowOpacity: 0.16,
-    shadowRadius: 10,
-    shadowOffset: { width: 0, height: 4 }
-  },
-  pickerChipIcon: {
-    width: 20,
-    height: 20,
-    borderRadius: 10,
+    borderColor: "transparent",
+    backgroundColor: "transparent",
     alignItems: "center",
     justifyContent: "center",
-    backgroundColor: "#E7E8F1"
+    gap: 6
   },
-  pickerChipIconActive: {
-    backgroundColor: "#F8E8C7"
+  pickerTile: {
+    flexBasis: "30%",
+    flexGrow: 1,
+    minHeight: 75,
+    paddingVertical: 7
+  },
+  pickerChipCompact: {
+    flexDirection: "row",
+    backgroundColor: colors.chipFill,
+    paddingLeft: 6,
+    paddingRight: 10
+  },
+  pickerChipActive: {
+    backgroundColor: colors.accent,
+    borderColor: colors.accentBorder
+  },
+  pickerChipIcon: {
+    width: 38,
+    height: 38,
+    borderRadius: 19,
+    alignItems: "center",
+    justifyContent: "center"
+  },
+  pickerChipIconCompact: {
+    width: 29,
+    height: 29,
+    borderRadius: 15
   },
   pickerChipEmoji: {
-    fontSize: 11,
-    lineHeight: 14
+    fontSize: 22,
+    lineHeight: 29
+  },
+  pickerChipEmojiCompact: {
+    fontSize: 16,
+    lineHeight: 22
   },
   pickerChipLabel: {
     color: colors.text,
@@ -3205,45 +3274,54 @@ const styles = StyleSheet.create({
     fontWeight: "500"
   },
   pickerChipLabelActive: {
-    color: "#5F4632",
+    color: colors.primary,
     fontWeight: "700"
   },
   pickerChipCheck: {
-    width: 18,
-    height: 18,
-    borderRadius: 9,
-    backgroundColor: "#8E9CCE",
+    position: "absolute",
+    top: 5,
+    right: 5,
+    width: 16,
+    height: 16,
+    borderRadius: 8,
+    backgroundColor: colors.primary,
     alignItems: "center",
     justifyContent: "center"
   },
+  pickerChipCheckCompact: {
+    top: 2,
+    left: 2,
+    right: "auto",
+    width: 13,
+    height: 13
+  },
   pickerChipCheckText: {
-    color: "#FFFDF9",
-    fontSize: 11,
+    color: colors.primaryText,
+    fontSize: 10,
     lineHeight: 12,
     fontWeight: "700"
   },
   addChip: {
-    width: 26,
-    height: 36,
-    borderRadius: 18,
-    borderWidth: 1,
-    borderColor: colors.border,
-    backgroundColor: "#FFFDF9",
+    minWidth: 44,
+    minHeight: 44,
+    borderRadius: radii.chip,
+    backgroundColor: colors.input,
     alignItems: "center",
-    justifyContent: "center"
+    justifyContent: "center",
+    gap: 6
   },
   addChipText: {
-    color: colors.text,
-    fontSize: 14,
-    lineHeight: 14,
-    fontWeight: "600"
+    color: colors.primary,
+    fontSize: 20,
+    lineHeight: 24,
+    fontWeight: "500"
   },
   profileInputBox: {
     height: 36,
     borderRadius: 18,
     borderWidth: 1,
     borderColor: colors.border,
-    backgroundColor: "#FDFBF6",
+    backgroundColor: colors.input,
     justifyContent: "center",
     paddingHorizontal: 13
   },
@@ -3258,23 +3336,23 @@ const styles = StyleSheet.create({
     paddingBottom: 12
   },
   mediaActionRow: {
-    width: 350,
+    width: "100%",
     alignSelf: "center",
     flexDirection: "row",
     gap: 10,
     alignItems: "center"
   },
   draftEntranceCard: {
-    width: 350,
+    width: "100%",
     alignSelf: "center",
-    backgroundColor: "#FFFDF9",
+    backgroundColor: colors.card,
     borderRadius: 22,
     borderWidth: 1,
     borderColor: colors.border,
     padding: 16,
-    shadowColor: "#6E5A47",
-    shadowOpacity: 0.08,
-    shadowRadius: 16,
+    shadowColor: colors.shadow,
+    shadowOpacity: 0.018,
+    shadowRadius: 9,
     shadowOffset: { width: 0, height: 8 }
   },
   draftEntranceTitle: {
@@ -3293,46 +3371,45 @@ const styles = StyleSheet.create({
     fontWeight: "600"
   },
   draftBoxPreview: {
-    color: "#5D555A",
+    color: colors.subtext,
     fontSize: 14,
     lineHeight: 20
   },
   draftAdjustInput: {
-    width: 318,
+    width: "100%",
     minHeight: 96,
     maxHeight: 140,
     borderRadius: 20,
-    backgroundColor: "#FDFBF6"
+    backgroundColor: colors.input
   },
   draftAdjustHint: {
     color: colors.subtext,
     fontSize: 14,
-    lineHeight: 20,
-    width: 240
+    lineHeight: 20
   },
   figmaClueChip: {
     minHeight: 40,
     borderRadius: 999,
     paddingHorizontal: 14,
     paddingVertical: 10,
-    backgroundColor: "#FBF7F1",
+    backgroundColor: colors.input,
     borderWidth: 1,
-    borderColor: "rgba(219,201,186,0.45)"
+    borderColor: colors.border
   },
   figmaClueChipActive: {
-    backgroundColor: "#EDE0CF",
-    borderColor: "rgba(196,163,133,0.6)"
+    backgroundColor: colors.accent,
+    borderColor: colors.accentBorder
   },
   figmaClueChipText: {
-    color: "#57453D",
+    color: colors.text,
     fontSize: 14,
     lineHeight: 20
   },
   helperCaption: {
-    color: "#7A6963",
+    color: colors.subtext,
     fontSize: 13,
     lineHeight: 20,
-    width: 350,
+    width: "100%",
     alignSelf: "center"
   },
   diaryListCard: {
@@ -3350,7 +3427,7 @@ const styles = StyleSheet.create({
     lineHeight: 19
   },
   diaryPreviewText: {
-    color: "#63524D",
+    color: colors.subtext,
     fontSize: 14,
     lineHeight: 22
   },
@@ -3404,15 +3481,15 @@ const styles = StyleSheet.create({
     width: 10,
     height: 10,
     borderRadius: 999,
-    backgroundColor: "#D8D0C6"
+    backgroundColor: colors.border
   },
   energyMiniDotActive: {
     backgroundColor: colors.primary
   },
   draftCard: {
     gap: 14,
-    paddingTop: 18,
-    paddingBottom: 18
+    paddingTop: 22,
+    paddingBottom: 24
   },
   draftHeading: {
     color: colors.text,
@@ -3427,7 +3504,7 @@ const styles = StyleSheet.create({
     gap: 8
   },
   detailSummaryText: {
-    color: "#63524D",
+    color: colors.subtext,
     fontSize: 15,
     lineHeight: 22
   },
@@ -3435,10 +3512,11 @@ const styles = StyleSheet.create({
     gap: 12
   },
   detailDiaryTitle: {
-    color: "#382E38",
+    fontFamily: coverSerif,
+    color: colors.text,
     fontSize: 21,
     lineHeight: 30,
-    fontWeight: "600"
+    fontWeight: "400"
   },
   detailTitleInput: {
     minHeight: 58,
@@ -3447,7 +3525,7 @@ const styles = StyleSheet.create({
     fontWeight: "600"
   },
   detailDiaryBody: {
-    color: "#4D403D",
+    color: colors.text,
     fontSize: 15,
     lineHeight: 28
   },
@@ -3455,46 +3533,46 @@ const styles = StyleSheet.create({
     minHeight: 220
   },
   detailHint: {
-    color: "#94827A",
+    color: colors.subtext,
     fontSize: 12,
     lineHeight: 18
   },
   detailFootnote: {
-    color: "#9E8C85",
+    color: colors.subtext,
     fontSize: 12,
     lineHeight: 18,
-    width: 350,
+    width: "100%",
     alignSelf: "center"
   },
   detailProfileCard: {
     gap: 14
   },
   profileCollapseText: {
-    color: "#786673",
+    color: colors.primary,
     fontSize: 16,
     lineHeight: 24
   },
   detailProfileSummary: {
-    color: "#756361",
+    color: colors.subtext,
     fontSize: 14,
     lineHeight: 22
   },
   detailDivider: {
     width: "100%",
     height: 1,
-    backgroundColor: "rgba(224,212,201,0.7)"
+    backgroundColor: colors.border
   },
   detailMetricSection: {
     gap: 8
   },
   detailMetricTitle: {
-    color: "#453847",
+    color: colors.text,
     fontSize: 15,
     lineHeight: 22,
     fontWeight: "600"
   },
   detailMetricRow: {
-    color: "#63524D",
+    color: colors.subtext,
     fontSize: 14,
     lineHeight: 22
   },
@@ -3505,40 +3583,70 @@ const styles = StyleSheet.create({
     marginTop: 2
   },
   unauthorizedText: {
-    color: "#80706B",
+    color: colors.subtext,
     fontSize: 14,
     lineHeight: 22
   },
   detailActionsRow: {
     flexDirection: "row",
     gap: 16,
-    width: 350,
+    width: "100%",
     alignSelf: "center"
   },
   shareCard: {
     gap: 10
   },
   shareTitle: {
-    color: "#453847",
+    color: colors.text,
     fontSize: 15,
     lineHeight: 22,
     fontWeight: "600"
   },
   shareSentenceChip: {
-    minHeight: 36,
-    borderRadius: 999,
+    minHeight: 48,
+    borderRadius: 14,
+    flexDirection: "row",
+    alignItems: "center",
+    gap: 10,
     borderWidth: 1,
-    borderColor: "rgba(219,201,186,0.45)",
-    backgroundColor: "#FBF7F1",
+    borderColor: colors.border,
+    backgroundColor: colors.input,
     paddingHorizontal: 14,
     paddingVertical: 8
   },
   shareSentenceChipActive: {
-    backgroundColor: "#EDE0CF",
-    borderColor: "rgba(196,163,133,0.6)"
+    backgroundColor: colors.accent,
+    borderColor: colors.accentBorder
+  },
+  shareRadio: {
+    width: 16,
+    height: 16,
+    borderRadius: 8,
+    borderWidth: 1,
+    borderColor: colors.primary,
+    alignItems: "center",
+    justifyContent: "center"
+  },
+  shareRadioFill: {
+    width: 8,
+    height: 8,
+    borderRadius: 4,
+    backgroundColor: colors.primary
+  },
+  sharePreview: {
+    gap: 7,
+    padding: 14,
+    backgroundColor: colors.accent,
+    borderRadius: 14
+  },
+  sharePreviewText: {
+    color: colors.text,
+    fontSize: 15,
+    lineHeight: 24
   },
   shareSentenceText: {
-    color: "#57453D",
+    flex: 1,
+    color: colors.text,
     fontSize: 14,
     lineHeight: 20
   },
@@ -3546,19 +3654,19 @@ const styles = StyleSheet.create({
     gap: 12
   },
   resonanceMeta: {
-    color: "#453847",
+    color: colors.text,
     fontSize: 14,
     lineHeight: 20,
     fontWeight: "500"
   },
   resonanceMore: {
-    color: "#7A696B",
+    color: colors.subtext,
     fontSize: 16,
     lineHeight: 20,
     fontWeight: "500"
   },
   resonanceSentence: {
-    color: "#4F4240",
+    color: colors.text,
     fontSize: 15,
     lineHeight: 24
   },
@@ -3574,20 +3682,20 @@ const styles = StyleSheet.create({
     width: 52,
     height: 52,
     borderRadius: 26,
-    backgroundColor: "#E3D4CC",
+    backgroundColor: colors.primary,
     alignItems: "center",
     justifyContent: "center"
   },
   avatarText: {
-    color: "#FFFDF9",
+    color: colors.primaryText,
     fontSize: 20,
     lineHeight: 24,
     fontWeight: "500"
   },
   meSectionTitle: {
-    width: 350,
+    width: "100%",
     alignSelf: "center",
-    color: "#6B595C",
+    color: colors.subtext,
     fontSize: 15,
     lineHeight: 22,
     fontWeight: "500"
@@ -3595,29 +3703,38 @@ const styles = StyleSheet.create({
   groupCard: {
     gap: 12
   },
+  menuGroup: {
+    borderBottomWidth: 0,
+    paddingBottom: 0,
+    gap: 0
+  },
   menuRow: {
     flexDirection: "row",
     alignItems: "center",
     justifyContent: "space-between",
-    minHeight: 44
+    paddingVertical: 9,
+    minHeight: 56,
+    borderBottomWidth: StyleSheet.hairlineWidth,
+    borderBottomColor: colors.border
   },
   menuRowLeft: {
-    width: 250,
+    flex: 1,
+    paddingRight: 8,
     gap: 4
   },
   menuRowLabel: {
-    color: "#453847",
+    color: colors.text,
     fontSize: 15,
     lineHeight: 22,
     fontWeight: "500"
   },
   menuRowValue: {
-    color: "#806E6B",
+    color: colors.subtext,
     fontSize: 12,
     lineHeight: 18
   },
   menuRowChevron: {
-    color: "#8C7A75",
+    color: colors.subtext,
     fontSize: 18,
     lineHeight: 22,
     fontWeight: "500"
@@ -3626,22 +3743,21 @@ const styles = StyleSheet.create({
     gap: 8
   },
   faqCard: {
-    gap: 0,
-    minHeight: 54,
-    justifyContent: "center"
+    gap: 4,
+    paddingBottom: 10
   },
   faqToggle: {
-    minHeight: 36,
+    minHeight: 44,
     justifyContent: "center"
   },
   faqQuestion: {
-    color: "#3B3638",
+    color: colors.text,
     fontSize: 15,
     lineHeight: 22,
     fontWeight: "500"
   },
   faqIcon: {
-    color: "#867C81",
+    color: colors.subtext,
     fontSize: 16,
     lineHeight: 22
   },
@@ -3650,7 +3766,7 @@ const styles = StyleSheet.create({
     borderRadius: 18,
     borderWidth: 1,
     borderColor: colors.border,
-    backgroundColor: "#FDFBF7",
+    backgroundColor: colors.input,
     paddingHorizontal: 14,
     paddingVertical: 10,
     justifyContent: "center"
@@ -3672,7 +3788,10 @@ const styles = StyleSheet.create({
     lineHeight: 16
   },
   toggleRow: {
-    paddingVertical: 6
+    minHeight: 46,
+    paddingVertical: 8,
+    borderBottomWidth: StyleSheet.hairlineWidth,
+    borderBottomColor: colors.border
   }
 });
 

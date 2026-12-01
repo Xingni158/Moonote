@@ -1,19 +1,32 @@
+const ink = "#211E1A";
+const moonlight = "#F7EBDC";
+
 export const colors = {
-  background: "#FDF9F2",
-  backgroundWarm: "#F9F4EC",
-  card: "#FFFDF9",
-  border: "#E9DED1",
-  text: "#3B3638",
-  subtext: "#867C81",
-  primary: "#8795C2",
-  primaryText: "#FFFDF9",
-  accent: "#F8F3E8",
-  glowBlue: "rgba(205, 215, 243, 0.6)",
-  glowGold: "rgba(249, 229, 185, 0.55)",
-  shadow: "rgba(110, 90, 71, 0.08)",
-  chipFill: "#F6EFE4",
-  chipSelected: "#E8DCC8",
-  success: "#7F9B7A"
+  canvas: "#161411",
+  background: ink,
+  card: "#2A2520",
+  input: "#25211C",
+  border: "#605348",
+  text: moonlight,
+  subtext: "#C7B9A8",
+  primary: moonlight,
+  primaryPressed: "#E4D3BE",
+  primaryText: ink,
+  accent: "#3B3027",
+  accentBorder: "#9A8162",
+  shadow: "#100E0C",
+  chipFill: "#302820",
+  chipSelected: "#3B3027",
+  moonStamp: "#E8CB9D",
+  activityStamp: "#CDBAC0",
+  foodStamp: "#DAB49D",
+  fragmentStamp: "#CCC0AC",
+  switchOn: "#846A4C",
+  switchOff: "#54493E",
+  coverLine: "#7C6F5B",
+  errorSurface: "#3D2722",
+  errorBorder: "#9F6659",
+  errorText: "#FFD5C8"
 };
 
 export const spacing = {
@@ -27,9 +40,8 @@ export const spacing = {
 };
 
 export const radii = {
-  screen: 32,
-  card: 22,
-  button: 18,
-  chip: 16,
-  nav: 28
+  screen: 26,
+  card: 10,
+  button: 13,
+  chip: 10
 };
